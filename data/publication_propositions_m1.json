@@ -1,7 +1,7 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-11-29T02:32:42.326546+01:00",
+  "genere_a": "2026-11-29T10:21:10.916358+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
@@ -471,7 +471,9 @@
         }
       ],
       "chevaux_evalues": 9,
-      "non_partants_exclus": [],
+      "non_partants_exclus": [
+        7
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -1078,8 +1080,8 @@
         4,
         11,
         3,
-        2,
-        12
+        12,
+        8
       ],
       "details": [
         {
@@ -1140,25 +1142,6 @@
           ]
         },
         {
-          "numero": 2,
-          "nom": "MARQUIS DES CHAMPS",
-          "score_heuristique": 4.1372,
-          "forme_recente": 4.547,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "O. MERLE",
-          "entraineur": "O. MERLE",
-          "musique": "8a8a7a3a7a4a9a2a2a4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
           "numero": 12,
           "nom": "MISS DE BEYLEV",
           "score_heuristique": 4.0867,
@@ -1176,10 +1159,31 @@
             "Aptitude au parcours non évaluée",
             "Forme de l'entourage non évaluée"
           ]
+        },
+        {
+          "numero": 8,
+          "nom": "MA BELLE AVENTURE",
+          "score_heuristique": 3.806,
+          "forme_recente": 4.445,
+          "regularite_podium": 0.125,
+          "performances_lisibles": 8,
+          "gains_declares": null,
+          "jockey_driver": "L. FRESNEAU",
+          "entraineur": "L. FRESNEAU",
+          "musique": "7a7a3aDa4a5a5aDaDa1a",
+          "limites": [
+            "Distance non évaluée",
+            "Terrain non évalué",
+            "Opposition non évaluée",
+            "Aptitude au parcours non évaluée",
+            "Forme de l'entourage non évaluée"
+          ]
         }
       ],
-      "chevaux_evalues": 12,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 11,
+      "non_partants_exclus": [
+        2
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -1651,124 +1655,6 @@
         }
       ],
       "chevaux_evalues": 14,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-11-29-R15-C2",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-11-29T13:40:00+01:00",
-      "hippodrome": "HIPPODROME DE GRAIGNES",
-      "classement": [
-        9,
-        11,
-        12,
-        10,
-        5
-      ],
-      "details": [
-        {
-          "numero": 9,
-          "nom": "NATURAL FACE",
-          "score_heuristique": 3.9759,
-          "forme_recente": 4.137,
-          "regularite_podium": 0.333,
-          "performances_lisibles": 3,
-          "gains_declares": null,
-          "jockey_driver": "ET. LEFRANC",
-          "entraineur": "ET. LEFRANC",
-          "musique": "Da3a5a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 11,
-          "nom": "NUIT DE PAQUES",
-          "score_heuristique": 3.8968,
-          "forme_recente": 4.871,
-          "regularite_podium": 0.0,
-          "performances_lisibles": 7,
-          "gains_declares": null,
-          "jockey_driver": "A. REBECHE",
-          "entraineur": "J. VILAULT",
-          "musique": "6a4a6a7a5aDa6a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 12,
-          "nom": "NICOTIANA BERRY",
-          "score_heuristique": 3.2197,
-          "forme_recente": 3.668,
-          "regularite_podium": 0.143,
-          "performances_lisibles": 7,
-          "gains_declares": null,
-          "jockey_driver": "CEDRIC TERRY",
-          "entraineur": "S. BOURLIER",
-          "musique": "Da3a7aDa6a4a7a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 10,
-          "nom": "NOUBA DU DOLLAR",
-          "score_heuristique": 2.709,
-          "forme_recente": 2.97,
-          "regularite_podium": 0.167,
-          "performances_lisibles": 6,
-          "gains_declares": null,
-          "jockey_driver": "S. BAUDE",
-          "entraineur": "Sté. Ent. Rodolphe DOUYERE",
-          "musique": "4aDaDa3aDaDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 5,
-          "nom": "NUMERALIE",
-          "score_heuristique": 2.5189,
-          "forme_recente": 3.149,
-          "regularite_podium": 0.0,
-          "performances_lisibles": 3,
-          "gains_declares": null,
-          "jockey_driver": "F. LAGADEUC",
-          "entraineur": "A. HUREAU",
-          "musique": "5a9aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 5,
       "non_partants_exclus": [],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
@@ -5819,6 +5705,10 @@
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
+      "course_id": "2026-11-29-R15-C2",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
+    },
+    {
       "course_id": "2026-11-29-R1-C4",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
@@ -5871,7 +5761,7 @@
       "raison": "Moins de cinq chevaux avec historique exploitable"
     }
   ],
-  "nombre_propositions": 49,
+  "nombre_propositions": 48,
   "aucune_modification_figes": true,
   "validation_sportive_humaine": false,
   "avertissement": "Scores heuristiques non validés ; aucun FIGÉ, pari ou pronostic officiel publié."
