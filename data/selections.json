@@ -9182,5 +9182,789 @@
     "statut": "PROVISOIRE",
     "cree_a": "2026-11-28T04:49:49.504496+01:00",
     "identifiant": "20dcd589046440f79a57a49aae620079"
+  },
+  {
+    "course_id": "2026-11-29-R5-C1",
+    "moteur": "M1",
+    "classement": [
+      10,
+      14,
+      12,
+      4,
+      11
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:42.710328+01:00",
+    "identifiant": "d6d152be294b4c168bb44a9c007cc659"
+  },
+  {
+    "course_id": "2026-11-29-R5-C2",
+    "moteur": "M1",
+    "classement": [
+      6,
+      2,
+      3,
+      14,
+      4
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:42.780618+01:00",
+    "identifiant": "d597a274352443649c841ed56627f9b0"
+  },
+  {
+    "course_id": "2026-11-29-R5-C3",
+    "moteur": "M1",
+    "classement": [
+      6,
+      2,
+      1,
+      10,
+      8
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:42.850244+01:00",
+    "identifiant": "0b29505751124aab80a651c75b1914ca"
+  },
+  {
+    "course_id": "2026-11-29-R14-C3",
+    "moteur": "M1",
+    "classement": [
+      13,
+      11,
+      12,
+      5,
+      10
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:42.919423+01:00",
+    "identifiant": "a821706aad23422ca5d5ab88ad712267"
+  },
+  {
+    "course_id": "2026-11-29-R5-C4",
+    "moteur": "M1",
+    "classement": [
+      15,
+      14,
+      5,
+      1,
+      13
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:42.986466+01:00",
+    "identifiant": "56814d3439e64b3fb8083fcb67ad7830"
+  },
+  {
+    "course_id": "2026-11-29-R14-C4",
+    "moteur": "M1",
+    "classement": [
+      11,
+      9,
+      12,
+      7,
+      14
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.161774+01:00",
+    "identifiant": "9c30fab984044664afe1bf6c8dd3b3df"
+  },
+  {
+    "course_id": "2026-11-29-R8-C2",
+    "moteur": "M1",
+    "classement": [
+      14,
+      12,
+      7,
+      6,
+      10
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.240990+01:00",
+    "identifiant": "44e327c029744103ae9979f297e65f1e"
+  },
+  {
+    "course_id": "2026-11-29-R5-C5",
+    "moteur": "M1",
+    "classement": [
+      7,
+      13,
+      15,
+      14,
+      2
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.305629+01:00",
+    "identifiant": "75296032b17f4d72b093cf45252c7cc0"
+  },
+  {
+    "course_id": "2026-11-29-R15-C1",
+    "moteur": "M1",
+    "classement": [
+      8,
+      12,
+      7,
+      9,
+      10
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.498312+01:00",
+    "identifiant": "a5199818e0024028a7dab9549388cdb8"
+  },
+  {
+    "course_id": "2026-11-29-R13-C1",
+    "moteur": "M1",
+    "classement": [
+      4,
+      11,
+      3,
+      2,
+      12
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.568590+01:00",
+    "identifiant": "2cbac77fb40647bc81ed699ef6f9b9e6"
+  },
+  {
+    "course_id": "2026-11-29-R1-C3",
+    "moteur": "M1",
+    "classement": [
+      9,
+      2,
+      11,
+      8,
+      5
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.631987+01:00",
+    "identifiant": "85519a817d8d4b06a0284e39c0b7f78e"
+  },
+  {
+    "course_id": "2026-11-29-R14-C5",
+    "moteur": "M1",
+    "classement": [
+      10,
+      4,
+      7,
+      5,
+      14
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.705639+01:00",
+    "identifiant": "f320ec3165264bc6adf8ab94537b1ee6"
+  },
+  {
+    "course_id": "2026-11-29-R8-C3",
+    "moteur": "M1",
+    "classement": [
+      11,
+      13,
+      14,
+      12,
+      5
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.769752+01:00",
+    "identifiant": "c0eedd3a32ef4ed2914d7d662f4edb54"
+  },
+  {
+    "course_id": "2026-11-29-R5-C6",
+    "moteur": "M1",
+    "classement": [
+      14,
+      5,
+      16,
+      8,
+      7
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.834152+01:00",
+    "identifiant": "868efe390a834f918401be4b97f07eda"
+  },
+  {
+    "course_id": "2026-11-29-R15-C2",
+    "moteur": "M1",
+    "classement": [
+      9,
+      11,
+      12,
+      10,
+      5
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:43.919721+01:00",
+    "identifiant": "74f07ceb866142c3b604f4429b099657"
+  },
+  {
+    "course_id": "2026-11-29-R13-C2",
+    "moteur": "M1",
+    "classement": [
+      14,
+      9,
+      11,
+      4,
+      10
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.000102+01:00",
+    "identifiant": "dd6aed6198db44818a68236a9c874f5b"
+  },
+  {
+    "course_id": "2026-11-29-R14-C6",
+    "moteur": "M1",
+    "classement": [
+      5,
+      11,
+      7,
+      10,
+      3
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.064521+01:00",
+    "identifiant": "3fb87740012d4746a84cc98af52ad8d5"
+  },
+  {
+    "course_id": "2026-11-29-R8-C4",
+    "moteur": "M1",
+    "classement": [
+      2,
+      3,
+      8,
+      7,
+      5
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.129967+01:00",
+    "identifiant": "0445940580a54bab88838ec4610b3fc3"
+  },
+  {
+    "course_id": "2026-11-29-R16-C2",
+    "moteur": "M1",
+    "classement": [
+      1,
+      5,
+      7,
+      2,
+      8
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.199155+01:00",
+    "identifiant": "0b1849f9f55449e28cf1b4c84d16fe18"
+  },
+  {
+    "course_id": "2026-11-29-R15-C3",
+    "moteur": "M1",
+    "classement": [
+      10,
+      6,
+      8,
+      12,
+      9
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.277184+01:00",
+    "identifiant": "d82210202dca44adb08e720bb9ed159c"
+  },
+  {
+    "course_id": "2026-11-29-R5-C7",
+    "moteur": "M1",
+    "classement": [
+      3,
+      15,
+      5,
+      9,
+      7
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.340496+01:00",
+    "identifiant": "c94b4c45e7a94b618cd30ca27be3b766"
+  },
+  {
+    "course_id": "2026-11-29-R13-C3",
+    "moteur": "M1",
+    "classement": [
+      11,
+      3,
+      10,
+      5,
+      9
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.404695+01:00",
+    "identifiant": "d258f63997004559a565a5dafa47e506"
+  },
+  {
+    "course_id": "2026-11-29-R14-C7",
+    "moteur": "M1",
+    "classement": [
+      4,
+      10,
+      7,
+      14,
+      9
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.472817+01:00",
+    "identifiant": "794511b0ccc84afa8d937558b0901d46"
+  },
+  {
+    "course_id": "2026-11-29-R8-C5",
+    "moteur": "M1",
+    "classement": [
+      5,
+      1,
+      2,
+      8,
+      13
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.543327+01:00",
+    "identifiant": "8cd932e5850b4fd6a47c1f22a51dc316"
+  },
+  {
+    "course_id": "2026-11-29-R15-C4",
+    "moteur": "M1",
+    "classement": [
+      11,
+      8,
+      12,
+      5,
+      9
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.606955+01:00",
+    "identifiant": "c15390a348a040fbb3b62861031a8b46"
+  },
+  {
+    "course_id": "2026-11-29-R13-C4",
+    "moteur": "M1",
+    "classement": [
+      8,
+      7,
+      12,
+      5,
+      14
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.675548+01:00",
+    "identifiant": "a369281825c1465dbfa9426564b2502d"
+  },
+  {
+    "course_id": "2026-11-29-R5-C8",
+    "moteur": "M1",
+    "classement": [
+      3,
+      8,
+      1,
+      9,
+      13
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.745332+01:00",
+    "identifiant": "51b69ef5219348ce99b08ab5ba1a9bcc"
+  },
+  {
+    "course_id": "2026-11-29-R14-C8",
+    "moteur": "M1",
+    "classement": [
+      14,
+      8,
+      13,
+      10,
+      5
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.808993+01:00",
+    "identifiant": "1cc96ebdddec48e2952c61809415e397"
+  },
+  {
+    "course_id": "2026-11-29-R8-C6",
+    "moteur": "M1",
+    "classement": [
+      11,
+      2,
+      4,
+      10,
+      1
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.875900+01:00",
+    "identifiant": "f0c61a59046446c89995e652f1497489"
+  },
+  {
+    "course_id": "2026-11-29-R16-C4",
+    "moteur": "M1",
+    "classement": [
+      1,
+      4,
+      7,
+      5,
+      2
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:44.953181+01:00",
+    "identifiant": "52fc8a4b87d74c27a72e3e4a666eb04d"
+  },
+  {
+    "course_id": "2026-11-29-R15-C5",
+    "moteur": "M1",
+    "classement": [
+      7,
+      8,
+      5,
+      4,
+      3
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.016323+01:00",
+    "identifiant": "74f45c9bab32410393c657c7cc526dd8"
+  },
+  {
+    "course_id": "2026-11-29-R13-C5",
+    "moteur": "M1",
+    "classement": [
+      11,
+      9,
+      12,
+      2,
+      7
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.079581+01:00",
+    "identifiant": "23edec2dd8794ad3bebd98bdeb1dfe00"
+  },
+  {
+    "course_id": "2026-11-29-R14-C9",
+    "moteur": "M1",
+    "classement": [
+      13,
+      17,
+      12,
+      15,
+      7
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.165604+01:00",
+    "identifiant": "5a38d765e2b74031aa7b4b048bb2adcd"
+  },
+  {
+    "course_id": "2026-11-29-R8-C7",
+    "moteur": "M1",
+    "classement": [
+      1,
+      5,
+      10,
+      2,
+      9
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.228903+01:00",
+    "identifiant": "969990a914324f4681cb3299a5bfa0ed"
+  },
+  {
+    "course_id": "2026-11-29-R16-C5",
+    "moteur": "M1",
+    "classement": [
+      14,
+      4,
+      1,
+      13,
+      12
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.292419+01:00",
+    "identifiant": "64b373fdb6e146a285471aa4a7878b55"
+  },
+  {
+    "course_id": "2026-11-29-R15-C6",
+    "moteur": "M1",
+    "classement": [
+      12,
+      10,
+      13,
+      7,
+      3
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.370393+01:00",
+    "identifiant": "92f5cff453fc414b928a085271534621"
+  },
+  {
+    "course_id": "2026-11-29-R13-C6",
+    "moteur": "M1",
+    "classement": [
+      1,
+      2,
+      3,
+      6,
+      8
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.433566+01:00",
+    "identifiant": "54c0a233510049cbb3a0c181a1f935d0"
+  },
+  {
+    "course_id": "2026-11-29-R14-C10",
+    "moteur": "M1",
+    "classement": [
+      15,
+      6,
+      3,
+      13,
+      5
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.500302+01:00",
+    "identifiant": "3964320ffe3a4e2886c1fc96e4a86ef4"
+  },
+  {
+    "course_id": "2026-11-29-R8-C8",
+    "moteur": "M1",
+    "classement": [
+      3,
+      6,
+      8,
+      5,
+      2
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.574574+01:00",
+    "identifiant": "23bb2524336f48dcafca4071d8e49e4d"
+  },
+  {
+    "course_id": "2026-11-29-R16-C6",
+    "moteur": "M1",
+    "classement": [
+      4,
+      9,
+      12,
+      5,
+      8
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.638127+01:00",
+    "identifiant": "5d0cb08620354aa4b5183604586a786f"
+  },
+  {
+    "course_id": "2026-11-29-R15-C7",
+    "moteur": "M1",
+    "classement": [
+      2,
+      14,
+      1,
+      3,
+      13
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.700819+01:00",
+    "identifiant": "c41f930c64cf43db86fcdcc88407c3e3"
+  },
+  {
+    "course_id": "2026-11-29-R13-C7",
+    "moteur": "M1",
+    "classement": [
+      16,
+      10,
+      13,
+      4,
+      6
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.770236+01:00",
+    "identifiant": "a9f6e0c20fde4214b8edc527b071fc75"
+  },
+  {
+    "course_id": "2026-11-29-R1-C8",
+    "moteur": "M1",
+    "classement": [
+      5,
+      1,
+      3,
+      15,
+      14
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.833237+01:00",
+    "identifiant": "8ef86f09d1a74715854c1436f1f7e4d8"
+  },
+  {
+    "course_id": "2026-11-29-R8-C9",
+    "moteur": "M1",
+    "classement": [
+      8,
+      4,
+      12,
+      14,
+      7
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.898739+01:00",
+    "identifiant": "7a20dd14f23b4d17bac29ed019689bb5"
+  },
+  {
+    "course_id": "2026-11-29-R16-C7",
+    "moteur": "M1",
+    "classement": [
+      4,
+      2,
+      6,
+      3,
+      8
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:45.963133+01:00",
+    "identifiant": "57e9963c8cf64f1fbc0c20759ba0ccac"
+  },
+  {
+    "course_id": "2026-11-29-R15-C8",
+    "moteur": "M1",
+    "classement": [
+      14,
+      12,
+      4,
+      3,
+      8
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:46.028211+01:00",
+    "identifiant": "5593fb4676ee42baac10d3e251290886"
+  },
+  {
+    "course_id": "2026-11-29-R13-C8",
+    "moteur": "M1",
+    "classement": [
+      9,
+      1,
+      7,
+      12,
+      4
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:46.095966+01:00",
+    "identifiant": "21e09932b7a5465a845407826058dfca"
+  },
+  {
+    "course_id": "2026-11-29-R16-C8",
+    "moteur": "M1",
+    "classement": [
+      3,
+      7,
+      9,
+      8,
+      1
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:46.158402+01:00",
+    "identifiant": "817aacf7890e43b5b7477fe9f1aa03b6"
+  },
+  {
+    "course_id": "2026-11-29-R15-C9",
+    "moteur": "M1",
+    "classement": [
+      4,
+      14,
+      13,
+      8,
+      12
+    ],
+    "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
+    "pari_envisage": null,
+    "statut": "PROVISOIRE",
+    "cree_a": "2026-11-29T02:32:46.221126+01:00",
+    "identifiant": "ac8f4e4664d2439d9012bf76f8f1a76b"
   }
 ]
