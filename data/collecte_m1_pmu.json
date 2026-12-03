@@ -1,7 +1,7 @@
 {
   "version": "M1-PMU-COLLECTE-2.0",
   "date": "2026-12-03",
-  "collecte_a": "2026-12-03T10:02:45.592125+01:00",
+  "collecte_a": "2026-12-03T21:08:16.052802+01:00",
   "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026",
   "statut": "OK",
   "courses": [
@@ -15,8 +15,8 @@
       "depart": "2026-12-03T10:54:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R2/C1/participants",
-      "source_verifiee_a": "2026-12-03T10:02:49.614780+01:00",
-      "collecte_a": "2026-12-03T10:02:49.614780+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:21.631311+01:00",
+      "collecte_a": "2026-12-03T21:08:21.631311+01:00",
       "partants": [
         {
           "numero": 1,
@@ -121,7 +121,7 @@
           "statut": "PARTANT",
           "musique": "Ah8h",
           "jockey": null,
-          "driver": "A.DUVACHER",
+          "driver": "C. GUITRTAUD",
           "entraineur": "E.GRALL (S)",
           "age": 3,
           "sexe": "FEMELLES"
@@ -156,8 +156,8 @@
       "depart": "2026-12-03T11:24:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R2/C2/participants",
-      "source_verifiee_a": "2026-12-03T10:02:50.197649+01:00",
-      "collecte_a": "2026-12-03T10:02:50.197649+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:21.961114+01:00",
+      "collecte_a": "2026-12-03T21:08:21.961114+01:00",
       "partants": [
         {
           "numero": 1,
@@ -369,8 +369,8 @@
       "depart": "2026-12-03T11:42:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R3/C1/participants",
-      "source_verifiee_a": "2026-12-03T10:02:52.391577+01:00",
-      "collecte_a": "2026-12-03T10:02:52.391577+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:24.480438+01:00",
+      "collecte_a": "2026-12-03T21:08:24.480438+01:00",
       "partants": [
         {
           "numero": 1,
@@ -472,8 +472,8 @@
       "depart": "2026-12-03T11:59:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R2/C3/participants",
-      "source_verifiee_a": "2026-12-03T10:02:50.457500+01:00",
-      "collecte_a": "2026-12-03T10:02:50.457500+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:22.296183+01:00",
+      "collecte_a": "2026-12-03T21:08:22.296183+01:00",
       "partants": [
         {
           "numero": 1,
@@ -518,7 +518,7 @@
           "statut": "PARTANT",
           "musique": "6hAh5h4h5hAh(25)5p",
           "jockey": null,
-          "driver": "A.DUVACHER",
+          "driver": "C. GUITRTAUD",
           "entraineur": "E.GRALL (S)",
           "age": 4,
           "sexe": "HONGRES"
@@ -554,7 +554,7 @@
           "statut": "PARTANT",
           "musique": "7p6p0p0p3p7p5p3p",
           "jockey": null,
-          "driver": "A.LEPAGE",
+          "driver": "K. GEFFROY",
           "entraineur": "G.JUILLET",
           "age": 4,
           "sexe": "HONGRES"
@@ -647,8 +647,8 @@
       "depart": "2026-12-03T12:17:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R3/C2/participants",
-      "source_verifiee_a": "2026-12-03T10:02:52.647361+01:00",
-      "collecte_a": "2026-12-03T10:02:52.647361+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:24.811601+01:00",
+      "collecte_a": "2026-12-03T21:08:24.811601+01:00",
       "partants": [
         {
           "numero": 1,
@@ -785,8 +785,8 @@
         {
           "numero": 12,
           "nom": "SUNDARA",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "5p4p4p1p4p",
           "jockey": null,
           "driver": "M.GRANDIN",
@@ -796,8 +796,10 @@
         }
       ],
       "nombre_participants": 12,
-      "nombre_partants": 12,
-      "non_partants": [],
+      "nombre_partants": 11,
+      "non_partants": [
+        12
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -810,8 +812,8 @@
       "depart": "2026-12-03T12:34:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R2/C4/participants",
-      "source_verifiee_a": "2026-12-03T10:02:50.850136+01:00",
-      "collecte_a": "2026-12-03T10:02:50.850136+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:22.790217+01:00",
+      "collecte_a": "2026-12-03T21:08:22.790217+01:00",
       "partants": [
         {
           "numero": 1,
@@ -937,8 +939,8 @@
       "depart": "2026-12-03T12:52:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R3/C3/participants",
-      "source_verifiee_a": "2026-12-03T10:02:52.907683+01:00",
-      "collecte_a": "2026-12-03T10:02:52.907683+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:25.181097+01:00",
+      "collecte_a": "2026-12-03T21:08:25.181097+01:00",
       "partants": [
         {
           "numero": 1,
@@ -959,7 +961,7 @@
           "statut": "PARTANT",
           "musique": "4p0p2p1p3p2p1p6p5p3p",
           "jockey": null,
-          "driver": "H.BOUTIN",
+          "driver": "T. PICCONE",
           "entraineur": "C.BOUTIN (S)",
           "age": 8,
           "sexe": "HONGRES"
@@ -1100,8 +1102,8 @@
       "depart": "2026-12-03T13:09:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R2/C5/participants",
-      "source_verifiee_a": "2026-12-03T10:02:51.106317+01:00",
-      "collecte_a": "2026-12-03T10:02:51.106317+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:23.132476+01:00",
+      "collecte_a": "2026-12-03T21:08:23.132476+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1146,7 +1148,7 @@
           "statut": "PARTANT",
           "musique": "AhAh3h4hJs5s(25)Ah1h2h",
           "jockey": null,
-          "driver": "T.BEAURAIN",
+          "driver": "T. CHEVILLARD",
           "entraineur": "F.FOUCHER",
           "age": 6,
           "sexe": "HONGRES"
@@ -1242,7 +1244,7 @@
           "statut": "PARTANT",
           "musique": "1h3h2p(25)4h",
           "jockey": null,
-          "driver": "G.FAIVRE-PICON",
+          "driver": "S. NAILOV-FERHANOV",
           "entraineur": "MME O.ELLART",
           "age": 5,
           "sexe": "FEMELLES"
@@ -1260,11 +1262,11 @@
       "course": 4,
       "hippodrome": "HIPPODROME DE CHANTILLY",
       "nom": "PRIX DE LA PLACE COLBERT",
-      "depart": "2026-12-03T13:27:00+01:00",
+      "depart": "2026-12-03T13:32:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R3/C4/participants",
-      "source_verifiee_a": "2026-12-03T10:02:53.171377+01:00",
-      "collecte_a": "2026-12-03T10:02:53.171377+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:25.511548+01:00",
+      "collecte_a": "2026-12-03T21:08:25.511548+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1425,11 +1427,11 @@
       "course": 6,
       "hippodrome": "HIPPODROME D'ANGERS EVENTARD",
       "nom": "PRIX ROGER DE TERVES-GRAND STEEPLE-CHASE DES 4 ANS",
-      "depart": "2026-12-03T13:43:00+01:00",
+      "depart": "2026-12-03T13:46:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R2/C6/participants",
-      "source_verifiee_a": "2026-12-03T10:02:51.444329+01:00",
-      "collecte_a": "2026-12-03T10:02:51.444329+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:23.462908+01:00",
+      "collecte_a": "2026-12-03T21:08:23.462908+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1486,7 +1488,7 @@
           "statut": "PARTANT",
           "musique": "3h3h2hAh3h",
           "jockey": null,
-          "driver": "T.BEAURAIN",
+          "driver": "A. RENARD",
           "entraineur": "J.DELAUNAY (S)",
           "age": 4,
           "sexe": "HONGRES"
@@ -1567,8 +1569,8 @@
       "depart": "2026-12-03T13:55:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R1/C1/participants",
-      "source_verifiee_a": "2026-12-03T10:02:46.604073+01:00",
-      "collecte_a": "2026-12-03T10:02:46.604073+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:17.576508+01:00",
+      "collecte_a": "2026-12-03T21:08:17.576508+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1645,8 +1647,8 @@
         {
           "numero": 7,
           "nom": "HECTOR DE BASSIERE",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "0a0a3a7a3a6a0a6a2a(25)",
           "jockey": null,
           "driver": "GUILLAUME MARTIN",
@@ -1669,8 +1671,8 @@
         {
           "numero": 9,
           "nom": "COOL KRONOS",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "4a6a4a5a3a7a8a0a0a2a",
           "jockey": null,
           "driver": "CH. MARTENS",
@@ -1788,7 +1790,113 @@
         }
       ],
       "nombre_participants": 18,
-      "nombre_partants": 18,
+      "nombre_partants": 16,
+      "non_partants": [
+        7,
+        9
+      ],
+      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
+    },
+    {
+      "id": "2026-12-03-R2-C7",
+      "course_id": "2026-12-03-R2-C7",
+      "reunion": 2,
+      "course": 7,
+      "hippodrome": "HIPPODROME D'ANGERS EVENTARD",
+      "nom": "PRIX HERVE ROBERT - STEEPLE-CHASE DES 3 ANS",
+      "depart": "2026-12-03T14:17:00+01:00",
+      "localisation_france_verifiee": true,
+      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R2/C7/participants",
+      "source_verifiee_a": "2026-12-03T21:08:23.795895+01:00",
+      "collecte_a": "2026-12-03T21:08:23.795895+01:00",
+      "partants": [
+        {
+          "numero": 1,
+          "nom": "NIAGARA DES MOTTES",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "1s4hTs3s5h3h",
+          "jockey": null,
+          "driver": "V.MORIN",
+          "entraineur": "E.ANDIGNE D'",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 2,
+          "nom": "NAR KANJI",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "7h5h0h",
+          "jockey": null,
+          "driver": "Q.DEFONTAINE",
+          "entraineur": "LAGENESTE & MACAIRE (S)",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 3,
+          "nom": "NOKIA DES MOTTES",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "5h7s3h3h4h",
+          "jockey": null,
+          "driver": "M.FOX",
+          "entraineur": "F.NICOLLE",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 4,
+          "nom": "NEWAIN",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "1h3h1h8h",
+          "jockey": null,
+          "driver": "L.ZULIANI",
+          "entraineur": "P&C.PELTIER (S)",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 5,
+          "nom": "NARCISSE MOME",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "2s4hAh5h8p4p",
+          "jockey": null,
+          "driver": "D.GALLON",
+          "entraineur": "L&M.VIEL (S)",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 6,
+          "nom": "MIDLTON DE HOUELLE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "8s2s7h7h",
+          "jockey": null,
+          "driver": "L. NOMIS",
+          "entraineur": "CHAILLE-CHAILLE & PAMART",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 7,
+          "nom": "NENVOILA UNE DENUO",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "8h6p6p8p",
+          "jockey": null,
+          "driver": "A.MORICEAU",
+          "entraineur": "J.BOISNARD (S)",
+          "age": 3,
+          "sexe": "FEMELLES"
+        }
+      ],
+      "nombre_participants": 7,
+      "nombre_partants": 7,
       "non_partants": [],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
@@ -1799,11 +1907,11 @@
       "course": 5,
       "hippodrome": "HIPPODROME DE CHANTILLY",
       "nom": "PRIX DE LA BOUCLE D'EN BAS",
-      "depart": "2026-12-03T14:12:00+01:00",
+      "depart": "2026-12-03T14:20:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R3/C5/participants",
-      "source_verifiee_a": "2026-12-03T10:02:53.430247+01:00",
-      "collecte_a": "2026-12-03T10:02:53.430247+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:25.846965+01:00",
+      "collecte_a": "2026-12-03T21:08:25.846965+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1956,120 +2064,17 @@
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
-      "id": "2026-12-03-R2-C7",
-      "course_id": "2026-12-03-R2-C7",
-      "reunion": 2,
-      "course": 7,
-      "hippodrome": "HIPPODROME D'ANGERS EVENTARD",
-      "nom": "PRIX HERVE ROBERT - STEEPLE-CHASE DES 3 ANS",
-      "depart": "2026-12-03T14:15:00+01:00",
-      "localisation_france_verifiee": true,
-      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R2/C7/participants",
-      "source_verifiee_a": "2026-12-03T10:02:51.819514+01:00",
-      "collecte_a": "2026-12-03T10:02:51.819514+01:00",
-      "partants": [
-        {
-          "numero": 1,
-          "nom": "NIAGARA DES MOTTES",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "1s4hTs3s5h3h",
-          "jockey": null,
-          "driver": "V.MORIN",
-          "entraineur": "E.ANDIGNE D'",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 2,
-          "nom": "NAR KANJI",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "7h5h0h",
-          "jockey": null,
-          "driver": "Q.DEFONTAINE",
-          "entraineur": "LAGENESTE & MACAIRE (S)",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 3,
-          "nom": "NOKIA DES MOTTES",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "5h7s3h3h4h",
-          "jockey": null,
-          "driver": "M.FOX",
-          "entraineur": "F.NICOLLE",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 4,
-          "nom": "NEWAIN",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "1h3h1h8h",
-          "jockey": null,
-          "driver": "L.ZULIANI",
-          "entraineur": "P&C.PELTIER (S)",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 5,
-          "nom": "NARCISSE MOME",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "2s4hAh5h8p4p",
-          "jockey": null,
-          "driver": "D.GALLON",
-          "entraineur": "L&M.VIEL (S)",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 6,
-          "nom": "MIDLTON DE HOUELLE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "8s2s7h7h",
-          "jockey": null,
-          "driver": "G. RICHARD",
-          "entraineur": "CHAILLE-CHAILLE & PAMART",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 7,
-          "nom": "NENVOILA UNE DENUO",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "8h6p6p8p",
-          "jockey": null,
-          "driver": "A.MORICEAU",
-          "entraineur": "J.BOISNARD (S)",
-          "age": 3,
-          "sexe": "FEMELLES"
-        }
-      ],
-      "nombre_participants": 7,
-      "nombre_partants": 7,
-      "non_partants": [],
-      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
-    },
-    {
       "id": "2026-12-03-R1-C2",
       "course_id": "2026-12-03-R1-C2",
       "reunion": 1,
       "course": 2,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE NOGENT",
-      "depart": "2026-12-03T14:30:00+01:00",
+      "depart": "2026-12-03T14:37:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R1/C2/participants",
-      "source_verifiee_a": "2026-12-03T10:02:47.055685+01:00",
-      "collecte_a": "2026-12-03T10:02:47.055685+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:18.413581+01:00",
+      "collecte_a": "2026-12-03T21:08:18.413581+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2110,8 +2115,8 @@
         {
           "numero": 4,
           "nom": "MANOU DU CHENE",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "Dm6a8a6a5a7aDa2aDa6a",
           "jockey": null,
           "driver": "PH. MASSCHAELE",
@@ -2217,8 +2222,9 @@
         }
       ],
       "nombre_participants": 12,
-      "nombre_partants": 11,
+      "nombre_partants": 10,
       "non_partants": [
+        4,
         11
       ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
@@ -2230,11 +2236,11 @@
       "course": 8,
       "hippodrome": "HIPPODROME D'ANGERS EVENTARD",
       "nom": "PRIX DES BENEVOLES",
-      "depart": "2026-12-03T14:47:00+01:00",
+      "depart": "2026-12-03T14:50:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R2/C8/participants",
-      "source_verifiee_a": "2026-12-03T10:02:52.106232+01:00",
-      "collecte_a": "2026-12-03T10:02:52.106232+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:24.127718+01:00",
+      "collecte_a": "2026-12-03T21:08:24.127718+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2303,7 +2309,7 @@
           "statut": "PARTANT",
           "musique": "3h0s8s7s0s4s3sTs2s3s",
           "jockey": null,
-          "driver": "THO .JOURNIAC",
+          "driver": "R. MAYEUR",
           "entraineur": "S.DEHEZ (S)",
           "age": 4,
           "sexe": "HONGRES"
@@ -2315,7 +2321,7 @@
           "statut": "PARTANT",
           "musique": "4h4h4h4hTh3p5p5p4pAh",
           "jockey": null,
-          "driver": "A.DUVACHER",
+          "driver": "K. MICHEL",
           "entraineur": "E.GRALL (S)",
           "age": 4,
           "sexe": "FEMELLES"
@@ -2357,11 +2363,11 @@
       "course": 6,
       "hippodrome": "HIPPODROME DE CHANTILLY",
       "nom": "PRIX DE LA FORET DE CARNELLE",
-      "depart": "2026-12-03T14:47:00+01:00",
+      "depart": "2026-12-03T14:52:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R3/C6/participants",
-      "source_verifiee_a": "2026-12-03T10:02:53.792353+01:00",
-      "collecte_a": "2026-12-03T10:02:53.792353+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:26.179483+01:00",
+      "collecte_a": "2026-12-03T21:08:26.179483+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2532,11 +2538,11 @@
       "course": 3,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE CHAMALIERES",
-      "depart": "2026-12-03T15:05:00+01:00",
+      "depart": "2026-12-03T15:10:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R1/C3/participants",
-      "source_verifiee_a": "2026-12-03T10:02:47.407109+01:00",
-      "collecte_a": "2026-12-03T10:02:47.407109+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:18.767497+01:00",
+      "collecte_a": "2026-12-03T21:08:18.767497+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2671,11 +2677,11 @@
       "course": 7,
       "hippodrome": "HIPPODROME DE CHANTILLY",
       "nom": "PRIX DE L'ALLEE SANS SOUCIS",
-      "depart": "2026-12-03T15:22:00+01:00",
+      "depart": "2026-12-03T15:26:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R3/C7/participants",
-      "source_verifiee_a": "2026-12-03T10:02:54.051010+01:00",
-      "collecte_a": "2026-12-03T10:02:54.051010+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:26.510867+01:00",
+      "collecte_a": "2026-12-03T21:08:26.510867+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2858,11 +2864,11 @@
       "course": 4,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DES HORTENSIAS",
-      "depart": "2026-12-03T15:40:00+01:00",
+      "depart": "2026-12-03T15:43:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R1/C4/participants",
-      "source_verifiee_a": "2026-12-03T10:02:47.857988+01:00",
-      "collecte_a": "2026-12-03T10:02:47.857988+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:19.586329+01:00",
+      "collecte_a": "2026-12-03T21:08:19.586329+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3021,11 +3027,11 @@
       "course": 8,
       "hippodrome": "HIPPODROME DE CHANTILLY",
       "nom": "PRIX DE LA BOUCLE D'EN HAUT",
-      "depart": "2026-12-03T15:57:00+01:00",
+      "depart": "2026-12-03T15:59:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R3/C8/participants",
-      "source_verifiee_a": "2026-12-03T10:02:54.440054+01:00",
-      "collecte_a": "2026-12-03T10:02:54.440054+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:27.005398+01:00",
+      "collecte_a": "2026-12-03T21:08:27.005398+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3163,8 +3169,8 @@
       "depart": "2026-12-03T16:15:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R1/C5/participants",
-      "source_verifiee_a": "2026-12-03T10:02:48.240521+01:00",
-      "collecte_a": "2026-12-03T10:02:48.240521+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:19.917212+01:00",
+      "collecte_a": "2026-12-03T21:08:19.917212+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3335,11 +3341,11 @@
       "course": 1,
       "hippodrome": "HIPPODROME MARSEILLE PONT DE VIVAUX",
       "nom": "PRIX JEAN-LUC MICHEL",
-      "depart": "2026-12-03T16:32:00+01:00",
+      "depart": "2026-12-03T16:33:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R4/C1/participants",
-      "source_verifiee_a": "2026-12-03T10:02:54.704655+01:00",
-      "collecte_a": "2026-12-03T10:02:54.704655+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:27.571490+01:00",
+      "collecte_a": "2026-12-03T21:08:27.571490+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3510,11 +3516,11 @@
       "course": 6,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE CHINON",
-      "depart": "2026-12-03T16:50:00+01:00",
+      "depart": "2026-12-03T17:00:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R1/C6/participants",
-      "source_verifiee_a": "2026-12-03T10:02:48.619315+01:00",
-      "collecte_a": "2026-12-03T10:02:48.619315+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:20.256111+01:00",
+      "collecte_a": "2026-12-03T21:08:20.256111+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3567,8 +3573,8 @@
         {
           "numero": 5,
           "nom": "MYRENA",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "2a6a1a2a1a1a7a(25)2a9a",
           "jockey": null,
           "driver": "G. GELORMINI",
@@ -3722,8 +3728,10 @@
         }
       ],
       "nombre_participants": 17,
-      "nombre_partants": 17,
-      "non_partants": [],
+      "nombre_partants": 16,
+      "non_partants": [
+        5
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -3733,11 +3741,11 @@
       "course": 2,
       "hippodrome": "HIPPODROME MARSEILLE PONT DE VIVAUX",
       "nom": "PRIX DU COMITE D'ACTION SOCIALE MARSEILLE",
-      "depart": "2026-12-03T17:07:00+01:00",
+      "depart": "2026-12-03T17:17:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R4/C2/participants",
-      "source_verifiee_a": "2026-12-03T10:02:55.070140+01:00",
-      "collecte_a": "2026-12-03T10:02:55.070140+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:27.899821+01:00",
+      "collecte_a": "2026-12-03T21:08:27.899821+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3890,7 +3898,7 @@
           "statut": "PARTANT",
           "musique": "8a2aDa4a7a(25)Da2a5a3a",
           "jockey": null,
-          "driver": "K. DEVIENNE",
+          "driver": "Q. CHAUVE-LAFFAY",
           "entraineur": "M. BONNEFOY",
           "age": 5,
           "sexe": "HONGRES"
@@ -3908,11 +3916,11 @@
       "course": 7,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE BOURIGNY",
-      "depart": "2026-12-03T17:25:00+01:00",
+      "depart": "2026-12-03T17:35:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R1/C7/participants",
-      "source_verifiee_a": "2026-12-03T10:02:48.881803+01:00",
-      "collecte_a": "2026-12-03T10:02:48.881803+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:20.705231+01:00",
+      "collecte_a": "2026-12-03T21:08:20.705231+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4143,11 +4151,11 @@
       "course": 3,
       "hippodrome": "HIPPODROME MARSEILLE PONT DE VIVAUX",
       "nom": "PRIX DE LA ROQUE D'ANTHERON",
-      "depart": "2026-12-03T17:42:00+01:00",
+      "depart": "2026-12-03T17:50:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R4/C3/participants",
-      "source_verifiee_a": "2026-12-03T10:02:55.502584+01:00",
-      "collecte_a": "2026-12-03T10:02:55.502584+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:28.236380+01:00",
+      "collecte_a": "2026-12-03T21:08:28.236380+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4354,11 +4362,11 @@
       "course": 8,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX PAUL BUQUET",
-      "depart": "2026-12-03T18:00:00+01:00",
+      "depart": "2026-12-03T18:06:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R1/C8/participants",
-      "source_verifiee_a": "2026-12-03T10:02:49.254322+01:00",
-      "collecte_a": "2026-12-03T10:02:49.254322+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:21.220706+01:00",
+      "collecte_a": "2026-12-03T21:08:21.220706+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4505,11 +4513,11 @@
       "course": 4,
       "hippodrome": "HIPPODROME MARSEILLE PONT DE VIVAUX",
       "nom": "GRAND PRIX DE LA FEDERATION",
-      "depart": "2026-12-03T18:15:00+01:00",
+      "depart": "2026-12-03T18:22:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R4/C4/participants",
-      "source_verifiee_a": "2026-12-03T10:02:55.845323+01:00",
-      "collecte_a": "2026-12-03T10:02:55.845323+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:28.590010+01:00",
+      "collecte_a": "2026-12-03T21:08:28.590010+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4668,11 +4676,11 @@
       "course": 5,
       "hippodrome": "HIPPODROME MARSEILLE PONT DE VIVAUX",
       "nom": "PRIX DES LUCIOLES",
-      "depart": "2026-12-03T18:45:00+01:00",
+      "depart": "2026-12-03T18:49:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R4/C5/participants",
-      "source_verifiee_a": "2026-12-03T10:02:56.179490+01:00",
-      "collecte_a": "2026-12-03T10:02:56.179490+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:28.921108+01:00",
+      "collecte_a": "2026-12-03T21:08:28.921108+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4879,11 +4887,11 @@
       "course": 6,
       "hippodrome": "HIPPODROME MARSEILLE PONT DE VIVAUX",
       "nom": "PRIX DE NOVES",
-      "depart": "2026-12-03T19:15:00+01:00",
+      "depart": "2026-12-03T19:17:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R4/C6/participants",
-      "source_verifiee_a": "2026-12-03T10:02:56.441932+01:00",
-      "collecte_a": "2026-12-03T10:02:56.441932+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:29.251791+01:00",
+      "collecte_a": "2026-12-03T21:08:29.251791+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5021,8 +5029,8 @@
       "depart": "2026-12-03T19:45:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R4/C7/participants",
-      "source_verifiee_a": "2026-12-03T10:02:56.944535+01:00",
-      "collecte_a": "2026-12-03T10:02:56.944535+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:29.617897+01:00",
+      "collecte_a": "2026-12-03T21:08:29.617897+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5172,8 +5180,8 @@
       "depart": "2026-12-03T20:15:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026/R4/C8/participants",
-      "source_verifiee_a": "2026-12-03T10:02:57.200841+01:00",
-      "collecte_a": "2026-12-03T10:02:57.200841+01:00",
+      "source_verifiee_a": "2026-12-03T21:08:29.949409+01:00",
+      "collecte_a": "2026-12-03T21:08:29.949409+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5313,8 +5321,8 @@
     "courses_prevues": 32,
     "courses": 32,
     "chevaux": 390,
-    "partants": 386,
-    "non_partants": 4,
+    "partants": 381,
+    "non_partants": 9,
     "erreurs": 0
   }
 }
