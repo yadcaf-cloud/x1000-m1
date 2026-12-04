@@ -1,1074 +1,10 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-12-04T07:58:00.348477+01:00",
+  "genere_a": "2026-12-04T16:48:14.818618+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
-    {
-      "course_id": "2026-12-04-R3-C1",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-04T11:11:00+01:00",
-      "hippodrome": "HIPPODROME DE SAINT BRIEUC",
-      "classement": [
-        4,
-        16,
-        5,
-        14,
-        2
-      ],
-      "details": [
-        {
-          "numero": 4,
-          "nom": "JASMINE DU MELEUC",
-          "score_heuristique": 6.3088,
-          "forme_recente": 6.948,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "Mlle A. LEYSSENNE",
-          "entraineur": "P. GODINEAU",
-          "musique": "1a2a5a9a6a3a5a6aDaDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 16,
-          "nom": "IO DOMENICO",
-          "score_heuristique": 5.8246,
-          "forme_recente": 6.031,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "B. EPAILLARD",
-          "entraineur": "B. BLACHET",
-          "musique": "1a2aDa3a7a3a9a0a0a(25)",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 5,
-          "nom": "HEROIQUE LANCELOT",
-          "score_heuristique": 4.6639,
-          "forme_recente": 5.205,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "ANTOINE PERRIER",
-          "entraineur": "S. BESNARD",
-          "musique": "4a0a3a7a2a8a4a7a7a4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 14,
-          "nom": "HELBERT FOUTEAU",
-          "score_heuristique": 3.9963,
-          "forme_recente": 4.058,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "TH. REBUFFE",
-          "entraineur": "A. DREUX",
-          "musique": "5aDaDaDa1a3a7a2a6a8a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 2,
-          "nom": "JAVA DU MONCEL",
-          "score_heuristique": 3.6184,
-          "forme_recente": 4.21,
-          "regularite_podium": 0.125,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "Mme M. HERGNO",
-          "entraineur": "B. PELLAN",
-          "musique": "8a3a8a4aDa0a6a4a3aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 11,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-12-04-R3-C3",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-04T12:15:00+01:00",
-      "hippodrome": "HIPPODROME DE SAINT BRIEUC",
-      "classement": [
-        4,
-        13,
-        6,
-        14,
-        5
-      ],
-      "details": [
-        {
-          "numero": 4,
-          "nom": "NON STOP JIHEM",
-          "score_heuristique": 8.0739,
-          "forme_recente": 8.426,
-          "regularite_podium": 0.667,
-          "performances_lisibles": 3,
-          "gains_declares": null,
-          "jockey_driver": "Q. LUC",
-          "entraineur": "J.PH. MONCLIN",
-          "musique": "4a2a1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 13,
-          "nom": "NOUBA CAILLERIE",
-          "score_heuristique": 7.4718,
-          "forme_recente": 8.09,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 4,
-          "gains_declares": null,
-          "jockey_driver": "AURELIEN DESMARRES",
-          "entraineur": "Aurélien DESMARRES",
-          "musique": "5a1a1a4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 6,
-          "nom": "NOLDO D'ECHAL",
-          "score_heuristique": 6.988,
-          "forme_recente": 7.068,
-          "regularite_podium": 0.667,
-          "performances_lisibles": 3,
-          "gains_declares": null,
-          "jockey_driver": "A. ANDRE",
-          "entraineur": "E.M. FOURNIER",
-          "musique": "1a2aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 14,
-          "nom": "NARCOTIC",
-          "score_heuristique": 5.9229,
-          "forme_recente": 6.332,
-          "regularite_podium": 0.429,
-          "performances_lisibles": 7,
-          "gains_declares": null,
-          "jockey_driver": "R. CONGARD",
-          "entraineur": "E.M. FOURNIER",
-          "musique": "1a7a2a2a5aDaAa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 5,
-          "nom": "NILANO DE HOUELLE",
-          "score_heuristique": 5.9116,
-          "forme_recente": 6.139,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 6,
-          "gains_declares": null,
-          "jockey_driver": "ALEXANDRE BODIN",
-          "entraineur": "E. VARIN",
-          "musique": "2aDa3a6a1a6a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 11,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-12-04-R3-C4",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-04T12:50:00+01:00",
-      "hippodrome": "HIPPODROME DE SAINT BRIEUC",
-      "classement": [
-        12,
-        14,
-        11,
-        1,
-        5
-      ],
-      "details": [
-        {
-          "numero": 12,
-          "nom": "MARMARA BLEUE",
-          "score_heuristique": 6.6159,
-          "forme_recente": 7.332,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "A. POPOT",
-          "entraineur": "Alexis POPOT",
-          "musique": "4a5a2a5a3a4a1a4a5a8a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 14,
-          "nom": "MISS DAM LORRAINE",
-          "score_heuristique": 5.8801,
-          "forme_recente": 5.788,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "A. COLLETTE",
-          "entraineur": "K. LEBLANC",
-          "musique": "1aDa9a8a3a3a2a2aDa(25)",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 11,
-          "nom": "MAGIA LA TRIGALE",
-          "score_heuristique": 5.5843,
-          "forme_recente": 6.355,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "B. ANGOT",
-          "entraineur": "B. ANGOT",
-          "musique": "2a4a7a6a4a5a2aDa3aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 1,
-          "nom": "MAYA DE VAU",
-          "score_heuristique": 5.5584,
-          "forme_recente": 5.519,
-          "regularite_podium": 0.571,
-          "performances_lisibles": 7,
-          "gains_declares": null,
-          "jockey_driver": "A. MALLET",
-          "entraineur": "CH.A. MALLET",
-          "musique": "7aDa1a2a8a2a3a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 5,
-          "nom": "MILADY DU LEARD",
-          "score_heuristique": 5.2569,
-          "forme_recente": 5.009,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "ARNAUD MORIN",
-          "entraineur": "Arnaud MORIN",
-          "musique": "Da1a2aDaDa3a2a3aDa(25)",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 15,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-12-04-R3-C5",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-04T13:25:00+01:00",
-      "hippodrome": "HIPPODROME DE SAINT BRIEUC",
-      "classement": [
-        8,
-        14,
-        13,
-        6,
-        10
-      ],
-      "details": [
-        {
-          "numero": 8,
-          "nom": "MISTER BEAUVAL",
-          "score_heuristique": 7.5215,
-          "forme_recente": 7.902,
-          "regularite_podium": 0.6,
-          "performances_lisibles": 5,
-          "gains_declares": null,
-          "jockey_driver": "P. OLLITRAULT",
-          "entraineur": "N. BINET",
-          "musique": "1a1a1aDa5a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 14,
-          "nom": "METEOR PIERJI",
-          "score_heuristique": 7.5201,
-          "forme_recente": 7.838,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "A. BARRIER",
-          "entraineur": "CH.A. MARY",
-          "musique": "1a1a3a6a1aDa(25)5a2a3a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 13,
-          "nom": "MALEKOUM SEVEN",
-          "score_heuristique": 7.2287,
-          "forme_recente": 7.473,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "TH. CONSTANS",
-          "entraineur": "A. CHAVATTE",
-          "musique": "1a1a1a8a1aDa(25)0a1a3a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 6,
-          "nom": "MAUI",
-          "score_heuristique": 6.4084,
-          "forme_recente": 6.76,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "C. MEGISSIER",
-          "entraineur": "C. MEGISSIER",
-          "musique": "3a1a2aDa4a6a9a2a0aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 10,
-          "nom": "MAKAO DE REVE D'OR",
-          "score_heuristique": 6.2598,
-          "forme_recente": 6.575,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "CL. THOMAIN",
-          "entraineur": "CL. THOMAIN",
-          "musique": "5a5a9a1a8a1a1a1a7a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 14,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-12-04-R3-C6",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-04T14:00:00+01:00",
-      "hippodrome": "HIPPODROME DE SAINT BRIEUC",
-      "classement": [
-        14,
-        18,
-        8,
-        11,
-        12
-      ],
-      "details": [
-        {
-          "numero": 14,
-          "nom": "LUCKY LOVE THANA",
-          "score_heuristique": 8.0585,
-          "forme_recente": 8.511,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "P. ROULLEAU",
-          "entraineur": "P. ROULLEAU",
-          "musique": "1a1a5a2a4a5a1a3a2a(25)",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 18,
-          "nom": "L'ANGE DE BOUERE",
-          "score_heuristique": 7.25,
-          "forme_recente": 7.813,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "S. POILANE",
-          "entraineur": "S. POILANE",
-          "musique": "1a4a3a2a4a1a4aDa2a3a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 8,
-          "nom": "LAZARE DU VIF",
-          "score_heuristique": 6.3583,
-          "forme_recente": 6.698,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "J.M. GODARD",
-          "entraineur": "J.M. GODARD",
-          "musique": "4a3a4aDa3a3a2a4a6a6a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 11,
-          "nom": "LOWE DU BOUILLON",
-          "score_heuristique": 5.4545,
-          "forme_recente": 5.881,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "S. HARDY",
-          "entraineur": "S. HARDY",
-          "musique": "6a1a9a2a1aDa9a4a1a4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 12,
-          "nom": "LALDO LOUZEEN",
-          "score_heuristique": 5.2136,
-          "forme_recente": 5.267,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "A. MALLET",
-          "entraineur": "CH.A. MALLET",
-          "musique": "0a1a2a3aDa1aDa5a3a1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 13,
-      "non_partants_exclus": [
-        5
-      ],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-12-04-R3-C7",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-04T14:35:00+01:00",
-      "hippodrome": "HIPPODROME DE SAINT BRIEUC",
-      "classement": [
-        10,
-        7,
-        13,
-        9,
-        11
-      ],
-      "details": [
-        {
-          "numero": 10,
-          "nom": "KITY DE LA MORTRIE",
-          "score_heuristique": 6.9381,
-          "forme_recente": 7.11,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "A. BARRIER",
-          "entraineur": "S.G. DUPONT",
-          "musique": "4a1a3a3a1aDaDa(25)1aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 7,
-          "nom": "KARO DAIRPET",
-          "score_heuristique": 6.6986,
-          "forme_recente": 6.811,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "S. HARDY",
-          "entraineur": "D. HEON",
-          "musique": "2a2a2a0aDa1a3a5a6a4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 13,
-          "nom": "KANELLE DE TILLARD",
-          "score_heuristique": 6.343,
-          "forme_recente": 6.991,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "A. COLLETTE",
-          "entraineur": "J. BRUNEAU",
-          "musique": "1a2a3a6a0a4a4a7a0a5a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 9,
-          "nom": "KIM DE BEAUM",
-          "score_heuristique": 5.6081,
-          "forme_recente": 6.073,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "G. MONTHULE",
-          "entraineur": "P. MONTHULE",
-          "musique": "4a9a4a6a2a3a1a9a1a4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 11,
-          "nom": "KILLER DE CAHOT",
-          "score_heuristique": 5.2567,
-          "forme_recente": 5.321,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "ARNAUD DESMOTTES",
-          "entraineur": "ARNAUD DESMOTTES",
-          "musique": "Da1a5a3a3a(25)8a2aDa7a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 13,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-12-04-R3-C8",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-04T15:10:00+01:00",
-      "hippodrome": "HIPPODROME DE SAINT BRIEUC",
-      "classement": [
-        2,
-        18,
-        16,
-        10,
-        6
-      ],
-      "details": [
-        {
-          "numero": 2,
-          "nom": "JAGER BOUMBOUM",
-          "score_heuristique": 6.2794,
-          "forme_recente": 6.599,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "P. GODINEAU",
-          "entraineur": "P. GODINEAU",
-          "musique": "6a6a4a2a1a2a9a3a6aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 18,
-          "nom": "IMPERIALE MIVENCE",
-          "score_heuristique": 5.1849,
-          "forme_recente": 5.544,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "J. BALU",
-          "entraineur": "M. LECOURT",
-          "musique": "5a2aDa3a2a5a8aDa3a1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 16,
-          "nom": "JOKER D'OLAINE",
-          "score_heuristique": 5.1751,
-          "forme_recente": 4.906,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "S. MARMION",
-          "entraineur": "S. MARMION",
-          "musique": "0aDa1a3a3a6a3a2a5a3a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 10,
-          "nom": "JAG LUCAXELO",
-          "score_heuristique": 4.2865,
-          "forme_recente": 4.733,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "L. LABBE",
-          "entraineur": "Lucas LABBE",
-          "musique": "0a8a1a4a4a9a1a7a6a1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 6,
-          "nom": "INTRIGUE DE VIETTE",
-          "score_heuristique": 4.0339,
-          "forme_recente": 4.417,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "CH. HENRY",
-          "entraineur": "Ch. HENRY",
-          "musique": "0a6a2a6a6a5a0a2a8a7a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 11,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-12-04-R5-C1",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-04T15:45:00+01:00",
-      "hippodrome": "HIPPODROME DE MAUQUENCHY",
-      "classement": [
-        13,
-        12,
-        11,
-        10,
-        2
-      ],
-      "details": [
-        {
-          "numero": 13,
-          "nom": "KALINE DE VIRE",
-          "score_heuristique": 6.6248,
-          "forme_recente": 6.718,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "D. GRIMAULT",
-          "entraineur": "A.PH. GRIMAULT",
-          "musique": "2aDa1a2a6a3a3a6a(25)9a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 12,
-          "nom": "KAI LA SHA",
-          "score_heuristique": 4.9784,
-          "forme_recente": 5.598,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "J. LAVILLE",
-          "entraineur": "J. LAVILLE",
-          "musique": "7a6a4a4a7a1a2aDa0a6a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 11,
-          "nom": "HEKI DU COURTILS",
-          "score_heuristique": 4.9103,
-          "forme_recente": 5.2,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "P. QUESNEL",
-          "entraineur": "P. QUESNEL",
-          "musique": "6a3a0a3a7a9a1a6a3a0a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 10,
-          "nom": "KINGSTON DU DOME",
-          "score_heuristique": 4.7882,
-          "forme_recente": 5.36,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "MAXIME DAUGEARD",
-          "entraineur": "PH. DAUGEARD",
-          "musique": "3a2a6aDa7a5a0a6a7a8a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 2,
-          "nom": "KAIROS ECUS",
-          "score_heuristique": 4.3928,
-          "forme_recente": 4.241,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "N. POST",
-          "entraineur": "A.H. POST",
-          "musique": "Da3a2a3aDaDaDa2a4a8a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 13,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-12-04-R5-C2",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-04T16:20:00+01:00",
-      "hippodrome": "HIPPODROME DE MAUQUENCHY",
-      "classement": [
-        10,
-        3,
-        4,
-        12,
-        15
-      ],
-      "details": [
-        {
-          "numero": 10,
-          "nom": "KINGALA",
-          "score_heuristique": 7.9363,
-          "forme_recente": 8.045,
-          "regularite_podium": 0.75,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "T. BEAUVAIS",
-          "entraineur": "A. PLARD",
-          "musique": "3a5a2a1a2a3a5a2a3a2a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 3,
-          "nom": "KERYVON FARM",
-          "score_heuristique": 6.944,
-          "forme_recente": 7.118,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "GUILLAUME MARTIN",
-          "entraineur": "D. KUMPEN",
-          "musique": "1aDa5a1a2a3a4a2a0a5a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 4,
-          "nom": "KAM DEGE",
-          "score_heuristique": 6.6219,
-          "forme_recente": 7.027,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "E. DE JESUS",
-          "entraineur": "P.F. DE GRAVE",
-          "musique": "4a2a1a5aDa1a8a2a5a0a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 12,
-          "nom": "KAID DEL GREEN",
-          "score_heuristique": 6.1229,
-          "forme_recente": 6.404,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "CH. HESLOUIN",
-          "entraineur": "CH. HESLOUIN",
-          "musique": "2a4a0a1a5a0a1a3a(25)Da",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 15,
-          "nom": "KATINA DE TOUSSAC",
-          "score_heuristique": 6.0932,
-          "forme_recente": 6.054,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "S. LELIEVRE",
-          "entraineur": "S. LELIEVRE",
-          "musique": "2a5aDaDa3a2a2a2aDa4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 15,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
     {
       "course_id": "2026-12-04-R5-C3",
       "moteur": "M1",
@@ -1180,8 +116,10 @@
           ]
         }
       ],
-      "chevaux_evalues": 13,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 12,
+      "non_partants_exclus": [
+        3
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -1667,32 +605,13 @@
       "depart": "2026-12-04T19:15:00+01:00",
       "hippodrome": "HIPPODROME DE MAUQUENCHY",
       "classement": [
-        7,
         10,
         11,
         1,
-        12
+        12,
+        5
       ],
       "details": [
-        {
-          "numero": 7,
-          "nom": "NOBLE DE LA COUDRE",
-          "score_heuristique": 6.118,
-          "forme_recente": 6.398,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 4,
-          "gains_declares": null,
-          "jockey_driver": "F. GENCE",
-          "entraineur": "F. GENCE",
-          "musique": "1aDa3a4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
         {
           "numero": 10,
           "nom": "NESTOR DE VIVOIN",
@@ -1768,10 +687,31 @@
             "Aptitude au parcours non évaluée",
             "Forme de l'entourage non évaluée"
           ]
+        },
+        {
+          "numero": 5,
+          "nom": "NEPAL DES ARRIS",
+          "score_heuristique": 4.7273,
+          "forme_recente": 5.284,
+          "regularite_podium": 0.25,
+          "performances_lisibles": 8,
+          "gains_declares": null,
+          "jockey_driver": "J. FERRON",
+          "entraineur": "E. VARIN",
+          "musique": "4a3a2a8a4aDaDa0a5aDa",
+          "limites": [
+            "Distance non évaluée",
+            "Terrain non évalué",
+            "Opposition non évaluée",
+            "Aptitude au parcours non évaluée",
+            "Forme de l'entourage non évaluée"
+          ]
         }
       ],
-      "chevaux_evalues": 12,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 11,
+      "non_partants_exclus": [
+        7
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -1889,7 +829,9 @@
         }
       ],
       "chevaux_evalues": 11,
-      "non_partants_exclus": [],
+      "non_partants_exclus": [
+        9
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -2370,40 +1312,76 @@
   ],
   "courses_ecartees": [
     {
+      "course_id": "2026-12-04-R3-C1",
+      "raison": "Départ passé ou trop proche"
+    },
+    {
       "course_id": "2026-12-04-R3-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-04-R3-C3",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-04-R4-C1",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-04-R3-C4",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-04-R4-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-04-R3-C5",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-04-R4-C3",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-04-R3-C6",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-04-R4-C4",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-04-R3-C7",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-04-R4-C5",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-04-R3-C8",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-04-R4-C6",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-04-R5-C1",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-04-R4-C7",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-04-R5-C2",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-04-R4-C8",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-04-R5-C6",
@@ -2418,7 +1396,7 @@
       "raison": "Moins de cinq chevaux avec historique exploitable"
     }
   ],
-  "nombre_propositions": 20,
+  "nombre_propositions": 11,
   "aucune_modification_figes": true,
   "validation_sportive_humaine": false,
   "avertissement": "Scores heuristiques non validés ; aucun FIGÉ, pari ou pronostic officiel publié."
