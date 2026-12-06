@@ -1,7 +1,7 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-12-06T03:14:17.843734+01:00",
+  "genere_a": "2026-12-06T11:25:59.388645+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
@@ -3327,9 +3327,9 @@
       "classement": [
         6,
         2,
-        14,
         4,
-        5
+        5,
+        11
       ],
       "details": [
         {
@@ -3362,25 +3362,6 @@
           "jockey_driver": "P.PH. PLOQUIN",
           "entraineur": "W. NIMCZYK",
           "musique": "4a4a1a1a2a4a1a1a1a0a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 14,
-          "nom": "KISS ME AGAIN",
-          "score_heuristique": 7.6395,
-          "forme_recente": 7.674,
-          "regularite_podium": 0.75,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "A. BARRIER",
-          "entraineur": "K. CHAMPENOIS",
-          "musique": "1a1a3aDa3a(25)1a2a9a1a",
           "limites": [
             "Distance non évaluée",
             "Terrain non évalué",
@@ -3426,10 +3407,31 @@
             "Aptitude au parcours non évaluée",
             "Forme de l'entourage non évaluée"
           ]
+        },
+        {
+          "numero": 11,
+          "nom": "KAISER",
+          "score_heuristique": 4.5176,
+          "forme_recente": 4.709,
+          "regularite_podium": 0.375,
+          "performances_lisibles": 8,
+          "gains_declares": null,
+          "jockey_driver": "F. NIVARD",
+          "entraineur": "F. NIVARD",
+          "musique": "6aDa9a6a3a2a1a7a1aDa",
+          "limites": [
+            "Distance non évaluée",
+            "Terrain non évalué",
+            "Opposition non évaluée",
+            "Aptitude au parcours non évaluée",
+            "Forme de l'entourage non évaluée"
+          ]
         }
       ],
-      "chevaux_evalues": 12,
+      "chevaux_evalues": 10,
       "non_partants_exclus": [
+        13,
+        14,
         15
       ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
@@ -3677,15 +3679,15 @@
   "courses_ecartees": [
     {
       "course_id": "2026-12-06-R3-C1",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-06-R3-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-06-R4-C1",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-06-R3-C3",
