@@ -2,14 +2,14 @@
   "version": "M1-AUTONOMIE-1.7",
   "moteur": "M1",
   "date": "2026-12-07",
-  "genere_a": "2026-12-07T09:59:36.697186+01:00",
+  "genere_a": "2026-12-07T23:43:29.557548+01:00",
   "statut": "AUCUNE_NOUVELLE_DECISION",
   "source": "PMU",
-  "collecte_a": "2026-12-07T09:59:22.260126+01:00",
+  "collecte_a": "2026-12-07T23:43:15.551166+01:00",
   "courses_collectees": 37,
   "courses_importees": 37,
   "courses_en_base": 1534,
-  "propositions_sportives": 22,
+  "propositions_sportives": 0,
   "decisions_nouvelles": 0,
   "decisions_total": 745,
   "figes_total": 0,
@@ -18,155 +18,155 @@
   "courses_ecartees": [
     {
       "course_id": "2026-12-07-R3-C1",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R3-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R3-C3",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R3-C4",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R3-C5",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R1-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R3-C6",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R3-C7",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R4-C1",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R4-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R4-C3",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R4-C4",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R4-C5",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R4-C6",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-07-R4-C7",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R8-C1",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R3-C4",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R8-C2",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R1-C1",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R8-C3",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R3-C5",
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R1-C2",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R8-C4",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R3-C6",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R1-C3",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R8-C5",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R3-C7",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R1-C4",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R8-C6",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
-      "course_id": "2026-12-07-R8-C7",
-      "raison": "Decision existante"
+      "course_id": "2026-12-07-R4-C1",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R1-C5",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R8-C7",
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R4-C2",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R1-C6",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R4-C3",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R1-C7",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R4-C4",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R1-C8",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R4-C5",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R6-C1",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R4-C6",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R6-C2",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-07-R4-C7",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R6-C3",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R6-C4",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R6-C5",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R6-C6",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R6-C7",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-07-R6-C8",
-      "raison": "Decision existante"
+      "raison": "Départ passé ou trop proche"
     }
   ],
   "import_diagnostic": {
-    "date": "2026-12-07T09:59:36.622661+01:00",
+    "date": "2026-12-07T23:43:29.453736+01:00",
     "version": "M1-6.0",
     "importees": 37,
     "rejetees": [],
