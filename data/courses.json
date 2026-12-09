@@ -317513,8 +317513,8 @@
     "discipline": null,
     "depart": "2026-12-09T11:45:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R2/C1/participants",
-    "source_verifiee_a": "2026-12-09T05:22:35.220231+01:00",
-    "collecte_a": "2026-12-09T05:22:35.220231+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:04.730519+01:00",
+    "collecte_a": "2026-12-09T19:07:04.730519+01:00",
     "formules": [],
     "partants": [
       {
@@ -317554,7 +317554,7 @@
         "statut": "PARTANT",
         "musique": null,
         "jockey": null,
-        "driver": "A.RENARD",
+        "driver": "T. DUMOUCH",
         "entraineur": "J.DELAUNAY (S)",
         "ferrure": null,
         "observations": null,
@@ -317569,7 +317569,7 @@
         "statut": "PARTANT",
         "musique": null,
         "jockey": null,
-        "driver": "F.GILES",
+        "driver": "O. JOUIN",
         "entraineur": "J.DELAUNAY (S)",
         "ferrure": null,
         "observations": null,
@@ -317648,8 +317648,8 @@
     "discipline": null,
     "depart": "2026-12-09T12:15:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R2/C2/participants",
-    "source_verifiee_a": "2026-12-09T05:22:35.634957+01:00",
-    "collecte_a": "2026-12-09T05:22:35.634957+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:05.147605+01:00",
+    "collecte_a": "2026-12-09T19:07:05.147605+01:00",
     "formules": [],
     "partants": [
       {
@@ -317794,7 +317794,7 @@
         "statut": "PARTANT",
         "musique": null,
         "jockey": null,
-        "driver": "A.RENARD",
+        "driver": "C. RIOU",
         "entraineur": "J.DELAUNAY (S)",
         "ferrure": null,
         "observations": null,
@@ -317854,7 +317854,7 @@
         "statut": "PARTANT",
         "musique": null,
         "jockey": null,
-        "driver": "G.MEUNIER",
+        "driver": "M. HERVE",
         "entraineur": "D.BRESSOU",
         "ferrure": null,
         "observations": null,
@@ -317869,7 +317869,7 @@
         "statut": "PARTANT",
         "musique": null,
         "jockey": null,
-        "driver": "F.GILES",
+        "driver": "L. ZULIANI",
         "entraineur": "N. GEORGE & A. ZETTERHOLM",
         "ferrure": null,
         "observations": null,
@@ -317886,10 +317886,10 @@
     "hippodrome": "HIPPODROME DE PAU",
     "nom": "PRIX HUBERT DE NAVAILLES",
     "discipline": null,
-    "depart": "2026-12-09T12:49:00+01:00",
+    "depart": "2026-12-09T12:51:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R2/C3/participants",
-    "source_verifiee_a": "2026-12-09T05:22:36.033080+01:00",
-    "collecte_a": "2026-12-09T05:22:36.033080+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:05.579500+01:00",
+    "collecte_a": "2026-12-09T19:07:05.579500+01:00",
     "formules": [],
     "partants": [
       {
@@ -317899,7 +317899,7 @@
         "statut": "PARTANT",
         "musique": "Tc2c4c1c1c(25)1c(24)2c1c",
         "jockey": null,
-        "driver": "F.GILES",
+        "driver": "T. DUMOUCH",
         "entraineur": "E.CLAYEUX (S)",
         "ferrure": null,
         "observations": null,
@@ -318036,17 +318036,17 @@
     "hippodrome": "HIPPODROME DE PAU",
     "nom": "PRIX D'HASTINGUES",
     "discipline": null,
-    "depart": "2026-12-09T13:27:00+01:00",
+    "depart": "2026-12-09T13:29:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R2/C4/participants",
-    "source_verifiee_a": "2026-12-09T05:22:36.671279+01:00",
-    "collecte_a": "2026-12-09T05:22:36.671279+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:05.995155+01:00",
+    "collecte_a": "2026-12-09T19:07:05.995155+01:00",
     "formules": [],
     "partants": [
       {
         "numero": 1,
         "nom": "MOLOTOF COCKTAIL",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": "8h1p",
         "jockey": null,
         "driver": "G.FAIVRE-PICON",
@@ -318150,8 +318150,8 @@
       {
         "numero": 8,
         "nom": "LA VICOMTESSE",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": null,
         "jockey": null,
         "driver": "J.DEROUET",
@@ -318188,8 +318188,8 @@
     "discipline": null,
     "depart": "2026-12-09T13:55:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R1/C1/participants",
-    "source_verifiee_a": "2026-12-09T05:22:30.497531+01:00",
-    "collecte_a": "2026-12-09T05:22:30.497531+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:01.034201+01:00",
+    "collecte_a": "2026-12-09T19:07:01.034201+01:00",
     "formules": [],
     "partants": [
       {
@@ -318413,8 +318413,8 @@
     "discipline": null,
     "depart": "2026-12-09T14:12:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R2/C5/participants",
-    "source_verifiee_a": "2026-12-09T05:22:37.045536+01:00",
-    "collecte_a": "2026-12-09T05:22:37.045536+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:06.423773+01:00",
+    "collecte_a": "2026-12-09T19:07:06.423773+01:00",
     "formules": [],
     "partants": [
       {
@@ -318529,7 +318529,7 @@
         "statut": "PARTANT",
         "musique": "Ts(25)6s6h3s2s(24)3s1sAs",
         "jockey": null,
-        "driver": "T.BEAURAIN",
+        "driver": "T. DUMOUCH",
         "entraineur": "J.DELAUNAY (S)",
         "ferrure": null,
         "observations": null,
@@ -318546,10 +318546,10 @@
     "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
     "nom": "PRIX DE GASCOGNE",
     "discipline": null,
-    "depart": "2026-12-09T14:30:00+01:00",
+    "depart": "2026-12-09T14:32:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R1/C2/participants",
-    "source_verifiee_a": "2026-12-09T05:22:31.336221+01:00",
-    "collecte_a": "2026-12-09T05:22:31.336221+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:01.574125+01:00",
+    "collecte_a": "2026-12-09T19:07:01.574125+01:00",
     "formules": [],
     "partants": [
       {
@@ -318698,8 +318698,8 @@
     "discipline": null,
     "depart": "2026-12-09T14:47:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R2/C6/participants",
-    "source_verifiee_a": "2026-12-09T05:22:37.699367+01:00",
-    "collecte_a": "2026-12-09T05:22:37.699367+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:06.829544+01:00",
+    "collecte_a": "2026-12-09T19:07:06.829544+01:00",
     "formules": [],
     "partants": [
       {
@@ -318724,7 +318724,7 @@
         "statut": "PARTANT",
         "musique": "1p1s3h",
         "jockey": null,
-        "driver": "T.BEAURAIN",
+        "driver": "T. CHEVILLARD",
         "entraineur": "F.FOUCHER",
         "ferrure": null,
         "observations": null,
@@ -318754,7 +318754,7 @@
         "statut": "PARTANT",
         "musique": "4h7h",
         "jockey": null,
-        "driver": "A.RENARD",
+        "driver": "L. BRECHET",
         "entraineur": "N.VERGNE (S)",
         "ferrure": null,
         "observations": null,
@@ -318818,8 +318818,8 @@
     "discipline": null,
     "depart": "2026-12-09T15:05:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R1/C3/participants",
-    "source_verifiee_a": "2026-12-09T05:22:32.056108+01:00",
-    "collecte_a": "2026-12-09T05:22:32.056108+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:02.046167+01:00",
+    "collecte_a": "2026-12-09T19:07:02.046167+01:00",
     "formules": [],
     "partants": [
       {
@@ -318998,8 +318998,8 @@
     "discipline": null,
     "depart": "2026-12-09T15:22:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R2/C7/participants",
-    "source_verifiee_a": "2026-12-09T05:22:38.033827+01:00",
-    "collecte_a": "2026-12-09T05:22:38.033827+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:07.234013+01:00",
+    "collecte_a": "2026-12-09T19:07:07.234013+01:00",
     "formules": [],
     "partants": [
       {
@@ -319148,8 +319148,8 @@
     "discipline": null,
     "depart": "2026-12-09T15:40:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R1/C4/participants",
-    "source_verifiee_a": "2026-12-09T05:22:32.458671+01:00",
-    "collecte_a": "2026-12-09T05:22:32.458671+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:02.567137+01:00",
+    "collecte_a": "2026-12-09T19:07:02.567137+01:00",
     "formules": [],
     "partants": [
       {
@@ -319358,8 +319358,8 @@
     "discipline": null,
     "depart": "2026-12-09T15:57:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R2/C8/participants",
-    "source_verifiee_a": "2026-12-09T05:22:38.370406+01:00",
-    "collecte_a": "2026-12-09T05:22:38.370406+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:07.665194+01:00",
+    "collecte_a": "2026-12-09T19:07:07.665194+01:00",
     "formules": [],
     "partants": [
       {
@@ -319414,7 +319414,7 @@
         "statut": "PARTANT",
         "musique": "3h1h6h6h2h",
         "jockey": null,
-        "driver": "C.LEFEBVRE",
+        "driver": "L. BRECHET",
         "entraineur": "SOURDEAU DE BEAUREGARD (S",
         "ferrure": null,
         "observations": null,
@@ -319474,7 +319474,7 @@
         "statut": "PARTANT",
         "musique": "8h6hTh3h3h5h5h(25)3h2h",
         "jockey": null,
-        "driver": "T.BEAURAIN",
+        "driver": "J. CHARRON",
         "entraineur": "H.MERIENNE (S)",
         "ferrure": null,
         "observations": null,
@@ -319489,7 +319489,7 @@
         "statut": "PARTANT",
         "musique": "8h9hAh2h1hTh",
         "jockey": null,
-        "driver": "A.RENARD",
+        "driver": "A. DUVACHER",
         "entraineur": "E.GRALL (S)",
         "ferrure": null,
         "observations": null,
@@ -319551,10 +319551,10 @@
     "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
     "nom": "PRIX DE CANCALE",
     "discipline": null,
-    "depart": "2026-12-09T16:15:00+01:00",
+    "depart": "2026-12-09T16:18:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R1/C5/participants",
-    "source_verifiee_a": "2026-12-09T05:22:32.865515+01:00",
-    "collecte_a": "2026-12-09T05:22:32.865515+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:02.956909+01:00",
+    "collecte_a": "2026-12-09T19:07:02.956909+01:00",
     "formules": [],
     "partants": [
       {
@@ -319791,10 +319791,10 @@
     "hippodrome": "HIPPODROME DE LYON LA SOIE",
     "nom": "PRIX DE CHAMPAGNE-ARDENNE",
     "discipline": null,
-    "depart": "2026-12-09T16:32:00+01:00",
+    "depart": "2026-12-09T16:35:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R4/C1/participants",
-    "source_verifiee_a": "2026-12-09T05:22:38.851162+01:00",
-    "collecte_a": "2026-12-09T05:22:38.851162+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:08.050517+01:00",
+    "collecte_a": "2026-12-09T19:07:08.050517+01:00",
     "formules": [],
     "partants": [
       {
@@ -320016,10 +320016,10 @@
     "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
     "nom": "PRIX DE SEICHES-SUR-LE-LOIR",
     "discipline": null,
-    "depart": "2026-12-09T16:50:00+01:00",
+    "depart": "2026-12-09T16:52:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R1/C6/participants",
-    "source_verifiee_a": "2026-12-09T05:22:33.683041+01:00",
-    "collecte_a": "2026-12-09T05:22:33.683041+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:03.336740+01:00",
+    "collecte_a": "2026-12-09T19:07:03.336740+01:00",
     "formules": [],
     "partants": [
       {
@@ -320151,10 +320151,10 @@
     "hippodrome": "HIPPODROME DE LYON LA SOIE",
     "nom": "PRIX DE LA CREUSE",
     "discipline": null,
-    "depart": "2026-12-09T17:07:00+01:00",
+    "depart": "2026-12-09T17:08:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R4/C2/participants",
-    "source_verifiee_a": "2026-12-09T05:22:39.239599+01:00",
-    "collecte_a": "2026-12-09T05:22:39.239599+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:08.452310+01:00",
+    "collecte_a": "2026-12-09T19:07:08.452310+01:00",
     "formules": [],
     "partants": [
       {
@@ -320376,10 +320376,10 @@
     "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
     "nom": "PRIX DE COLOMBES",
     "discipline": null,
-    "depart": "2026-12-09T17:25:00+01:00",
+    "depart": "2026-12-09T17:27:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R1/C7/participants",
-    "source_verifiee_a": "2026-12-09T05:22:34.079006+01:00",
-    "collecte_a": "2026-12-09T05:22:34.079006+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:03.692465+01:00",
+    "collecte_a": "2026-12-09T19:07:03.692465+01:00",
     "formules": [],
     "partants": [
       {
@@ -320595,8 +320595,8 @@
       {
         "numero": 15,
         "nom": "LOTUS DU RIB",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": "Dm2aDm3a1mDa7a1aDa1a",
         "jockey": null,
         "driver": "N. PERRON",
@@ -320661,10 +320661,10 @@
     "hippodrome": "HIPPODROME DE LYON LA SOIE",
     "nom": "PRIX DES FLANDRES",
     "discipline": null,
-    "depart": "2026-12-09T17:42:00+01:00",
+    "depart": "2026-12-09T17:43:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R4/C3/participants",
-    "source_verifiee_a": "2026-12-09T05:22:39.573800+01:00",
-    "collecte_a": "2026-12-09T05:22:39.573800+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:08.836776+01:00",
+    "collecte_a": "2026-12-09T19:07:08.836776+01:00",
     "formules": [],
     "partants": [
       {
@@ -320888,8 +320888,8 @@
     "discipline": null,
     "depart": "2026-12-09T18:00:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R1/C8/participants",
-    "source_verifiee_a": "2026-12-09T05:22:34.880283+01:00",
-    "collecte_a": "2026-12-09T05:22:34.880283+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:04.290725+01:00",
+    "collecte_a": "2026-12-09T19:07:04.290725+01:00",
     "formules": [],
     "partants": [
       {
@@ -321096,10 +321096,10 @@
     "hippodrome": "HIPPODROME DE LYON LA SOIE",
     "nom": "PRIX DE L'OISE",
     "discipline": null,
-    "depart": "2026-12-09T18:15:00+01:00",
+    "depart": "2026-12-09T18:17:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R4/C4/participants",
-    "source_verifiee_a": "2026-12-09T05:22:39.951498+01:00",
-    "collecte_a": "2026-12-09T05:22:39.951498+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:09.241196+01:00",
+    "collecte_a": "2026-12-09T19:07:09.241196+01:00",
     "formules": [],
     "partants": [
       {
@@ -321351,10 +321351,10 @@
     "hippodrome": "HIPPODROME DE LYON LA SOIE",
     "nom": "PRIX DE L'ESTUAIRE",
     "discipline": null,
-    "depart": "2026-12-09T18:45:00+01:00",
+    "depart": "2026-12-09T18:47:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R4/C5/participants",
-    "source_verifiee_a": "2026-12-09T05:22:40.317110+01:00",
-    "collecte_a": "2026-12-09T05:22:40.317110+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:09.650297+01:00",
+    "collecte_a": "2026-12-09T19:07:09.650297+01:00",
     "formules": [],
     "partants": [
       {
@@ -321531,10 +321531,10 @@
     "hippodrome": "HIPPODROME DE LYON LA SOIE",
     "nom": "PRIX DE DEVOLUY",
     "discipline": null,
-    "depart": "2026-12-09T19:15:00+01:00",
+    "depart": "2026-12-09T19:17:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R4/C6/participants",
-    "source_verifiee_a": "2026-12-09T05:22:40.801817+01:00",
-    "collecte_a": "2026-12-09T05:22:40.801817+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:10.183329+01:00",
+    "collecte_a": "2026-12-09T19:07:10.183329+01:00",
     "formules": [],
     "partants": [
       {
@@ -321773,8 +321773,8 @@
     "discipline": null,
     "depart": "2026-12-09T19:45:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R4/C7/participants",
-    "source_verifiee_a": "2026-12-09T05:22:41.140495+01:00",
-    "collecte_a": "2026-12-09T05:22:41.140495+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:10.621557+01:00",
+    "collecte_a": "2026-12-09T19:07:10.621557+01:00",
     "formules": [],
     "partants": [
       {
@@ -322028,8 +322028,8 @@
     "discipline": null,
     "depart": "2026-12-09T20:15:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026/R4/C8/participants",
-    "source_verifiee_a": "2026-12-09T05:22:41.548025+01:00",
-    "collecte_a": "2026-12-09T05:22:41.548025+01:00",
+    "source_verifiee_a": "2026-12-09T19:07:11.010174+01:00",
+    "collecte_a": "2026-12-09T19:07:11.010174+01:00",
     "formules": [],
     "partants": [
       {
