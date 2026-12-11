@@ -1,7 +1,7 @@
 {
   "version": "M1-PMU-COLLECTE-2.0",
   "date": "2026-12-11",
-  "collecte_a": "2026-12-11T01:41:10.919849+01:00",
+  "collecte_a": "2026-12-11T12:06:40.520570+01:00",
   "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
   "statut": "OK",
   "courses": [
@@ -15,8 +15,8 @@
       "depart": "2026-12-11T11:16:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R3/C1/participants",
-      "source_verifiee_a": "2026-12-11T01:41:18.846042+01:00",
-      "collecte_a": "2026-12-11T01:41:18.846042+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:46.342234+01:00",
+      "collecte_a": "2026-12-11T12:06:46.342234+01:00",
       "partants": [
         {
           "numero": 1,
@@ -214,8 +214,8 @@
       "depart": "2026-12-11T11:32:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R2/C1/participants",
-      "source_verifiee_a": "2026-12-11T01:41:15.713171+01:00",
-      "collecte_a": "2026-12-11T01:41:15.713171+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:43.831914+01:00",
+      "collecte_a": "2026-12-11T12:06:43.831914+01:00",
       "partants": [
         {
           "numero": 1,
@@ -317,8 +317,8 @@
       "depart": "2026-12-11T11:48:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R3/C2/participants",
-      "source_verifiee_a": "2026-12-11T01:41:19.144589+01:00",
-      "collecte_a": "2026-12-11T01:41:19.144589+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:46.761559+01:00",
+      "collecte_a": "2026-12-11T12:06:46.761559+01:00",
       "partants": [
         {
           "numero": 1,
@@ -335,8 +335,8 @@
         {
           "numero": 2,
           "nom": "MEMPHIS NEMO",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "Dm4m7mDm5m4m2m6mDaDm",
           "jockey": null,
           "driver": "CL. FRECELLE",
@@ -490,8 +490,10 @@
         }
       ],
       "nombre_participants": 14,
-      "nombre_partants": 14,
-      "non_partants": [],
+      "nombre_partants": 13,
+      "non_partants": [
+        2
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -504,8 +506,8 @@
       "depart": "2026-12-11T12:04:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R2/C2/participants",
-      "source_verifiee_a": "2026-12-11T01:41:16.249347+01:00",
-      "collecte_a": "2026-12-11T01:41:16.249347+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:44.110643+01:00",
+      "collecte_a": "2026-12-11T12:06:44.110643+01:00",
       "partants": [
         {
           "numero": 1,
@@ -619,8 +621,8 @@
       "depart": "2026-12-11T12:20:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R3/C3/participants",
-      "source_verifiee_a": "2026-12-11T01:41:19.556854+01:00",
-      "collecte_a": "2026-12-11T01:41:19.556854+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:47.028425+01:00",
+      "collecte_a": "2026-12-11T12:06:47.028425+01:00",
       "partants": [
         {
           "numero": 1,
@@ -673,8 +675,8 @@
         {
           "numero": 5,
           "nom": "NAJA DU PONT",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "9aDa2a3a7a3a",
           "jockey": null,
           "driver": "E. RAFFIN",
@@ -816,8 +818,10 @@
         }
       ],
       "nombre_participants": 16,
-      "nombre_partants": 16,
-      "non_partants": [],
+      "nombre_partants": 15,
+      "non_partants": [
+        5
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -830,8 +834,8 @@
       "depart": "2026-12-11T12:36:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R2/C3/participants",
-      "source_verifiee_a": "2026-12-11T01:41:16.693590+01:00",
-      "collecte_a": "2026-12-11T01:41:16.693590+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:44.379480+01:00",
+      "collecte_a": "2026-12-11T12:06:44.379480+01:00",
       "partants": [
         {
           "numero": 1,
@@ -945,8 +949,8 @@
       "depart": "2026-12-11T12:52:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R3/C4/participants",
-      "source_verifiee_a": "2026-12-11T01:41:19.854474+01:00",
-      "collecte_a": "2026-12-11T01:41:19.854474+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:47.313407+01:00",
+      "collecte_a": "2026-12-11T12:06:47.313407+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1158,8 +1162,8 @@
       "depart": "2026-12-11T13:08:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R2/C4/participants",
-      "source_verifiee_a": "2026-12-11T01:41:17.072238+01:00",
-      "collecte_a": "2026-12-11T01:41:17.072238+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:44.650070+01:00",
+      "collecte_a": "2026-12-11T12:06:44.650070+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1285,8 +1289,8 @@
       "depart": "2026-12-11T13:25:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R3/C5/participants",
-      "source_verifiee_a": "2026-12-11T01:41:20.148433+01:00",
-      "collecte_a": "2026-12-11T01:41:20.148433+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:47.580405+01:00",
+      "collecte_a": "2026-12-11T12:06:47.580405+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1411,8 +1415,8 @@
         {
           "numero": 11,
           "nom": "MEZCAL",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "1aDa3a3a7a1aDa9a7aDa",
           "jockey": null,
           "driver": "L.J. LEGROS",
@@ -1446,8 +1450,10 @@
         }
       ],
       "nombre_participants": 13,
-      "nombre_partants": 13,
-      "non_partants": [],
+      "nombre_partants": 12,
+      "non_partants": [
+        11
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -1460,8 +1466,8 @@
       "depart": "2026-12-11T13:43:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R2/C5/participants",
-      "source_verifiee_a": "2026-12-11T01:41:17.490432+01:00",
-      "collecte_a": "2026-12-11T01:41:17.490432+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:45.054395+01:00",
+      "collecte_a": "2026-12-11T12:06:45.054395+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1490,8 +1496,8 @@
         {
           "numero": 3,
           "nom": "KENDELYA",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "Ah7p7p8p4p7p8p5p7p",
           "jockey": null,
           "driver": "L.BEAUBOIS",
@@ -1538,8 +1544,8 @@
         {
           "numero": 7,
           "nom": "PARAMORE",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "8p",
           "jockey": null,
           "driver": "T.BEAURAIN",
@@ -1609,8 +1615,11 @@
         }
       ],
       "nombre_participants": 12,
-      "nombre_partants": 12,
-      "non_partants": [],
+      "nombre_partants": 10,
+      "non_partants": [
+        3,
+        7
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -1623,8 +1632,8 @@
       "depart": "2026-12-11T14:00:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R3/C6/participants",
-      "source_verifiee_a": "2026-12-11T01:41:20.433965+01:00",
-      "collecte_a": "2026-12-11T01:41:20.433965+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:47.847530+01:00",
+      "collecte_a": "2026-12-11T12:06:47.847530+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1834,8 +1843,8 @@
       "depart": "2026-12-11T14:18:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R2/C6/participants",
-      "source_verifiee_a": "2026-12-11T01:41:17.916704+01:00",
-      "collecte_a": "2026-12-11T01:41:17.916704+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:45.442716+01:00",
+      "collecte_a": "2026-12-11T12:06:45.442716+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1961,8 +1970,8 @@
       "depart": "2026-12-11T14:35:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R3/C7/participants",
-      "source_verifiee_a": "2026-12-11T01:41:20.820506+01:00",
-      "collecte_a": "2026-12-11T01:41:20.820506+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:48.119204+01:00",
+      "collecte_a": "2026-12-11T12:06:48.119204+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2172,8 +2181,8 @@
       "depart": "2026-12-11T14:53:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R2/C7/participants",
-      "source_verifiee_a": "2026-12-11T01:41:18.214977+01:00",
-      "collecte_a": "2026-12-11T01:41:18.214977+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:45.804913+01:00",
+      "collecte_a": "2026-12-11T12:06:45.804913+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2347,8 +2356,8 @@
       "depart": "2026-12-11T15:10:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R3/C8/participants",
-      "source_verifiee_a": "2026-12-11T01:41:21.135794+01:00",
-      "collecte_a": "2026-12-11T01:41:21.135794+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:48.455129+01:00",
+      "collecte_a": "2026-12-11T12:06:48.455129+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2570,8 +2579,8 @@
       "depart": "2026-12-11T15:28:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R2/C8/participants",
-      "source_verifiee_a": "2026-12-11T01:41:18.547470+01:00",
-      "collecte_a": "2026-12-11T01:41:18.547470+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:46.071960+01:00",
+      "collecte_a": "2026-12-11T12:06:46.071960+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2745,8 +2754,8 @@
       "depart": "2026-12-11T15:45:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R4/C1/participants",
-      "source_verifiee_a": "2026-12-11T01:41:21.444667+01:00",
-      "collecte_a": "2026-12-11T01:41:21.444667+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:48.723563+01:00",
+      "collecte_a": "2026-12-11T12:06:48.723563+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2956,8 +2965,8 @@
       "depart": "2026-12-11T16:03:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R1/C1/participants",
-      "source_verifiee_a": "2026-12-11T01:41:11.902285+01:00",
-      "collecte_a": "2026-12-11T01:41:11.902285+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:41.386260+01:00",
+      "collecte_a": "2026-12-11T12:06:41.386260+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3169,8 +3178,8 @@
       "depart": "2026-12-11T16:20:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R4/C2/participants",
-      "source_verifiee_a": "2026-12-11T01:41:21.943273+01:00",
-      "collecte_a": "2026-12-11T01:41:21.943273+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:49.157037+01:00",
+      "collecte_a": "2026-12-11T12:06:49.157037+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3380,8 +3389,8 @@
       "depart": "2026-12-11T16:38:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R1/C2/participants",
-      "source_verifiee_a": "2026-12-11T01:41:12.518180+01:00",
-      "collecte_a": "2026-12-11T01:41:12.518180+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:41.664964+01:00",
+      "collecte_a": "2026-12-11T12:06:41.664964+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3591,8 +3600,8 @@
       "depart": "2026-12-11T16:55:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R4/C3/participants",
-      "source_verifiee_a": "2026-12-11T01:41:22.258606+01:00",
-      "collecte_a": "2026-12-11T01:41:22.258606+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:49.426056+01:00",
+      "collecte_a": "2026-12-11T12:06:49.426056+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3802,8 +3811,8 @@
       "depart": "2026-12-11T17:13:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R1/C3/participants",
-      "source_verifiee_a": "2026-12-11T01:41:13.034938+01:00",
-      "collecte_a": "2026-12-11T01:41:13.034938+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:41.932569+01:00",
+      "collecte_a": "2026-12-11T12:06:41.932569+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4013,8 +4022,8 @@
       "depart": "2026-12-11T17:30:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R4/C4/participants",
-      "source_verifiee_a": "2026-12-11T01:41:22.699228+01:00",
-      "collecte_a": "2026-12-11T01:41:22.699228+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:49.694609+01:00",
+      "collecte_a": "2026-12-11T12:06:49.694609+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4224,8 +4233,8 @@
       "depart": "2026-12-11T17:48:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R1/C4/participants",
-      "source_verifiee_a": "2026-12-11T01:41:13.536948+01:00",
-      "collecte_a": "2026-12-11T01:41:13.536948+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:42.316918+01:00",
+      "collecte_a": "2026-12-11T12:06:42.316918+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4435,8 +4444,8 @@
       "depart": "2026-12-11T18:05:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R4/C5/participants",
-      "source_verifiee_a": "2026-12-11T01:41:22.997824+01:00",
-      "collecte_a": "2026-12-11T01:41:22.997824+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:49.993742+01:00",
+      "collecte_a": "2026-12-11T12:06:49.993742+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4622,8 +4631,8 @@
       "depart": "2026-12-11T18:23:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R1/C5/participants",
-      "source_verifiee_a": "2026-12-11T01:41:13.927785+01:00",
-      "collecte_a": "2026-12-11T01:41:13.927785+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:42.594366+01:00",
+      "collecte_a": "2026-12-11T12:06:42.594366+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4833,8 +4842,8 @@
       "depart": "2026-12-11T18:40:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R4/C6/participants",
-      "source_verifiee_a": "2026-12-11T01:41:23.380357+01:00",
-      "collecte_a": "2026-12-11T01:41:23.380357+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:50.271647+01:00",
+      "collecte_a": "2026-12-11T12:06:50.271647+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5068,8 +5077,8 @@
       "depart": "2026-12-11T18:58:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R1/C6/participants",
-      "source_verifiee_a": "2026-12-11T01:41:14.312308+01:00",
-      "collecte_a": "2026-12-11T01:41:14.312308+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:42.892911+01:00",
+      "collecte_a": "2026-12-11T12:06:42.892911+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5255,8 +5264,8 @@
       "depart": "2026-12-11T19:15:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R4/C7/participants",
-      "source_verifiee_a": "2026-12-11T01:41:23.680873+01:00",
-      "collecte_a": "2026-12-11T01:41:23.680873+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:50.540302+01:00",
+      "collecte_a": "2026-12-11T12:06:50.540302+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5442,8 +5451,8 @@
       "depart": "2026-12-11T19:33:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R1/C7/participants",
-      "source_verifiee_a": "2026-12-11T01:41:14.588809+01:00",
-      "collecte_a": "2026-12-11T01:41:14.588809+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:43.277028+01:00",
+      "collecte_a": "2026-12-11T12:06:43.277028+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5593,8 +5602,8 @@
       "depart": "2026-12-11T19:50:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R4/C8/participants",
-      "source_verifiee_a": "2026-12-11T01:41:23.954255+01:00",
-      "collecte_a": "2026-12-11T01:41:23.954255+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:50.839336+01:00",
+      "collecte_a": "2026-12-11T12:06:50.839336+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5804,8 +5813,8 @@
       "depart": "2026-12-11T20:15:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026/R1/C8/participants",
-      "source_verifiee_a": "2026-12-11T01:41:15.220956+01:00",
-      "collecte_a": "2026-12-11T01:41:15.220956+01:00",
+      "source_verifiee_a": "2026-12-11T12:06:43.549490+01:00",
+      "collecte_a": "2026-12-11T12:06:43.549490+01:00",
       "partants": [
         {
           "numero": 1,
@@ -6018,8 +6027,8 @@
     "courses_prevues": 32,
     "courses": 32,
     "chevaux": 449,
-    "partants": 447,
-    "non_partants": 2,
+    "partants": 442,
+    "non_partants": 7,
     "erreurs": 0
   }
 }
