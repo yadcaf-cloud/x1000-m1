@@ -1,7 +1,7 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-12-13T00:31:06.549104+01:00",
+  "genere_a": "2026-12-13T11:13:16.567808+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
@@ -2242,8 +2242,10 @@
           ]
         }
       ],
-      "chevaux_evalues": 9,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 8,
+      "non_partants_exclus": [
+        6
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -2951,7 +2953,9 @@
         }
       ],
       "chevaux_evalues": 11,
-      "non_partants_exclus": [],
+      "non_partants_exclus": [
+        10
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -3681,7 +3685,7 @@
         12,
         5,
         3,
-        16
+        1
       ],
       "details": [
         {
@@ -3761,16 +3765,16 @@
           ]
         },
         {
-          "numero": 16,
-          "nom": "LOOK DES LANDES",
-          "score_heuristique": 1.8498,
-          "forme_recente": 2.312,
-          "regularite_podium": 0.0,
+          "numero": 1,
+          "nom": "L'OR BLANC",
+          "score_heuristique": 1.7812,
+          "forme_recente": 1.914,
+          "regularite_podium": 0.125,
           "performances_lisibles": 8,
           "gains_declares": null,
-          "jockey_driver": "MATHEO DUVAL",
-          "entraineur": "S. HARDY",
-          "musique": "8a0a0a5aDa6a5aDa7a4a",
+          "jockey_driver": "R. VILAULT",
+          "entraineur": "Mme Emeline DESMIGNEUX",
+          "musique": "Da0a7aDa2aDaDa5aDaDa",
           "limites": [
             "Distance non évaluée",
             "Terrain non évalué",
@@ -3780,8 +3784,10 @@
           ]
         }
       ],
-      "chevaux_evalues": 7,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 6,
+      "non_partants_exclus": [
+        16
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
