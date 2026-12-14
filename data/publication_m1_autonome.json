@@ -1,260 +1,425 @@
 {
   "version": "M1-AUTONOMIE-1.7",
   "moteur": "M1",
-  "date": "2026-12-13",
-  "genere_a": "2026-12-13T11:13:17.097362+01:00",
-  "statut": "AUCUNE_NOUVELLE_DECISION",
+  "date": "2026-12-14",
+  "genere_a": "2026-12-14T02:56:09.775617+01:00",
+  "statut": "DECISIONS_PROVISOIRES_PUBLIEES",
   "source": "PMU",
-  "collecte_a": "2026-12-13T11:12:53.811716+01:00",
-  "courses_collectees": 58,
-  "courses_importees": 58,
-  "courses_en_base": 1752,
-  "propositions_sportives": 39,
-  "decisions_nouvelles": 0,
-  "decisions_total": 857,
+  "collecte_a": "2026-12-14T02:55:48.572105+01:00",
+  "courses_collectees": 41,
+  "courses_importees": 41,
+  "courses_en_base": 1793,
+  "propositions_sportives": 29,
+  "decisions_nouvelles": 29,
+  "decisions_total": 886,
   "figes_total": 0,
   "audits_total": 0,
-  "decisions_publiees": [],
+  "decisions_publiees": [
+    {
+      "course_id": "2026-12-14-R2-C2",
+      "selection_id": "8f2d91bdca9f4c58a634c22d7a0f39ff",
+      "classement": [
+        13,
+        11,
+        15,
+        14,
+        4
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R5-C2",
+      "selection_id": "084015367de146b39db7f17b85bfbfda",
+      "classement": [
+        14,
+        13,
+        11,
+        8,
+        15
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R2-C3",
+      "selection_id": "944c1f05f4054c76b8db19707959fe1d",
+      "classement": [
+        13,
+        4,
+        5,
+        2,
+        6
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R5-C3",
+      "selection_id": "a65a3690faac4472bf37846f195bdd40",
+      "classement": [
+        14,
+        12,
+        3,
+        10,
+        8
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R2-C4",
+      "selection_id": "017bf3e83f004a28b9db0eb65b353042",
+      "classement": [
+        16,
+        1,
+        12,
+        6,
+        3
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R5-C4",
+      "selection_id": "2ff0437f28364619a90376fd47ce4dee",
+      "classement": [
+        9,
+        13,
+        12,
+        11,
+        5
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R5-C5",
+      "selection_id": "9e6322d0a11c469b8a95bb5179550ea3",
+      "classement": [
+        13,
+        14,
+        10,
+        5,
+        2
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R2-C5",
+      "selection_id": "54f7987bfd91461b8eafec1c772863dc",
+      "classement": [
+        11,
+        9,
+        8,
+        13,
+        7
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R5-C6",
+      "selection_id": "cf088e8b11014028b0711af6c34bfc81",
+      "classement": [
+        9,
+        11,
+        5,
+        3,
+        16
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R2-C6",
+      "selection_id": "8e05a8c3d6d04417a5e95592e0abac63",
+      "classement": [
+        11,
+        9,
+        2,
+        6,
+        12
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R5-C7",
+      "selection_id": "8386f16d737b48e1a489202e6ff1098f",
+      "classement": [
+        10,
+        9,
+        11,
+        14,
+        15
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R2-C7",
+      "selection_id": "8d21591c75c04e9c84474da7ccfa2bc5",
+      "classement": [
+        11,
+        13,
+        15,
+        3,
+        12
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R5-C8",
+      "selection_id": "1e777af464044652a5aa56391f7a173d",
+      "classement": [
+        2,
+        10,
+        9,
+        16,
+        12
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R2-C8",
+      "selection_id": "79537c106bd245fa97b096961de8fe80",
+      "classement": [
+        10,
+        8,
+        14,
+        13,
+        6
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R3-C1",
+      "selection_id": "efaa6054e50541b398a829266f6fdfa8",
+      "classement": [
+        5,
+        10,
+        12,
+        3,
+        9
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R4-C1",
+      "selection_id": "8e915632a7054ea89b8224bda7ed4979",
+      "classement": [
+        1,
+        3,
+        6,
+        5,
+        7
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R3-C2",
+      "selection_id": "c9ac1055e3164a139a6c290f1200ec47",
+      "classement": [
+        13,
+        7,
+        3,
+        2,
+        6
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R4-C2",
+      "selection_id": "b23b28a59fe1478ab27b999dc8f6b2f6",
+      "classement": [
+        15,
+        3,
+        9,
+        2,
+        14
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R3-C3",
+      "selection_id": "309fd40542a1430c99e243393922f4ee",
+      "classement": [
+        3,
+        10,
+        15,
+        16,
+        4
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R4-C3",
+      "selection_id": "fea835f0ea874e8b8804934266509327",
+      "classement": [
+        12,
+        10,
+        2,
+        6,
+        3
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R3-C4",
+      "selection_id": "8a68960ff8c74dcbb08a7e2803c988be",
+      "classement": [
+        6,
+        7,
+        5,
+        11,
+        13
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R4-C4",
+      "selection_id": "028f0a7264e14db09683b203e3a5b443",
+      "classement": [
+        2,
+        11,
+        8,
+        6,
+        7
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R3-C5",
+      "selection_id": "bf463f0ff6fa4342a1d4267f62343dfb",
+      "classement": [
+        12,
+        13,
+        2,
+        5,
+        15
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R4-C5",
+      "selection_id": "b897865078734600bf205b90319adf05",
+      "classement": [
+        1,
+        2,
+        5,
+        8,
+        6
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R4-C6",
+      "selection_id": "3ba65663cbd84c18821642e7332cb400",
+      "classement": [
+        17,
+        15,
+        8,
+        5,
+        18
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R3-C7",
+      "selection_id": "87df1e7a9ae746d8b884911f073ad3a7",
+      "classement": [
+        9,
+        7,
+        8,
+        14,
+        5
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R4-C7",
+      "selection_id": "56a719a026cb4c3f8a6bb7ea505708d8",
+      "classement": [
+        10,
+        8,
+        5,
+        7,
+        6
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R3-C8",
+      "selection_id": "e00bf11441864f09bc608ef6ba76df7c",
+      "classement": [
+        6,
+        1,
+        3,
+        4,
+        7
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2026-12-14-R4-C8",
+      "selection_id": "0028e1ab77414b31bfe64a3ddf0c3359",
+      "classement": [
+        7,
+        3,
+        5,
+        9,
+        8
+      ],
+      "statut": "PROVISOIRE"
+    }
+  ],
   "courses_ecartees": [
     {
-      "course_id": "2026-12-13-R4-C1",
+      "course_id": "2026-12-14-R1-C1",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R4-C2",
+      "course_id": "2026-12-14-R2-C1",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R4-C3",
+      "course_id": "2026-12-14-R1-C2",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R9-C1",
+      "course_id": "2026-12-14-R5-C1",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R4-C4",
+      "course_id": "2026-12-14-R1-C3",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R1-C1",
+      "course_id": "2026-12-14-R1-C4",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R4-C5",
+      "course_id": "2026-12-14-R1-C5",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R11-C2",
+      "course_id": "2026-12-14-R1-C6",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R4-C6",
+      "course_id": "2026-12-14-R1-C7",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R4-C8",
+      "course_id": "2026-12-14-R1-C8",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R10-C7",
+      "course_id": "2026-12-14-R1-C9",
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-13-R5-C1",
+      "course_id": "2026-12-14-R3-C6",
       "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-13-R9-C8",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-13-R5-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-13-R5-C3",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-13-R5-C4",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-13-R5-C5",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-13-R5-C6",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-13-R5-C7",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
-    },
-    {
-      "course_id": "2026-12-13-R6-C1",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R10-C1",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R6-C2",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R10-C2",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R11-C1",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R9-C2",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R6-C3",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R10-C3",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R1-C2",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R9-C3",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R6-C4",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R10-C4",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R11-C3",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R9-C4",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R1-C3",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R6-C5",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R10-C5",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R4-C7",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R11-C4",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R9-C5",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R6-C6",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R10-C6",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R1-C4",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R11-C5",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R9-C6",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R6-C7",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R1-C5",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R11-C6",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R9-C7",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R6-C8",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R10-C8",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R11-C7",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R1-C6",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R6-C9",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R10-C9",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R11-C8",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R1-C7",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R1-C8",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-13-R1-C9",
-      "raison": "Decision existante"
     }
   ],
   "import_diagnostic": {
-    "date": "2026-12-13T11:13:16.972845+01:00",
+    "date": "2026-12-14T02:56:06.218611+01:00",
     "version": "M1-6.0",
-    "importees": 58,
+    "importees": 41,
     "rejetees": [],
-    "total_courses": 1752
+    "total_courses": 1793
   },
   "note": "Decisions provisoires heuristiques non validees. Aucun FIGE ni audit automatique."
 }
