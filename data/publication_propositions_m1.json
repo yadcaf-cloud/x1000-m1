@@ -1,134 +1,16 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-12-17T04:30:00.931388+01:00",
+  "genere_a": "2026-12-17T11:25:07.653197+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
-    {
-      "course_id": "2026-12-17-R2-C1",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-17T11:05:00+01:00",
-      "hippodrome": "HIPPODROME DE BEAUMONT DE LOMAGNE",
-      "classement": [
-        8,
-        5,
-        6,
-        3,
-        10
-      ],
-      "details": [
-        {
-          "numero": 8,
-          "nom": "MAJOR D'HAVAROCHE",
-          "score_heuristique": 5.2591,
-          "forme_recente": 6.261,
-          "regularite_podium": 0.125,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "F. CLOZIER",
-          "entraineur": "CH. VANDESTICK",
-          "musique": "4a4a7a4a4a1a5aDa9a1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 5,
-          "nom": "MAJAX DE REVE D'OR",
-          "score_heuristique": 4.8261,
-          "forme_recente": 5.408,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "P. GERAY",
-          "entraineur": "J.R. DELLIAUX",
-          "musique": "1a7a5a1aDa6aDa0aDa1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 6,
-          "nom": "MANHATTIS",
-          "score_heuristique": 4.3112,
-          "forme_recente": 4.452,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "J.F. SENET",
-          "entraineur": "J.F. SENET",
-          "musique": "Da3a7a6a1a1aDa(25)Da1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 3,
-          "nom": "MECENE SAUTONNE",
-          "score_heuristique": 4.1038,
-          "forme_recente": 4.192,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "F. MARTY",
-          "entraineur": "M.X. CHARLOT",
-          "musique": "9aDa5a1a2aDa1aDa4aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 10,
-          "nom": "MIESKO MAY",
-          "score_heuristique": 4.0586,
-          "forme_recente": 4.448,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "J. CHAVATTE",
-          "entraineur": "M. HANQUIER",
-          "musique": "5a1aDa9aDa1a8aDaDa(25)",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 11,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
     {
       "course_id": "2026-12-17-R2-C2",
       "moteur": "M1",
       "methode": "M1-ANALYSE-1.1",
       "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-17T11:35:00+01:00",
+      "depart": "2026-12-17T11:40:00+01:00",
       "hippodrome": "HIPPODROME DE BEAUMONT DE LOMAGNE",
       "classement": [
         6,
@@ -1544,8 +1426,12 @@
   ],
   "courses_ecartees": [
     {
+      "course_id": "2026-12-17-R2-C1",
+      "raison": "Départ passé ou trop proche"
+    },
+    {
       "course_id": "2026-12-17-R3-C1",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-17-R3-C2",
@@ -1624,7 +1510,7 @@
       "raison": "Moins de cinq chevaux avec historique exploitable"
     }
   ],
-  "nombre_propositions": 13,
+  "nombre_propositions": 12,
   "aucune_modification_figes": true,
   "validation_sportive_humaine": false,
   "avertissement": "Scores heuristiques non validés ; aucun FIGÉ, pari ou pronostic officiel publié."
