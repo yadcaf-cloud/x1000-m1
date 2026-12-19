@@ -1,7 +1,7 @@
 {
   "version": "M1-PMU-COLLECTE-2.0",
   "date": "2026-12-19",
-  "collecte_a": "2026-12-19T11:52:22.396511+01:00",
+  "collecte_a": "2026-12-19T16:31:06.034718+01:00",
   "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
   "statut": "OK",
   "courses": [
@@ -15,8 +15,8 @@
       "depart": "2026-12-19T10:41:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R2/C1/participants",
-      "source_verifiee_a": "2026-12-19T11:52:26.196105+01:00",
-      "collecte_a": "2026-12-19T11:52:26.196105+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:10.305731+01:00",
+      "collecte_a": "2026-12-19T16:31:10.305731+01:00",
       "partants": [
         {
           "numero": 1,
@@ -142,8 +142,8 @@
       "depart": "2026-12-19T11:11:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R2/C2/participants",
-      "source_verifiee_a": "2026-12-19T11:52:26.490154+01:00",
-      "collecte_a": "2026-12-19T11:52:26.490154+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:10.671510+01:00",
+      "collecte_a": "2026-12-19T16:31:10.671510+01:00",
       "partants": [
         {
           "numero": 1,
@@ -281,8 +281,8 @@
       "depart": "2026-12-19T11:27:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R3/C1/participants",
-      "source_verifiee_a": "2026-12-19T11:52:28.607266+01:00",
-      "collecte_a": "2026-12-19T11:52:28.607266+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:13.434163+01:00",
+      "collecte_a": "2026-12-19T16:31:13.434163+01:00",
       "partants": [
         {
           "numero": 1,
@@ -408,8 +408,8 @@
       "depart": "2026-12-19T11:43:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R2/C3/participants",
-      "source_verifiee_a": "2026-12-19T11:52:26.769805+01:00",
-      "collecte_a": "2026-12-19T11:52:26.769805+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:10.998215+01:00",
+      "collecte_a": "2026-12-19T16:31:10.998215+01:00",
       "partants": [
         {
           "numero": 1,
@@ -559,8 +559,8 @@
       "depart": "2026-12-19T11:59:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R3/C2/participants",
-      "source_verifiee_a": "2026-12-19T11:52:28.882215+01:00",
-      "collecte_a": "2026-12-19T11:52:28.882215+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:13.838400+01:00",
+      "collecte_a": "2026-12-19T16:31:13.838400+01:00",
       "partants": [
         {
           "numero": 1,
@@ -686,8 +686,8 @@
       "depart": "2026-12-19T12:15:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R2/C4/participants",
-      "source_verifiee_a": "2026-12-19T11:52:27.047729+01:00",
-      "collecte_a": "2026-12-19T11:52:27.047729+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:11.474990+01:00",
+      "collecte_a": "2026-12-19T16:31:11.474990+01:00",
       "partants": [
         {
           "numero": 1,
@@ -812,8 +812,8 @@
         {
           "numero": 11,
           "nom": "ILCAPITANO DU PARC",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "0a5a4a4a6a7a4a0aAm0a",
           "jockey": null,
           "driver": "L. GOETZ",
@@ -859,8 +859,10 @@
         }
       ],
       "nombre_participants": 14,
-      "nombre_partants": 14,
-      "non_partants": [],
+      "nombre_partants": 13,
+      "non_partants": [
+        11
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -870,11 +872,11 @@
       "course": 3,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX DU SYNDICAT DES ELEVEURS DE CHEVAUX DE SANG DU S-O (PX D'OLORON)",
-      "depart": "2026-12-19T12:31:00+01:00",
+      "depart": "2026-12-19T12:33:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R3/C3/participants",
-      "source_verifiee_a": "2026-12-19T11:52:29.156310+01:00",
-      "collecte_a": "2026-12-19T11:52:29.156310+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:14.171617+01:00",
+      "collecte_a": "2026-12-19T16:31:14.171617+01:00",
       "partants": [
         {
           "numero": 1,
@@ -997,11 +999,11 @@
       "course": 5,
       "hippodrome": "HIPPODROME DE CAGNES/MER",
       "nom": "PRIX OURASI",
-      "depart": "2026-12-19T12:47:00+01:00",
+      "depart": "2026-12-19T12:49:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R2/C5/participants",
-      "source_verifiee_a": "2026-12-19T11:52:27.335415+01:00",
-      "collecte_a": "2026-12-19T11:52:27.335415+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:11.803806+01:00",
+      "collecte_a": "2026-12-19T16:31:11.803806+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1196,11 +1198,11 @@
       "course": 4,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX DU PAU HUNT RACES",
-      "depart": "2026-12-19T13:03:00+01:00",
+      "depart": "2026-12-19T13:09:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R3/C4/participants",
-      "source_verifiee_a": "2026-12-19T11:52:29.427201+01:00",
-      "collecte_a": "2026-12-19T11:52:29.427201+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:14.483079+01:00",
+      "collecte_a": "2026-12-19T16:31:14.483079+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1305,7 +1307,7 @@
           "statut": "PARTANT",
           "musique": "4c(25)3c6c2c3c(24)4c7cJc",
           "jockey": null,
-          "driver": "O.JOUIN",
+          "driver": "Q. DEFONTAINE",
           "entraineur": "P.QUINTON (S)",
           "age": 8,
           "sexe": "HONGRES"
@@ -1335,11 +1337,11 @@
       "course": 6,
       "hippodrome": "HIPPODROME DE CAGNES/MER",
       "nom": "PRIX VENUS (LA VALLEE DES MERVEILLES)",
-      "depart": "2026-12-19T13:19:00+01:00",
+      "depart": "2026-12-19T13:23:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R2/C6/participants",
-      "source_verifiee_a": "2026-12-19T11:52:27.624225+01:00",
-      "collecte_a": "2026-12-19T11:52:27.624225+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:12.114372+01:00",
+      "collecte_a": "2026-12-19T16:31:12.114372+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1462,11 +1464,11 @@
       "course": 1,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE GUERET",
-      "depart": "2026-12-19T13:23:00+01:00",
+      "depart": "2026-12-19T13:28:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R1/C1/participants",
-      "source_verifiee_a": "2026-12-19T11:52:23.315406+01:00",
-      "collecte_a": "2026-12-19T11:52:23.315406+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:07.063635+01:00",
+      "collecte_a": "2026-12-19T16:31:07.063635+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1661,11 +1663,11 @@
       "course": 5,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX MICHEL COL",
-      "depart": "2026-12-19T13:40:00+01:00",
+      "depart": "2026-12-19T13:44:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R3/C5/participants",
-      "source_verifiee_a": "2026-12-19T11:52:29.783676+01:00",
-      "collecte_a": "2026-12-19T11:52:29.783676+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:14.804212+01:00",
+      "collecte_a": "2026-12-19T16:31:14.804212+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1863,8 +1865,8 @@
       "depart": "2026-12-19T13:51:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R2/C7/participants",
-      "source_verifiee_a": "2026-12-19T11:52:27.938484+01:00",
-      "collecte_a": "2026-12-19T11:52:27.938484+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:12.438528+01:00",
+      "collecte_a": "2026-12-19T16:31:12.438528+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1905,8 +1907,8 @@
         {
           "numero": 4,
           "nom": "LEZIRA SPORT",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "5aDaDa7a7aDaDa1a(25)5a",
           "jockey": null,
           "driver": "J.J. BELLEVEAUX",
@@ -2000,8 +2002,176 @@
         }
       ],
       "nombre_participants": 11,
-      "nombre_partants": 11,
-      "non_partants": [],
+      "nombre_partants": 10,
+      "non_partants": [
+        4
+      ],
+      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
+    },
+    {
+      "id": "2026-12-19-R6-C1",
+      "course_id": "2026-12-19-R6-C1",
+      "reunion": 6,
+      "course": 1,
+      "hippodrome": "HIPPODROME DU CROISE LAROCHE",
+      "nom": "PRIX DE SAINT-ANDRE-LEZ-LILLE",
+      "depart": "2026-12-19T14:00:00+01:00",
+      "localisation_france_verifiee": true,
+      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R6/C1/participants",
+      "source_verifiee_a": "2026-12-19T16:31:19.107193+01:00",
+      "collecte_a": "2026-12-19T16:31:19.107193+01:00",
+      "partants": [
+        {
+          "numero": 1,
+          "nom": "NOBEL DE BUSSET",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": null,
+          "jockey": null,
+          "driver": "B. ROBIN",
+          "entraineur": "B. ROBIN",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 2,
+          "nom": "NEVADA RIVER",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "0a9aDa",
+          "jockey": null,
+          "driver": "A. GENDROT",
+          "entraineur": "M. SASSIER",
+          "age": 3,
+          "sexe": "MALES"
+        },
+        {
+          "numero": 3,
+          "nom": "NIRVANA JIEL",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
+          "musique": "7a",
+          "jockey": null,
+          "driver": "CH. PLANCHAIS",
+          "entraineur": "J.L. DERSOIR",
+          "age": 3,
+          "sexe": "MALES"
+        },
+        {
+          "numero": 4,
+          "nom": "NICKY DE SOURCE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "Da7a7a",
+          "jockey": null,
+          "driver": "G. CELIS",
+          "entraineur": "G. CELIS",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 5,
+          "nom": "NOBEL CASTELETS",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "0a4a6a",
+          "jockey": null,
+          "driver": "T. OUVRIE",
+          "entraineur": "Joachim ELFVING",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 6,
+          "nom": "NOVIGLIO DIESCHOOT",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "DaDa2a1aDa2a",
+          "jockey": null,
+          "driver": "J.CH. PITON",
+          "entraineur": "Mme Celestine CORTY",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 7,
+          "nom": "NEARCO",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "0m4a7a4a7a",
+          "jockey": null,
+          "driver": "A. GARANDEAU",
+          "entraineur": "Julien RAFFESTIN",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 8,
+          "nom": "NORMAN ROCKWELL",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
+          "musique": "3aDaDa3a",
+          "jockey": null,
+          "driver": "TH. LAMARE",
+          "entraineur": "TH. LAMARE",
+          "age": 3,
+          "sexe": "MALES"
+        },
+        {
+          "numero": 9,
+          "nom": "NEO DOM",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "4aDa2a",
+          "jockey": null,
+          "driver": "TH. DROMIGNY",
+          "entraineur": "G.A. POU POU",
+          "age": 3,
+          "sexe": "MALES"
+        },
+        {
+          "numero": 10,
+          "nom": "NARVICK DU VIVIER",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "4a3aDaDa3a",
+          "jockey": null,
+          "driver": "MARC MOES",
+          "entraineur": "D. MOES",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 11,
+          "nom": "NEW LOVE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "1aDa",
+          "jockey": null,
+          "driver": "F. OUVRIE",
+          "entraineur": "CH. CUILLER",
+          "age": 3,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 12,
+          "nom": "NIOSCO DE CONROS",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "7a5a2a7a5a4a8a",
+          "jockey": null,
+          "driver": "F. GUERINEAU",
+          "entraineur": "A. RIPOLL RIGO",
+          "age": 3,
+          "sexe": "HONGRES"
+        }
+      ],
+      "nombre_participants": 12,
+      "nombre_partants": 10,
+      "non_partants": [
+        3,
+        8
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -2011,11 +2181,11 @@
       "course": 2,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX EMMANUEL MARGOUTY",
-      "depart": "2026-12-19T13:58:00+01:00",
+      "depart": "2026-12-19T14:02:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R1/C2/participants",
-      "source_verifiee_a": "2026-12-19T11:52:23.724880+01:00",
-      "collecte_a": "2026-12-19T11:52:23.724880+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:07.428082+01:00",
+      "collecte_a": "2026-12-19T16:31:07.428082+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2156,347 +2326,6 @@
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
-      "id": "2026-12-19-R6-C1",
-      "course_id": "2026-12-19-R6-C1",
-      "reunion": 6,
-      "course": 1,
-      "hippodrome": "HIPPODROME DU CROISE LAROCHE",
-      "nom": "PRIX DE SAINT-ANDRE-LEZ-LILLE",
-      "depart": "2026-12-19T14:00:00+01:00",
-      "localisation_france_verifiee": true,
-      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R6/C1/participants",
-      "source_verifiee_a": "2026-12-19T11:52:33.334837+01:00",
-      "collecte_a": "2026-12-19T11:52:33.334837+01:00",
-      "partants": [
-        {
-          "numero": 1,
-          "nom": "NOBEL DE BUSSET",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": null,
-          "jockey": null,
-          "driver": "B. ROBIN",
-          "entraineur": "B. ROBIN",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 2,
-          "nom": "NEVADA RIVER",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "0a9aDa",
-          "jockey": null,
-          "driver": "A. GENDROT",
-          "entraineur": "M. SASSIER",
-          "age": 3,
-          "sexe": "MALES"
-        },
-        {
-          "numero": 3,
-          "nom": "NIRVANA JIEL",
-          "non_partant": true,
-          "statut": "NON_PARTANT",
-          "musique": "7a",
-          "jockey": null,
-          "driver": "CH. PLANCHAIS",
-          "entraineur": "J.L. DERSOIR",
-          "age": 3,
-          "sexe": "MALES"
-        },
-        {
-          "numero": 4,
-          "nom": "NICKY DE SOURCE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "Da7a7a",
-          "jockey": null,
-          "driver": "G. CELIS",
-          "entraineur": "G. CELIS",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 5,
-          "nom": "NOBEL CASTELETS",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "0a4a6a",
-          "jockey": null,
-          "driver": "T. OUVRIE",
-          "entraineur": "Joachim ELFVING",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 6,
-          "nom": "NOVIGLIO DIESCHOOT",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "DaDa2a1aDa2a",
-          "jockey": null,
-          "driver": "J.CH. PITON",
-          "entraineur": "Mme Celestine CORTY",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 7,
-          "nom": "NEARCO",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "0m4a7a4a7a",
-          "jockey": null,
-          "driver": "JULIEN RAFFESTIN",
-          "entraineur": "Julien RAFFESTIN",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 8,
-          "nom": "NORMAN ROCKWELL",
-          "non_partant": true,
-          "statut": "NON_PARTANT",
-          "musique": "3aDaDa3a",
-          "jockey": null,
-          "driver": "TH. LAMARE",
-          "entraineur": "TH. LAMARE",
-          "age": 3,
-          "sexe": "MALES"
-        },
-        {
-          "numero": 9,
-          "nom": "NEO DOM",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "4aDa2a",
-          "jockey": null,
-          "driver": "TH. DROMIGNY",
-          "entraineur": "G.A. POU POU",
-          "age": 3,
-          "sexe": "MALES"
-        },
-        {
-          "numero": 10,
-          "nom": "NARVICK DU VIVIER",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "4a3aDaDa3a",
-          "jockey": null,
-          "driver": "MARC MOES",
-          "entraineur": "D. MOES",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 11,
-          "nom": "NEW LOVE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "1aDa",
-          "jockey": null,
-          "driver": "F. OUVRIE",
-          "entraineur": "CH. CUILLER",
-          "age": 3,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 12,
-          "nom": "NIOSCO DE CONROS",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "7a5a2a7a5a4a8a",
-          "jockey": null,
-          "driver": "F. GUERINEAU",
-          "entraineur": "A. RIPOLL RIGO",
-          "age": 3,
-          "sexe": "HONGRES"
-        }
-      ],
-      "nombre_participants": 12,
-      "nombre_partants": 10,
-      "non_partants": [
-        3,
-        8
-      ],
-      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
-    },
-    {
-      "id": "2026-12-19-R3-C6",
-      "course_id": "2026-12-19-R3-C6",
-      "reunion": 3,
-      "course": 6,
-      "hippodrome": "HIPPODROME DE PAU",
-      "nom": "PRIX RACE AND CARE (PRIX DU NEBOUZAN)",
-      "depart": "2026-12-19T14:15:00+01:00",
-      "localisation_france_verifiee": true,
-      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R3/C6/participants",
-      "source_verifiee_a": "2026-12-19T11:52:30.056986+01:00",
-      "collecte_a": "2026-12-19T11:52:30.056986+01:00",
-      "partants": [
-        {
-          "numero": 1,
-          "nom": "MOZAMBIQUE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "7s3s3sAh1h2h(25)5p4p4p",
-          "jockey": null,
-          "driver": "L.VANDAMME",
-          "entraineur": "J.DELAUNAY (S)",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 2,
-          "nom": "MAJOR STAR",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "1s1s2h2h4h0h7h2h8hTh",
-          "jockey": null,
-          "driver": "C.GUITRAUD",
-          "entraineur": "P.LE GEAY",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 3,
-          "nom": "MAESTRO DU LARGE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "3sAs9s6h1h(25)4h",
-          "jockey": null,
-          "driver": "A.DUVACHER",
-          "entraineur": "SOURDEAU DE BEAUREGARD (S",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 4,
-          "nom": "MIDSHIP",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "6sAh5p1h(25)1h5p1p3p",
-          "jockey": null,
-          "driver": "V.MORIN",
-          "entraineur": "E.ANDIGNE D'",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 5,
-          "nom": "MISTER SUN",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "8sTs1h3h(25)1p3p",
-          "jockey": null,
-          "driver": "L.BRECHET",
-          "entraineur": "D.MELE (S)",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 6,
-          "nom": "MAISSIGNAC",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "JcTs1c3s2s1s5s(25)3s4s",
-          "jockey": null,
-          "driver": "E.LABAISSE",
-          "entraineur": "A.BOISBRUNET (S)",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 7,
-          "nom": "MAHARAJA ROCHELAIS",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "3h4s1s2s6h4h8h5s",
-          "jockey": null,
-          "driver": "M.BEHOCARAY",
-          "entraineur": "C&G.HUE & TAUPIN (S)",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 8,
-          "nom": "MUSTANG DE JADE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "3h1p1s3h",
-          "jockey": null,
-          "driver": "T.BEAURAIN",
-          "entraineur": "F.FOUCHER",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 9,
-          "nom": "MY LOVE D ATHOM",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "1h2hAh7h2p(25)1p",
-          "jockey": null,
-          "driver": "M.CHAILLOLEAU",
-          "entraineur": "P&C.PELTIER (S)",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 10,
-          "nom": "MATADOR DES OBEAUX",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "AsAs6s9s4s5sAh0p",
-          "jockey": null,
-          "driver": "O.JOUIN",
-          "entraineur": "N.DEVILDER",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 11,
-          "nom": "MUSTANG",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "4s2s4hAh8h6p",
-          "jockey": null,
-          "driver": "A.BLAIS",
-          "entraineur": "E.GRALL (S)",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 12,
-          "nom": "MONKORRIDOR",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "AsTs1s",
-          "jockey": null,
-          "driver": "T.DUMOUCH",
-          "entraineur": "GAB.LEENDERS (S)",
-          "age": 4,
-          "sexe": "HONGRES"
-        },
-        {
-          "numero": 13,
-          "nom": "MOSTRA",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "4h3hTh",
-          "jockey": null,
-          "driver": "L.NOMIS",
-          "entraineur": "D.MELE (S)",
-          "age": 4,
-          "sexe": "FEMELLES"
-        }
-      ],
-      "nombre_participants": 13,
-      "nombre_partants": 13,
-      "non_partants": [],
-      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
-    },
-    {
       "id": "2026-12-19-R2-C8",
       "course_id": "2026-12-19-R2-C8",
       "reunion": 2,
@@ -2506,8 +2335,8 @@
       "depart": "2026-12-19T14:21:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R2/C8/participants",
-      "source_verifiee_a": "2026-12-19T11:52:28.333414+01:00",
-      "collecte_a": "2026-12-19T11:52:28.333414+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:12.950643+01:00",
+      "collecte_a": "2026-12-19T16:31:12.950643+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2636,6 +2465,181 @@
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
+      "id": "2026-12-19-R3-C6",
+      "course_id": "2026-12-19-R3-C6",
+      "reunion": 3,
+      "course": 6,
+      "hippodrome": "HIPPODROME DE PAU",
+      "nom": "PRIX RACE AND CARE (PRIX DU NEBOUZAN)",
+      "depart": "2026-12-19T14:21:00+01:00",
+      "localisation_france_verifiee": true,
+      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R3/C6/participants",
+      "source_verifiee_a": "2026-12-19T16:31:15.220618+01:00",
+      "collecte_a": "2026-12-19T16:31:15.220618+01:00",
+      "partants": [
+        {
+          "numero": 1,
+          "nom": "MOZAMBIQUE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "7s3s3sAh1h2h(25)5p4p4p",
+          "jockey": null,
+          "driver": "L.VANDAMME",
+          "entraineur": "J.DELAUNAY (S)",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 2,
+          "nom": "MAJOR STAR",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "1s1s2h2h4h0h7h2h8hTh",
+          "jockey": null,
+          "driver": "C.GUITRAUD",
+          "entraineur": "P.LE GEAY",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 3,
+          "nom": "MAESTRO DU LARGE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "3sAs9s6h1h(25)4h",
+          "jockey": null,
+          "driver": "A.DUVACHER",
+          "entraineur": "SOURDEAU DE BEAUREGARD (S",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 4,
+          "nom": "MIDSHIP",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "6sAh5p1h(25)1h5p1p3p",
+          "jockey": null,
+          "driver": "V.MORIN",
+          "entraineur": "E.ANDIGNE D'",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 5,
+          "nom": "MISTER SUN",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "8sTs1h3h(25)1p3p",
+          "jockey": null,
+          "driver": "L.BRECHET",
+          "entraineur": "D.MELE (S)",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 6,
+          "nom": "MAISSIGNAC",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "JcTs1c3s2s1s5s(25)3s4s",
+          "jockey": null,
+          "driver": "E.LABAISSE",
+          "entraineur": "A.BOISBRUNET (S)",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 7,
+          "nom": "MAHARAJA ROCHELAIS",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "3h4s1s2s6h4h8h5s",
+          "jockey": null,
+          "driver": "M.BEHOCARAY",
+          "entraineur": "C&G.HUE & TAUPIN (S)",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 8,
+          "nom": "MUSTANG DE JADE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "3h1p1s3h",
+          "jockey": null,
+          "driver": "T.BEAURAIN",
+          "entraineur": "F.FOUCHER",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 9,
+          "nom": "MY LOVE D ATHOM",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "1h2hAh7h2p(25)1p",
+          "jockey": null,
+          "driver": "M.CHAILLOLEAU",
+          "entraineur": "P&C.PELTIER (S)",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 10,
+          "nom": "MATADOR DES OBEAUX",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "AsAs6s9s4s5sAh0p",
+          "jockey": null,
+          "driver": "THO . JOURNIAC",
+          "entraineur": "N.DEVILDER",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 11,
+          "nom": "MUSTANG",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "4s2s4hAh8h6p",
+          "jockey": null,
+          "driver": "A.BLAIS",
+          "entraineur": "E.GRALL (S)",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 12,
+          "nom": "MONKORRIDOR",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "AsTs1s",
+          "jockey": null,
+          "driver": "T.DUMOUCH",
+          "entraineur": "GAB.LEENDERS (S)",
+          "age": 4,
+          "sexe": "HONGRES"
+        },
+        {
+          "numero": 13,
+          "nom": "MOSTRA",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "4h3hTh",
+          "jockey": null,
+          "driver": "L.NOMIS",
+          "entraineur": "D.MELE (S)",
+          "age": 4,
+          "sexe": "FEMELLES"
+        }
+      ],
+      "nombre_participants": 13,
+      "nombre_partants": 13,
+      "non_partants": [],
+      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
+    },
+    {
       "id": "2026-12-19-R6-C2",
       "course_id": "2026-12-19-R6-C2",
       "reunion": 6,
@@ -2645,8 +2649,8 @@
       "depart": "2026-12-19T14:30:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R6/C2/participants",
-      "source_verifiee_a": "2026-12-19T11:52:33.605700+01:00",
-      "collecte_a": "2026-12-19T11:52:33.605700+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:19.440479+01:00",
+      "collecte_a": "2026-12-19T16:31:19.440479+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2805,11 +2809,11 @@
       "course": 3,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE GISORS",
-      "depart": "2026-12-19T14:33:00+01:00",
+      "depart": "2026-12-19T14:37:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R1/C3/participants",
-      "source_verifiee_a": "2026-12-19T11:52:24.035193+01:00",
-      "collecte_a": "2026-12-19T11:52:24.035193+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:07.800021+01:00",
+      "collecte_a": "2026-12-19T16:31:07.800021+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3019,11 +3023,11 @@
       "course": 7,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX DE BAUDREIX",
-      "depart": "2026-12-19T14:50:00+01:00",
+      "depart": "2026-12-19T14:54:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R3/C7/participants",
-      "source_verifiee_a": "2026-12-19T11:52:30.444520+01:00",
-      "collecte_a": "2026-12-19T11:52:30.444520+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:15.668709+01:00",
+      "collecte_a": "2026-12-19T16:31:15.668709+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3233,8 +3237,8 @@
       "depart": "2026-12-19T15:00:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R6/C3/participants",
-      "source_verifiee_a": "2026-12-19T11:52:33.875873+01:00",
-      "collecte_a": "2026-12-19T11:52:33.875873+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:19.815804+01:00",
+      "collecte_a": "2026-12-19T16:31:19.815804+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3393,11 +3397,11 @@
       "course": 4,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX D'EVRECY",
-      "depart": "2026-12-19T15:15:00+01:00",
+      "depart": "2026-12-19T15:18:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R1/C4/participants",
-      "source_verifiee_a": "2026-12-19T11:52:24.319162+01:00",
-      "collecte_a": "2026-12-19T11:52:24.319162+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:08.218579+01:00",
+      "collecte_a": "2026-12-19T16:31:08.218579+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3607,8 +3611,8 @@
       "depart": "2026-12-19T15:30:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R6/C4/participants",
-      "source_verifiee_a": "2026-12-19T11:52:34.279742+01:00",
-      "collecte_a": "2026-12-19T11:52:34.279742+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:20.146920+01:00",
+      "collecte_a": "2026-12-19T16:31:20.146920+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3815,11 +3819,11 @@
       "course": 8,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX DE BIELLE",
-      "depart": "2026-12-19T15:32:00+01:00",
+      "depart": "2026-12-19T15:35:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R3/C8/participants",
-      "source_verifiee_a": "2026-12-19T11:52:30.749892+01:00",
-      "collecte_a": "2026-12-19T11:52:30.749892+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:15.997404+01:00",
+      "collecte_a": "2026-12-19T16:31:15.997404+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3990,11 +3994,11 @@
       "course": 5,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX D'APT",
-      "depart": "2026-12-19T15:50:00+01:00",
+      "depart": "2026-12-19T15:56:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R1/C5/participants",
-      "source_verifiee_a": "2026-12-19T11:52:24.599353+01:00",
-      "collecte_a": "2026-12-19T11:52:24.599353+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:08.542964+01:00",
+      "collecte_a": "2026-12-19T16:31:08.542964+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4168,8 +4172,8 @@
       "depart": "2026-12-19T16:00:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R6/C5/participants",
-      "source_verifiee_a": "2026-12-19T11:52:34.582394+01:00",
-      "collecte_a": "2026-12-19T11:52:34.582394+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:20.471115+01:00",
+      "collecte_a": "2026-12-19T16:31:20.471115+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4328,11 +4332,11 @@
       "course": 1,
       "hippodrome": "HIPPODROME DE LYON LA SOIE",
       "nom": "PRIX DE CLOTURE",
-      "depart": "2026-12-19T16:07:00+01:00",
+      "depart": "2026-12-19T16:12:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R4/C1/participants",
-      "source_verifiee_a": "2026-12-19T11:52:31.020767+01:00",
-      "collecte_a": "2026-12-19T11:52:31.020767+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:16.327717+01:00",
+      "collecte_a": "2026-12-19T16:31:16.327717+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4541,11 +4545,11 @@
       "course": 6,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX MICHEL THOURY",
-      "depart": "2026-12-19T16:25:00+01:00",
+      "depart": "2026-12-19T16:29:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R1/C6/participants",
-      "source_verifiee_a": "2026-12-19T11:52:24.944703+01:00",
-      "collecte_a": "2026-12-19T11:52:24.944703+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:08.882128+01:00",
+      "collecte_a": "2026-12-19T16:31:08.882128+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4683,8 +4687,8 @@
       "depart": "2026-12-19T16:30:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R6/C6/participants",
-      "source_verifiee_a": "2026-12-19T11:52:34.916866+01:00",
-      "collecte_a": "2026-12-19T11:52:34.916866+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:20.797372+01:00",
+      "collecte_a": "2026-12-19T16:31:20.797372+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4843,11 +4847,11 @@
       "course": 2,
       "hippodrome": "HIPPODROME DE LYON LA SOIE",
       "nom": "PRIX D'HIVER",
-      "depart": "2026-12-19T16:42:00+01:00",
+      "depart": "2026-12-19T16:45:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R4/C2/participants",
-      "source_verifiee_a": "2026-12-19T11:52:31.291525+01:00",
-      "collecte_a": "2026-12-19T11:52:31.291525+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:16.660720+01:00",
+      "collecte_a": "2026-12-19T16:31:16.660720+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5059,8 +5063,8 @@
       "depart": "2026-12-19T17:00:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R1/C7/participants",
-      "source_verifiee_a": "2026-12-19T11:52:25.221972+01:00",
-      "collecte_a": "2026-12-19T11:52:25.221972+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:09.254224+01:00",
+      "collecte_a": "2026-12-19T16:31:09.254224+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5248,8 +5252,8 @@
       "depart": "2026-12-19T17:00:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R6/C7/participants",
-      "source_verifiee_a": "2026-12-19T11:52:35.184823+01:00",
-      "collecte_a": "2026-12-19T11:52:35.184823+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:21.123783+01:00",
+      "collecte_a": "2026-12-19T16:31:21.123783+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5411,8 +5415,8 @@
       "depart": "2026-12-19T17:17:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R4/C3/participants",
-      "source_verifiee_a": "2026-12-19T11:52:31.619640+01:00",
-      "collecte_a": "2026-12-19T11:52:31.619640+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:16.990515+01:00",
+      "collecte_a": "2026-12-19T16:31:16.990515+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5624,8 +5628,8 @@
       "depart": "2026-12-19T17:30:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R6/C8/participants",
-      "source_verifiee_a": "2026-12-19T11:52:35.455591+01:00",
-      "collecte_a": "2026-12-19T11:52:35.455591+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:21.444993+01:00",
+      "collecte_a": "2026-12-19T16:31:21.444993+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5837,8 +5841,8 @@
       "depart": "2026-12-19T17:35:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R1/C8/participants",
-      "source_verifiee_a": "2026-12-19T11:52:25.607036+01:00",
-      "collecte_a": "2026-12-19T11:52:25.607036+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:09.613330+01:00",
+      "collecte_a": "2026-12-19T16:31:09.613330+01:00",
       "partants": [
         {
           "numero": 1,
@@ -6012,8 +6016,8 @@
       "depart": "2026-12-19T17:52:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R4/C4/participants",
-      "source_verifiee_a": "2026-12-19T11:52:31.889855+01:00",
-      "collecte_a": "2026-12-19T11:52:31.889855+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:17.314725+01:00",
+      "collecte_a": "2026-12-19T16:31:17.314725+01:00",
       "partants": [
         {
           "numero": 1,
@@ -6153,8 +6157,8 @@
       "depart": "2026-12-19T18:10:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R1/C9/participants",
-      "source_verifiee_a": "2026-12-19T11:52:25.899657+01:00",
-      "collecte_a": "2026-12-19T11:52:25.899657+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:09.986742+01:00",
+      "collecte_a": "2026-12-19T16:31:09.986742+01:00",
       "partants": [
         {
           "numero": 1,
@@ -6328,8 +6332,8 @@
       "depart": "2026-12-19T18:27:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R4/C5/participants",
-      "source_verifiee_a": "2026-12-19T11:52:32.165857+01:00",
-      "collecte_a": "2026-12-19T11:52:32.165857+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:17.643379+01:00",
+      "collecte_a": "2026-12-19T16:31:17.643379+01:00",
       "partants": [
         {
           "numero": 1,
@@ -6431,8 +6435,8 @@
       "depart": "2026-12-19T19:02:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R4/C6/participants",
-      "source_verifiee_a": "2026-12-19T11:52:32.438525+01:00",
-      "collecte_a": "2026-12-19T11:52:32.438525+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:17.964408+01:00",
+      "collecte_a": "2026-12-19T16:31:17.964408+01:00",
       "partants": [
         {
           "numero": 1,
@@ -6594,8 +6598,8 @@
       "depart": "2026-12-19T19:34:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R4/C7/participants",
-      "source_verifiee_a": "2026-12-19T11:52:32.762015+01:00",
-      "collecte_a": "2026-12-19T11:52:32.762015+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:18.297139+01:00",
+      "collecte_a": "2026-12-19T16:31:18.297139+01:00",
       "partants": [
         {
           "numero": 1,
@@ -6757,8 +6761,8 @@
       "depart": "2026-12-19T20:06:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026/R4/C8/participants",
-      "source_verifiee_a": "2026-12-19T11:52:33.029163+01:00",
-      "collecte_a": "2026-12-19T11:52:33.029163+01:00",
+      "source_verifiee_a": "2026-12-19T16:31:18.649696+01:00",
+      "collecte_a": "2026-12-19T16:31:18.649696+01:00",
       "partants": [
         {
           "numero": 1,
@@ -6852,8 +6856,8 @@
     "courses_prevues": 41,
     "courses": 41,
     "chevaux": 503,
-    "partants": 493,
-    "non_partants": 10,
+    "partants": 491,
+    "non_partants": 12,
     "erreurs": 0
   }
 }
