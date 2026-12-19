@@ -2,10 +2,10 @@
   "version": "M1-AUTONOMIE-1.7",
   "moteur": "M1",
   "date": "2026-12-19",
-  "genere_a": "2026-12-19T20:15:50.444383+01:00",
+  "genere_a": "2026-12-19T23:21:06.483037+01:00",
   "statut": "AUCUNE_NOUVELLE_DECISION",
   "source": "PMU",
-  "collecte_a": "2026-12-19T20:15:32.785922+01:00",
+  "collecte_a": "2026-12-19T23:20:50.799949+01:00",
   "courses_collectees": 41,
   "courses_importees": 41,
   "courses_en_base": 1952,
@@ -182,7 +182,7 @@
     }
   ],
   "import_diagnostic": {
-    "date": "2026-12-19T20:15:50.351659+01:00",
+    "date": "2026-12-19T23:21:06.358453+01:00",
     "version": "M1-6.0",
     "importees": 41,
     "rejetees": [],
