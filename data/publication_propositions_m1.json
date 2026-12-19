@@ -1,246 +1,10 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-12-19T05:53:11.731477+01:00",
+  "genere_a": "2026-12-19T11:23:34.645098+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
-    {
-      "course_id": "2026-12-19-R2-C1",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-19T10:41:00+01:00",
-      "hippodrome": "HIPPODROME DE CAGNES/MER",
-      "classement": [
-        8,
-        2,
-        7,
-        9,
-        1
-      ],
-      "details": [
-        {
-          "numero": 8,
-          "nom": "LADY DE MONGOCHY",
-          "score_heuristique": 7.405,
-          "forme_recente": 7.694,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "M. CINIER",
-          "entraineur": "D. CINIER",
-          "musique": "3a1a1a4a3aDa6a1a0aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 2,
-          "nom": "LILI DU CHERISAY",
-          "score_heuristique": 6.8795,
-          "forme_recente": 7.037,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "F. TUGEND",
-          "entraineur": "R. MOURICE",
-          "musique": "3a2a3a2a1aDa5aDa(25)9a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 7,
-          "nom": "LENA D'HERIPRE",
-          "score_heuristique": 5.5829,
-          "forme_recente": 5.729,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "J. GUELPA",
-          "entraineur": "Pierrick LE MOEL",
-          "musique": "6a1a0a2a(25)2a1aDaDa1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 9,
-          "nom": "LAVAMA",
-          "score_heuristique": 3.7826,
-          "forme_recente": 4.416,
-          "regularite_podium": 0.125,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "N. ENSCH",
-          "entraineur": "N. ENSCH",
-          "musique": "6a7a9a6aDa2a4a6a1a(25)",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 1,
-          "nom": "LILLY DE GOUYE",
-          "score_heuristique": 3.7719,
-          "forme_recente": 4.402,
-          "regularite_podium": 0.125,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "D. DESBORDES",
-          "entraineur": "D. DESBORDES",
-          "musique": "4a6a0a9aDa2a4a6a8a4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 6,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
-    {
-      "course_id": "2026-12-19-R2-C2",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-19T11:11:00+01:00",
-      "hippodrome": "HIPPODROME DE CAGNES/MER",
-      "classement": [
-        7,
-        3,
-        6,
-        1,
-        4
-      ],
-      "details": [
-        {
-          "numero": 7,
-          "nom": "L'ARGENTIN",
-          "score_heuristique": 8.5813,
-          "forme_recente": 8.539,
-          "regularite_podium": 0.875,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "L. GOETZ",
-          "entraineur": "B. GOETZ",
-          "musique": "3a3a2a2a5a1a1a1a2a5a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 3,
-          "nom": "LOTTERIO",
-          "score_heuristique": 7.3203,
-          "forme_recente": 7.275,
-          "regularite_podium": 0.75,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "D. BROUWER",
-          "entraineur": "D. BROUWER",
-          "musique": "4a0a1a1a1a3a1a3a3a4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 6,
-          "nom": "LENNON",
-          "score_heuristique": 6.9302,
-          "forme_recente": 7.413,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "TH. BRIAND",
-          "entraineur": "TH. BONNARDEL",
-          "musique": "1a1a1a0a7a5a1a7a4a3a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 1,
-          "nom": "LONGING VENESI",
-          "score_heuristique": 6.4061,
-          "forme_recente": 6.758,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "J. CORBANIE",
-          "entraineur": "J. CORBANIE",
-          "musique": "2a1a2a5aDa3a7aDa7a7a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 4,
-          "nom": "LUTIN D'HERMES",
-          "score_heuristique": 4.0184,
-          "forme_recente": 4.398,
-          "regularite_podium": 0.25,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "S. STEFANO",
-          "entraineur": "E. BACHELOT",
-          "musique": "0a3a9a7a5a2a5a6a6a1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 9,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
     {
       "course_id": "2026-12-19-R2-C3",
       "moteur": "M1",
@@ -960,8 +724,8 @@
         9,
         10,
         12,
-        8,
-        6
+        6,
+        5
       ],
       "details": [
         {
@@ -1022,25 +786,6 @@
           ]
         },
         {
-          "numero": 8,
-          "nom": "NORMAN ROCKWELL",
-          "score_heuristique": 4.3447,
-          "forme_recente": 4.181,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 4,
-          "gains_declares": null,
-          "jockey_driver": "TH. LAMARE",
-          "entraineur": "TH. LAMARE",
-          "musique": "3aDaDa3a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
           "numero": 6,
           "nom": "NOVIGLIO DIESCHOOT",
           "score_heuristique": 4.0703,
@@ -1058,10 +803,32 @@
             "Aptitude au parcours non évaluée",
             "Forme de l'entourage non évaluée"
           ]
+        },
+        {
+          "numero": 5,
+          "nom": "NOBEL CASTELETS",
+          "score_heuristique": 2.8434,
+          "forme_recente": 3.554,
+          "regularite_podium": 0.0,
+          "performances_lisibles": 3,
+          "gains_declares": null,
+          "jockey_driver": "T. OUVRIE",
+          "entraineur": "Joachim ELFVING",
+          "musique": "0a4a6a",
+          "limites": [
+            "Distance non évaluée",
+            "Terrain non évalué",
+            "Opposition non évaluée",
+            "Aptitude au parcours non évaluée",
+            "Forme de l'entourage non évaluée"
+          ]
         }
       ],
-      "chevaux_evalues": 8,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 7,
+      "non_partants_exclus": [
+        3,
+        8
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -2376,10 +2143,10 @@
       "hippodrome": "HIPPODROME DU CROISE LAROCHE",
       "classement": [
         2,
-        14,
         15,
         16,
-        5
+        5,
+        9
       ],
       "details": [
         {
@@ -2393,25 +2160,6 @@
           "jockey_driver": "Mme B. GUENET",
           "entraineur": "R. KUIPER",
           "musique": "1a1a7a2a2a0a3aDaDaDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 14,
-          "nom": "KAMARO DU DONJON",
-          "score_heuristique": 5.2666,
-          "forme_recente": 5.646,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "L. MITRASSOF",
-          "entraineur": "E. VARIN",
-          "musique": "3a5a0a2a5a1a8a0aDa(25)",
           "limites": [
             "Distance non évaluée",
             "Terrain non évalué",
@@ -2476,10 +2224,31 @@
             "Aptitude au parcours non évaluée",
             "Forme de l'entourage non évaluée"
           ]
+        },
+        {
+          "numero": 9,
+          "nom": "IDEALOU",
+          "score_heuristique": 2.2428,
+          "forme_recente": 2.804,
+          "regularite_podium": 0.0,
+          "performances_lisibles": 8,
+          "gains_declares": null,
+          "jockey_driver": "F. DECRUYENAERE",
+          "entraineur": "Mme G. MASSCHAELE",
+          "musique": "0a9a7a4a5a0a8a8a(25)4a",
+          "limites": [
+            "Distance non évaluée",
+            "Terrain non évalué",
+            "Opposition non évaluée",
+            "Aptitude au parcours non évaluée",
+            "Forme de l'entourage non évaluée"
+          ]
         }
       ],
-      "chevaux_evalues": 10,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 9,
+      "non_partants_exclus": [
+        14
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -2724,8 +2493,16 @@
   ],
   "courses_ecartees": [
     {
+      "course_id": "2026-12-19-R2-C1",
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-19-R2-C2",
+      "raison": "Départ passé ou trop proche"
+    },
+    {
       "course_id": "2026-12-19-R3-C1",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-19-R3-C2",
@@ -2796,7 +2573,7 @@
       "raison": "Moins de cinq chevaux avec historique exploitable"
     }
   ],
-  "nombre_propositions": 23,
+  "nombre_propositions": 21,
   "aucune_modification_figes": true,
   "validation_sportive_humaine": false,
   "avertissement": "Scores heuristiques non validés ; aucun FIGÉ, pari ou pronostic officiel publié."
