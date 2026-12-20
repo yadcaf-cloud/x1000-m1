@@ -1,24 +1,22 @@
 {
   "version": "M1-PMU-COLLECTE-2.0",
-  "date": "2026-12-20",
-  "collecte_a": "2026-12-20T21:48:32.610431+01:00",
+  "date": "2026-12-21",
+  "collecte_a": "2026-12-21T00:50:49.721531+01:00",
   "statut": "OK",
   "statistiques": {
-    "reunions_recues": 8,
+    "reunions_recues": 6,
     "reunions_francaises_verifiees": 3,
     "courses_prevues": 25,
     "courses": 25,
-    "chevaux": 331,
-    "partants": 326,
-    "non_partants": 5,
+    "chevaux": 369,
+    "partants": 365,
+    "non_partants": 4,
     "erreurs": 0
   },
   "erreurs": [],
   "avertissements": [
     "R2 ignorée : localisation française non confirmée",
-    "R3 ignorée : localisation française non confirmée",
-    "R6 ignorée : localisation française non confirmée",
-    "R7 ignorée : localisation française non confirmée",
-    "R8 ignorée : localisation française non confirmée"
+    "R5 ignorée : localisation française non confirmée",
+    "R6 ignorée : localisation française non confirmée"
   ]
 }
