@@ -403298,8 +403298,8 @@
     "discipline": null,
     "depart": "2026-12-21T11:51:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R3/C1/participants",
-    "source_verifiee_a": "2026-12-21T10:44:53.154677+01:00",
-    "collecte_a": "2026-12-21T10:44:53.154677+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:36.625465+01:00",
+    "collecte_a": "2026-12-21T20:29:36.625465+01:00",
     "formules": [],
     "partants": [
       {
@@ -403538,8 +403538,8 @@
     "discipline": null,
     "depart": "2026-12-21T12:23:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R3/C2/participants",
-    "source_verifiee_a": "2026-12-21T10:44:53.810167+01:00",
-    "collecte_a": "2026-12-21T10:44:53.810167+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:37.123505+01:00",
+    "collecte_a": "2026-12-21T20:29:37.123505+01:00",
     "formules": [],
     "partants": [
       {
@@ -403733,8 +403733,8 @@
     "discipline": null,
     "depart": "2026-12-21T12:55:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R3/C3/participants",
-    "source_verifiee_a": "2026-12-21T10:44:54.177084+01:00",
-    "collecte_a": "2026-12-21T10:44:54.177084+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:37.628937+01:00",
+    "collecte_a": "2026-12-21T20:29:37.628937+01:00",
     "formules": [],
     "partants": [
       {
@@ -404018,8 +404018,8 @@
     "discipline": null,
     "depart": "2026-12-21T13:27:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R3/C4/participants",
-    "source_verifiee_a": "2026-12-21T10:44:54.609614+01:00",
-    "collecte_a": "2026-12-21T10:44:54.609614+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:38.009784+01:00",
+    "collecte_a": "2026-12-21T20:29:38.009784+01:00",
     "formules": [],
     "partants": [
       {
@@ -404303,8 +404303,8 @@
     "discipline": null,
     "depart": "2026-12-21T13:55:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R1/C1/participants",
-    "source_verifiee_a": "2026-12-21T10:44:48.633231+01:00",
-    "collecte_a": "2026-12-21T10:44:48.633231+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:31.743404+01:00",
+    "collecte_a": "2026-12-21T20:29:31.743404+01:00",
     "formules": [],
     "partants": [
       {
@@ -404558,15 +404558,15 @@
     "discipline": null,
     "depart": "2026-12-21T14:12:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R3/C5/participants",
-    "source_verifiee_a": "2026-12-21T10:44:54.969101+01:00",
-    "collecte_a": "2026-12-21T10:44:54.969101+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:39.057613+01:00",
+    "collecte_a": "2026-12-21T20:29:39.057613+01:00",
     "formules": [],
     "partants": [
       {
         "numero": 1,
         "nom": "KONG DODVILLE",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": "8a3aDa0a1a4aDm2aDa5a",
         "jockey": null,
         "driver": "A. REBECHE",
@@ -404841,10 +404841,10 @@
     "hippodrome": "HIPPODROME DE DEAUVILLE",
     "nom": "PRIX DE LA MAISON DU PIGEON BLANC",
     "discipline": null,
-    "depart": "2026-12-21T14:30:00+01:00",
+    "depart": "2026-12-21T14:41:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R1/C2/participants",
-    "source_verifiee_a": "2026-12-21T10:44:49.462965+01:00",
-    "collecte_a": "2026-12-21T10:44:49.462965+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:32.180769+01:00",
+    "collecte_a": "2026-12-21T20:29:32.180769+01:00",
     "formules": [],
     "partants": [
       {
@@ -405066,10 +405066,10 @@
     "hippodrome": "HIPPODROME D'ARGENTAN",
     "nom": "PRIX DE LA SARTHE",
     "discipline": null,
-    "depart": "2026-12-21T14:47:00+01:00",
+    "depart": "2026-12-21T14:54:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R3/C6/participants",
-    "source_verifiee_a": "2026-12-21T10:44:55.533614+01:00",
-    "collecte_a": "2026-12-21T10:44:55.533614+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:39.494560+01:00",
+    "collecte_a": "2026-12-21T20:29:39.494560+01:00",
     "formules": [],
     "partants": [
       {
@@ -405321,10 +405321,10 @@
     "hippodrome": "HIPPODROME DE DEAUVILLE",
     "nom": "PRIX DE LA MAISON DU POT DE CUIVRE",
     "discipline": null,
-    "depart": "2026-12-21T15:05:00+01:00",
+    "depart": "2026-12-21T15:13:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R1/C3/participants",
-    "source_verifiee_a": "2026-12-21T10:44:49.824914+01:00",
-    "collecte_a": "2026-12-21T10:44:49.824914+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:32.882429+01:00",
+    "collecte_a": "2026-12-21T20:29:32.882429+01:00",
     "formules": [],
     "partants": [
       {
@@ -405546,10 +405546,10 @@
     "hippodrome": "HIPPODROME D'ARGENTAN",
     "nom": "PRIX DE L'EURE",
     "discipline": null,
-    "depart": "2026-12-21T15:22:00+01:00",
+    "depart": "2026-12-21T15:27:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R3/C7/participants",
-    "source_verifiee_a": "2026-12-21T10:44:56.003809+01:00",
-    "collecte_a": "2026-12-21T10:44:56.003809+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:40.033156+01:00",
+    "collecte_a": "2026-12-21T20:29:40.033156+01:00",
     "formules": [],
     "partants": [
       {
@@ -405786,10 +405786,10 @@
     "hippodrome": "HIPPODROME DE DEAUVILLE",
     "nom": "PRIX DE LA MAISON DE LA TRUIE QUI FILE",
     "discipline": null,
-    "depart": "2026-12-21T15:40:00+01:00",
+    "depart": "2026-12-21T15:45:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R1/C4/participants",
-    "source_verifiee_a": "2026-12-21T10:44:50.202055+01:00",
-    "collecte_a": "2026-12-21T10:44:50.202055+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:33.495343+01:00",
+    "collecte_a": "2026-12-21T20:29:33.495343+01:00",
     "formules": [],
     "partants": [
       {
@@ -406026,10 +406026,10 @@
     "hippodrome": "HIPPODROME D'ARGENTAN",
     "nom": "PRIX DE L'ORNE",
     "discipline": null,
-    "depart": "2026-12-21T15:57:00+01:00",
+    "depart": "2026-12-21T15:59:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R3/C8/participants",
-    "source_verifiee_a": "2026-12-21T10:44:56.490768+01:00",
-    "collecte_a": "2026-12-21T10:44:56.490768+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:40.443519+01:00",
+    "collecte_a": "2026-12-21T20:29:40.443519+01:00",
     "formules": [],
     "partants": [
       {
@@ -406311,10 +406311,10 @@
     "hippodrome": "HIPPODROME DE DEAUVILLE",
     "nom": "PRIX DE LA MAISON DE L'ARTICHAUT",
     "discipline": null,
-    "depart": "2026-12-21T16:15:00+01:00",
+    "depart": "2026-12-21T16:17:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R1/C5/participants",
-    "source_verifiee_a": "2026-12-21T10:44:50.535522+01:00",
-    "collecte_a": "2026-12-21T10:44:50.535522+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:34.194404+01:00",
+    "collecte_a": "2026-12-21T20:29:34.194404+01:00",
     "formules": [],
     "partants": [
       {
@@ -406553,8 +406553,8 @@
     "discipline": null,
     "depart": "2026-12-21T16:32:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R4/C1/participants",
-    "source_verifiee_a": "2026-12-21T10:44:56.815968+01:00",
-    "collecte_a": "2026-12-21T10:44:56.815968+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:40.979562+01:00",
+    "collecte_a": "2026-12-21T20:29:40.979562+01:00",
     "formules": [],
     "partants": [
       {
@@ -406740,8 +406740,8 @@
       {
         "numero": 13,
         "nom": "NASHAAB",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": "Da5a6a2a2a1a(25)6a2a",
         "jockey": null,
         "driver": "NICOLAS GERMAIN LEFEVRE",
@@ -406763,8 +406763,8 @@
     "discipline": null,
     "depart": "2026-12-21T16:50:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R1/C6/participants",
-    "source_verifiee_a": "2026-12-21T10:44:50.880796+01:00",
-    "collecte_a": "2026-12-21T10:44:50.880796+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:34.666122+01:00",
+    "collecte_a": "2026-12-21T20:29:34.666122+01:00",
     "formules": [],
     "partants": [
       {
@@ -407003,8 +407003,8 @@
     "discipline": null,
     "depart": "2026-12-21T17:07:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R4/C2/participants",
-    "source_verifiee_a": "2026-12-21T10:44:57.143495+01:00",
-    "collecte_a": "2026-12-21T10:44:57.143495+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:41.384235+01:00",
+    "collecte_a": "2026-12-21T20:29:41.384235+01:00",
     "formules": [],
     "partants": [
       {
@@ -407288,8 +407288,8 @@
     "discipline": null,
     "depart": "2026-12-21T17:25:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R1/C7/participants",
-    "source_verifiee_a": "2026-12-21T10:44:51.727218+01:00",
-    "collecte_a": "2026-12-21T10:44:51.727218+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:35.072686+01:00",
+    "collecte_a": "2026-12-21T20:29:35.072686+01:00",
     "formules": [],
     "partants": [
       {
@@ -407385,8 +407385,8 @@
       {
         "numero": 7,
         "nom": "WOODY MAN",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": "8p7p9p",
         "jockey": null,
         "driver": "D.SANTIAGO",
@@ -407483,8 +407483,8 @@
     "discipline": null,
     "depart": "2026-12-21T17:42:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R4/C3/participants",
-    "source_verifiee_a": "2026-12-21T10:44:57.464149+01:00",
-    "collecte_a": "2026-12-21T10:44:57.464149+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:41.747335+01:00",
+    "collecte_a": "2026-12-21T20:29:41.747335+01:00",
     "formules": [],
     "partants": [
       {
@@ -407708,8 +407708,8 @@
     "discipline": null,
     "depart": "2026-12-21T18:00:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R1/C8/participants",
-    "source_verifiee_a": "2026-12-21T10:44:52.457877+01:00",
-    "collecte_a": "2026-12-21T10:44:52.457877+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:35.537959+01:00",
+    "collecte_a": "2026-12-21T20:29:35.537959+01:00",
     "formules": [],
     "partants": [
       {
@@ -407869,7 +407869,7 @@
         "statut": "PARTANT",
         "musique": "3p1p1p(25)2p3p2p",
         "jockey": null,
-        "driver": "B.LOUGHNANE",
+        "driver": "H. CROUCH",
         "entraineur": "G.BOUGHEY",
         "ferrure": null,
         "observations": null,
@@ -407963,8 +407963,8 @@
     "discipline": null,
     "depart": "2026-12-21T18:20:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R4/C4/participants",
-    "source_verifiee_a": "2026-12-21T10:44:57.931893+01:00",
-    "collecte_a": "2026-12-21T10:44:57.931893+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:42.170098+01:00",
+    "collecte_a": "2026-12-21T20:29:42.170098+01:00",
     "formules": [],
     "partants": [
       {
@@ -408188,8 +408188,8 @@
     "discipline": null,
     "depart": "2026-12-21T18:37:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R1/C9/participants",
-    "source_verifiee_a": "2026-12-21T10:44:52.825782+01:00",
-    "collecte_a": "2026-12-21T10:44:52.825782+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:36.217767+01:00",
+    "collecte_a": "2026-12-21T20:29:36.217767+01:00",
     "formules": [],
     "partants": [
       {
@@ -408398,8 +408398,8 @@
     "discipline": null,
     "depart": "2026-12-21T18:55:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R4/C5/participants",
-    "source_verifiee_a": "2026-12-21T10:44:58.347862+01:00",
-    "collecte_a": "2026-12-21T10:44:58.347862+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:42.514817+01:00",
+    "collecte_a": "2026-12-21T20:29:42.514817+01:00",
     "formules": [],
     "partants": [
       {
@@ -408623,8 +408623,8 @@
     "discipline": null,
     "depart": "2026-12-21T19:27:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R4/C6/participants",
-    "source_verifiee_a": "2026-12-21T10:44:58.685222+01:00",
-    "collecte_a": "2026-12-21T10:44:58.685222+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:42.963774+01:00",
+    "collecte_a": "2026-12-21T20:29:42.963774+01:00",
     "formules": [],
     "partants": [
       {
@@ -408765,8 +408765,8 @@
       {
         "numero": 10,
         "nom": "ON MY OWN",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": "Da",
         "jockey": null,
         "driver": "T. LE BELLER",
@@ -408833,8 +408833,8 @@
     "discipline": null,
     "depart": "2026-12-21T19:59:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R4/C7/participants",
-    "source_verifiee_a": "2026-12-21T10:44:59.038322+01:00",
-    "collecte_a": "2026-12-21T10:44:59.038322+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:43.381946+01:00",
+    "collecte_a": "2026-12-21T20:29:43.381946+01:00",
     "formules": [],
     "partants": [
       {
@@ -409013,8 +409013,8 @@
     "discipline": null,
     "depart": "2026-12-21T20:31:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026/R4/C8/participants",
-    "source_verifiee_a": "2026-12-21T10:44:59.498454+01:00",
-    "collecte_a": "2026-12-21T10:44:59.498454+01:00",
+    "source_verifiee_a": "2026-12-21T20:29:43.763974+01:00",
+    "collecte_a": "2026-12-21T20:29:43.763974+01:00",
     "formules": [],
     "partants": [
       {
