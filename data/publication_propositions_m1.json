@@ -1,7 +1,7 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-12-22T02:46:44.723793+01:00",
+  "genere_a": "2026-12-22T09:03:16.651816+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
@@ -606,8 +606,8 @@
         8,
         9,
         2,
-        13,
-        10
+        10,
+        7
       ],
       "details": [
         {
@@ -668,25 +668,6 @@
           ]
         },
         {
-          "numero": 13,
-          "nom": "LOLITA STEED",
-          "score_heuristique": 5.067,
-          "forme_recente": 5.084,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "R. DERIEUX",
-          "entraineur": "R. DERIEUX",
-          "musique": "6a8a0a1a3aDa2a1a(25)4a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
           "numero": 10,
           "nom": "LESPANA DU BOCAGE",
           "score_heuristique": 4.8364,
@@ -704,10 +685,31 @@
             "Aptitude au parcours non évaluée",
             "Forme de l'entourage non évaluée"
           ]
+        },
+        {
+          "numero": 7,
+          "nom": "LASSIE",
+          "score_heuristique": 4.7118,
+          "forme_recente": 4.952,
+          "regularite_podium": 0.375,
+          "performances_lisibles": 8,
+          "gains_declares": null,
+          "jockey_driver": "M. MOTTIER",
+          "entraineur": "N. LEMETAYER",
+          "musique": "7a3aDa5aDa2a2a5a8a(25)",
+          "limites": [
+            "Distance non évaluée",
+            "Terrain non évalué",
+            "Opposition non évaluée",
+            "Aptitude au parcours non évaluée",
+            "Forme de l'entourage non évaluée"
+          ]
         }
       ],
-      "chevaux_evalues": 10,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 9,
+      "non_partants_exclus": [
+        13
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
