@@ -1,7 +1,7 @@
 {
   "version": "M1-PMU-COLLECTE-2.0",
   "date": "2026-12-24",
-  "collecte_a": "2026-12-24T09:33:22.872075+01:00",
+  "collecte_a": "2026-12-24T15:28:11.744408+01:00",
   "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026",
   "statut": "OK",
   "courses": [
@@ -15,8 +15,8 @@
       "depart": "2026-12-24T11:53:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R2/C1/participants",
-      "source_verifiee_a": "2026-12-24T09:33:28.878389+01:00",
-      "collecte_a": "2026-12-24T09:33:28.878389+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:15.431079+01:00",
+      "collecte_a": "2026-12-24T15:28:15.431079+01:00",
       "partants": [
         {
           "numero": 1,
@@ -127,11 +127,11 @@
       "course": 1,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE MIREVAL",
-      "depart": "2026-12-24T12:11:00+01:00",
+      "depart": "2026-12-24T12:13:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R1/C1/participants",
-      "source_verifiee_a": "2026-12-24T09:33:24.269340+01:00",
-      "collecte_a": "2026-12-24T09:33:24.269340+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:12.528560+01:00",
+      "collecte_a": "2026-12-24T15:28:12.528560+01:00",
       "partants": [
         {
           "numero": 1,
@@ -338,11 +338,11 @@
       "course": 2,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX FRANCOIS DE JUGE MONTESPIEU",
-      "depart": "2026-12-24T12:28:00+01:00",
+      "depart": "2026-12-24T12:32:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R2/C2/participants",
-      "source_verifiee_a": "2026-12-24T09:33:29.438755+01:00",
-      "collecte_a": "2026-12-24T09:33:29.438755+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:15.772908+01:00",
+      "collecte_a": "2026-12-24T15:28:15.772908+01:00",
       "partants": [
         {
           "numero": 1,
@@ -465,11 +465,11 @@
       "course": 2,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE BLENEAU",
-      "depart": "2026-12-24T12:48:00+01:00",
+      "depart": "2026-12-24T12:54:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R1/C2/participants",
-      "source_verifiee_a": "2026-12-24T09:33:24.677130+01:00",
-      "collecte_a": "2026-12-24T09:33:24.677130+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:12.811354+01:00",
+      "collecte_a": "2026-12-24T15:28:12.811354+01:00",
       "partants": [
         {
           "numero": 1,
@@ -640,11 +640,11 @@
       "course": 3,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX DE L'ASSOCIATION DES PROPRIETAIRES DU SUD-OUEST",
-      "depart": "2026-12-24T13:05:00+01:00",
+      "depart": "2026-12-24T13:10:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R2/C3/participants",
-      "source_verifiee_a": "2026-12-24T09:33:29.880910+01:00",
-      "collecte_a": "2026-12-24T09:33:29.880910+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:16.112434+01:00",
+      "collecte_a": "2026-12-24T15:28:16.112434+01:00",
       "partants": [
         {
           "numero": 1,
@@ -701,7 +701,7 @@
           "statut": "PARTANT",
           "musique": "1h(25)5h3hAh8h",
           "jockey": null,
-          "driver": "M.CHAILLOLEAU",
+          "driver": "E. LABAISSE",
           "entraineur": "MME I.PACAULT",
           "age": 4,
           "sexe": "FEMELLES"
@@ -745,11 +745,11 @@
       "course": 3,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE MACHILLY",
-      "depart": "2026-12-24T13:23:00+01:00",
+      "depart": "2026-12-24T13:30:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R1/C3/participants",
-      "source_verifiee_a": "2026-12-24T09:33:25.476376+01:00",
-      "collecte_a": "2026-12-24T09:33:25.476376+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:13.252766+01:00",
+      "collecte_a": "2026-12-24T15:28:13.252766+01:00",
       "partants": [
         {
           "numero": 1,
@@ -920,11 +920,11 @@
       "course": 4,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX DE PARDIES",
-      "depart": "2026-12-24T13:40:00+01:00",
+      "depart": "2026-12-24T13:45:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R2/C4/participants",
-      "source_verifiee_a": "2026-12-24T09:33:30.294206+01:00",
-      "collecte_a": "2026-12-24T09:33:30.294206+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:16.598936+01:00",
+      "collecte_a": "2026-12-24T15:28:16.598936+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1005,7 +1005,7 @@
           "statut": "PARTANT",
           "musique": "6h4p(25)6h5s1s1s6h1h",
           "jockey": null,
-          "driver": "M.CHAILLOLEAU",
+          "driver": "A. ZULIANI",
           "entraineur": "P&C.PELTIER (S)",
           "age": 7,
           "sexe": "HONGRES"
@@ -1049,11 +1049,11 @@
       "course": 4,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE JABLINES",
-      "depart": "2026-12-24T13:58:00+01:00",
+      "depart": "2026-12-24T14:04:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R1/C4/participants",
-      "source_verifiee_a": "2026-12-24T09:33:25.997878+01:00",
-      "collecte_a": "2026-12-24T09:33:25.997878+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:13.551449+01:00",
+      "collecte_a": "2026-12-24T15:28:13.551449+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1224,11 +1224,11 @@
       "course": 5,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX DE NAVARRENX",
-      "depart": "2026-12-24T14:15:00+01:00",
+      "depart": "2026-12-24T14:19:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R2/C5/participants",
-      "source_verifiee_a": "2026-12-24T09:33:30.691567+01:00",
-      "collecte_a": "2026-12-24T09:33:30.691567+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:16.902130+01:00",
+      "collecte_a": "2026-12-24T15:28:16.902130+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1387,11 +1387,11 @@
       "course": 5,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX D'ESTISSAC",
-      "depart": "2026-12-24T14:33:00+01:00",
+      "depart": "2026-12-24T14:36:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R1/C5/participants",
-      "source_verifiee_a": "2026-12-24T09:33:26.587349+01:00",
-      "collecte_a": "2026-12-24T09:33:26.587349+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:13.824731+01:00",
+      "collecte_a": "2026-12-24T15:28:13.824731+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1502,11 +1502,11 @@
       "course": 6,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX ALFONSO DE PORTAGO",
-      "depart": "2026-12-24T14:50:00+01:00",
+      "depart": "2026-12-24T14:52:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R2/C6/participants",
-      "source_verifiee_a": "2026-12-24T09:33:31.122323+01:00",
-      "collecte_a": "2026-12-24T09:33:31.122323+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:17.200643+01:00",
+      "collecte_a": "2026-12-24T15:28:17.200643+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1571,8 +1571,8 @@
         {
           "numero": 6,
           "nom": "KLAIRE SECRETE",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "2h1h4h5h4s3s(25)6h2s2h",
           "jockey": null,
           "driver": "M.BEHOCARAY",
@@ -1618,8 +1618,10 @@
         }
       ],
       "nombre_participants": 9,
-      "nombre_partants": 9,
-      "non_partants": [],
+      "nombre_partants": 8,
+      "non_partants": [
+        6
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -1632,8 +1634,8 @@
       "depart": "2026-12-24T15:15:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R1/C6/participants",
-      "source_verifiee_a": "2026-12-24T09:33:27.133286+01:00",
-      "collecte_a": "2026-12-24T09:33:27.133286+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:14.165258+01:00",
+      "collecte_a": "2026-12-24T15:28:14.165258+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1840,11 +1842,11 @@
       "course": 7,
       "hippodrome": "HIPPODROME DE PAU",
       "nom": "PRIX DE LEMBEYE",
-      "depart": "2026-12-24T15:32:00+01:00",
+      "depart": "2026-12-24T15:33:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R2/C7/participants",
-      "source_verifiee_a": "2026-12-24T09:33:31.524336+01:00",
-      "collecte_a": "2026-12-24T09:33:31.524336+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:17.480910+01:00",
+      "collecte_a": "2026-12-24T15:28:17.480910+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1877,7 +1879,7 @@
           "statut": "PARTANT",
           "musique": "AsJs1hAh2h4s3s6s5s6s",
           "jockey": null,
-          "driver": "M.HERVE",
+          "driver": "M. ZULIANI",
           "entraineur": "H.MERIENNE (S)",
           "age": 6,
           "sexe": "HONGRES"
@@ -2030,8 +2032,8 @@
       "depart": "2026-12-24T15:50:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R1/C7/participants",
-      "source_verifiee_a": "2026-12-24T09:33:27.623484+01:00",
-      "collecte_a": "2026-12-24T09:33:27.623484+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:14.443064+01:00",
+      "collecte_a": "2026-12-24T15:28:14.443064+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2267,8 +2269,8 @@
       "depart": "2026-12-24T16:07:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R2/C8/participants",
-      "source_verifiee_a": "2026-12-24T09:33:32.202231+01:00",
-      "collecte_a": "2026-12-24T09:33:32.202231+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:17.847909+01:00",
+      "collecte_a": "2026-12-24T15:28:17.847909+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2393,8 +2395,8 @@
         {
           "numero": 11,
           "nom": "MARLOW DE LUX",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": null,
           "jockey": null,
           "driver": "T.DUMOUCH",
@@ -2440,8 +2442,10 @@
         }
       ],
       "nombre_participants": 14,
-      "nombre_partants": 14,
-      "non_partants": [],
+      "nombre_partants": 13,
+      "non_partants": [
+        11
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -2454,8 +2458,8 @@
       "depart": "2026-12-24T16:25:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R1/C8/participants",
-      "source_verifiee_a": "2026-12-24T09:33:27.999328+01:00",
-      "collecte_a": "2026-12-24T09:33:27.999328+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:14.738159+01:00",
+      "collecte_a": "2026-12-24T15:28:14.738159+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2629,8 +2633,8 @@
       "depart": "2026-12-24T17:02:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026/R1/C9/participants",
-      "source_verifiee_a": "2026-12-24T09:33:28.484838+01:00",
-      "collecte_a": "2026-12-24T09:33:28.484838+01:00",
+      "source_verifiee_a": "2026-12-24T15:28:15.036702+01:00",
+      "collecte_a": "2026-12-24T15:28:15.036702+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2806,8 +2810,8 @@
     "courses_prevues": 17,
     "courses": 17,
     "chevaux": 205,
-    "partants": 202,
-    "non_partants": 3,
+    "partants": 200,
+    "non_partants": 5,
     "erreurs": 0
   }
 }
