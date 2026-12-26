@@ -1,7 +1,7 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-12-26T04:18:12.483702+01:00",
+  "genere_a": "2026-12-26T11:21:19.437054+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
@@ -17,7 +17,7 @@
         5,
         4,
         2,
-        8
+        7
       ],
       "details": [
         {
@@ -97,16 +97,16 @@
           ]
         },
         {
-          "numero": 8,
-          "nom": "NABAD DU ROCHER",
-          "score_heuristique": 6.5668,
-          "forme_recente": 6.646,
-          "regularite_podium": 0.625,
+          "numero": 7,
+          "nom": "NANTUS D'AVIGNERE",
+          "score_heuristique": 5.8045,
+          "forme_recente": 6.318,
+          "regularite_podium": 0.375,
           "performances_lisibles": 8,
           "gains_declares": null,
-          "jockey_driver": "A. COLLETTE",
-          "entraineur": "N. LEMETAYER",
-          "musique": "2a6aDa1a1a9a1a3a8aDa",
+          "jockey_driver": "Y. LEBOURGEOIS",
+          "entraineur": "L. GABORIT",
+          "musique": "6a2a7a5a5a5a3a3a2a7a",
           "limites": [
             "Distance non évaluée",
             "Terrain non évalué",
@@ -116,8 +116,10 @@
           ]
         }
       ],
-      "chevaux_evalues": 12,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 11,
+      "non_partants_exclus": [
+        8
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -943,7 +945,9 @@
         }
       ],
       "chevaux_evalues": 6,
-      "non_partants_exclus": [],
+      "non_partants_exclus": [
+        9
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
