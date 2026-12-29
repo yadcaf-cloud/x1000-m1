@@ -1,7 +1,7 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-12-29T02:50:20.468233+01:00",
+  "genere_a": "2026-12-29T09:52:37.722695+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
@@ -234,8 +234,10 @@
           ]
         }
       ],
-      "chevaux_evalues": 13,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 12,
+      "non_partants_exclus": [
+        10
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -253,7 +255,7 @@
         13,
         12,
         8,
-        5
+        4
       ],
       "details": [
         {
@@ -333,16 +335,16 @@
           ]
         },
         {
-          "numero": 5,
-          "nom": "NOBODY KNOWS",
-          "score_heuristique": 5.6054,
-          "forme_recente": 5.757,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 8,
+          "numero": 4,
+          "nom": "NO LIMIT DREAM",
+          "score_heuristique": 5.5959,
+          "forme_recente": 6.162,
+          "regularite_podium": 0.333,
+          "performances_lisibles": 6,
           "gains_declares": null,
-          "jockey_driver": "B. ROCHARD",
-          "entraineur": "D. LOCQUENEUX",
-          "musique": "4a6aDa2a3a3aDa1a3a",
+          "jockey_driver": "G. GILLOT",
+          "entraineur": "Sté. Ent. Guillaume GILLOT",
+          "musique": "1a1a5aDa(25)7aDa",
           "limites": [
             "Distance non évaluée",
             "Terrain non évalué",
@@ -352,8 +354,10 @@
           ]
         }
       ],
-      "chevaux_evalues": 12,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 11,
+      "non_partants_exclus": [
+        5
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
