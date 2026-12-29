@@ -2,14 +2,14 @@
   "version": "M1-AUTONOMIE-1.7",
   "moteur": "M1",
   "date": "2026-12-29",
-  "genere_a": "2026-12-29T09:52:38.128741+01:00",
+  "genere_a": "2026-12-29T17:50:51.247977+01:00",
   "statut": "AUCUNE_NOUVELLE_DECISION",
   "source": "PMU",
-  "collecte_a": "2026-12-29T09:52:27.442521+01:00",
+  "collecte_a": "2026-12-29T17:50:39.556234+01:00",
   "courses_collectees": 23,
   "courses_importees": 23,
   "courses_en_base": 2190,
-  "propositions_sportives": 5,
+  "propositions_sportives": 1,
   "decisions_nouvelles": 0,
   "decisions_total": 1059,
   "figes_total": 0,
@@ -18,59 +18,75 @@
   "courses_ecartees": [
     {
       "course_id": "2026-12-29-R3-C1",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R3-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R3-C3",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R3-C4",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-29-R1-C1",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R3-C5",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R1-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R3-C6",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-29-R1-C3",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R3-C7",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R1-C4",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R4-C1",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-29-R1-C5",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R4-C2",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R1-C6",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R4-C3",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
+    },
+    {
+      "course_id": "2026-12-29-R1-C7",
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R4-C4",
-      "raison": "Moins de cinq chevaux avec historique exploitable"
+      "raison": "Départ passé ou trop proche"
     },
     {
       "course_id": "2026-12-29-R4-C5",
@@ -89,28 +105,12 @@
       "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-29-R1-C1",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-29-R1-C3",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-29-R1-C5",
-      "raison": "Decision existante"
-    },
-    {
-      "course_id": "2026-12-29-R1-C7",
-      "raison": "Decision existante"
-    },
-    {
       "course_id": "2026-12-29-R1-C8",
       "raison": "Decision existante"
     }
   ],
   "import_diagnostic": {
-    "date": "2026-12-29T09:52:38.034679+01:00",
+    "date": "2026-12-29T17:50:51.108781+01:00",
     "version": "M1-6.0",
     "importees": 23,
     "rejetees": [],
