@@ -1,128 +1,10 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2026-12-30T03:57:11.400136+01:00",
+  "genere_a": "2026-12-30T11:30:48.623755+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
-    {
-      "course_id": "2026-12-30-R3-C1",
-      "moteur": "M1",
-      "methode": "M1-ANALYSE-1.1",
-      "statut": "PROPOSITION_NON_VALIDEE",
-      "depart": "2026-12-30T11:19:00+01:00",
-      "hippodrome": "HIPPODROME DE PONTCHATEAU",
-      "classement": [
-        7,
-        5,
-        3,
-        13,
-        17
-      ],
-      "details": [
-        {
-          "numero": 7,
-          "nom": "MALFAITEUR",
-          "score_heuristique": 6.8438,
-          "forme_recente": 6.992,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "E. DE JESUS",
-          "entraineur": "C. JEAN",
-          "musique": "3a3a3a3a1a8a8a8a0aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 5,
-          "nom": "MOONKNIGHT GARETTE",
-          "score_heuristique": 6.7167,
-          "forme_recente": 7.396,
-          "regularite_podium": 0.4,
-          "performances_lisibles": 5,
-          "gains_declares": null,
-          "jockey_driver": "M. MONACO",
-          "entraineur": "M. MONACO",
-          "musique": "1a6a6a1a5a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 3,
-          "nom": "MAE SCOTT",
-          "score_heuristique": 6.1495,
-          "forme_recente": 6.124,
-          "regularite_podium": 0.625,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "J.B. LEMOINE",
-          "entraineur": "J.B. LEMOINE",
-          "musique": "3a8aDa2a2a1a3a(25)7aDa",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 13,
-          "nom": "MARACANA BEACH",
-          "score_heuristique": 6.0771,
-          "forme_recente": 6.659,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "J.PH. MONCLIN",
-          "entraineur": "O. RAFFIN",
-          "musique": "4a6a2a1a6a4a3a0a2a2a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 17,
-          "nom": "MYSTIC MAN",
-          "score_heuristique": 5.3751,
-          "forme_recente": 5.781,
-          "regularite_podium": 0.375,
-          "performances_lisibles": 8,
-          "gains_declares": null,
-          "jockey_driver": "A. GENDROT",
-          "entraineur": "M. SASSIER",
-          "musique": "3a6a5a2a3aDa6aDaDa(25)",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        }
-      ],
-      "chevaux_evalues": 12,
-      "non_partants_exclus": [],
-      "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
-      "pari_envisage": null,
-      "fige": false,
-      "publication_officielle": false
-    },
     {
       "course_id": "2026-12-30-R3-C2",
       "moteur": "M1",
@@ -1654,8 +1536,10 @@
           ]
         }
       ],
-      "chevaux_evalues": 15,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 14,
+      "non_partants_exclus": [
+        15
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -1890,8 +1774,10 @@
           ]
         }
       ],
-      "chevaux_evalues": 8,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 7,
+      "non_partants_exclus": [
+        8
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -2009,7 +1895,9 @@
         }
       ],
       "chevaux_evalues": 12,
-      "non_partants_exclus": [],
+      "non_partants_exclus": [
+        9
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -2024,10 +1912,10 @@
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "classement": [
         8,
-        1,
         6,
         3,
-        5
+        5,
+        7
       ],
       "details": [
         {
@@ -2041,25 +1929,6 @@
           "jockey_driver": "E. RAFFIN",
           "entraineur": "S. GUARATO",
           "musique": "1a1a1a",
-          "limites": [
-            "Distance non évaluée",
-            "Terrain non évalué",
-            "Opposition non évaluée",
-            "Aptitude au parcours non évaluée",
-            "Forme de l'entourage non évaluée"
-          ]
-        },
-        {
-          "numero": 1,
-          "nom": "OCTAVE QUARTO",
-          "score_heuristique": 7.5745,
-          "forme_recente": 8.218,
-          "regularite_podium": 0.5,
-          "performances_lisibles": 4,
-          "gains_declares": null,
-          "jockey_driver": "B. ROCHARD",
-          "entraineur": "L. BAUDRON",
-          "musique": "4a1a2a4a",
           "limites": [
             "Distance non évaluée",
             "Terrain non évalué",
@@ -2124,10 +1993,31 @@
             "Aptitude au parcours non évaluée",
             "Forme de l'entourage non évaluée"
           ]
+        },
+        {
+          "numero": 7,
+          "nom": "OKAVANGO",
+          "score_heuristique": 5.0818,
+          "forme_recente": 5.102,
+          "regularite_podium": 0.5,
+          "performances_lisibles": 6,
+          "gains_declares": null,
+          "jockey_driver": "A. ABRIVARD",
+          "entraineur": "S. ROUSSELLE",
+          "musique": "1aDa2aDa3aDa",
+          "limites": [
+            "Distance non évaluée",
+            "Terrain non évalué",
+            "Opposition non évaluée",
+            "Aptitude au parcours non évaluée",
+            "Forme de l'entourage non évaluée"
+          ]
         }
       ],
-      "chevaux_evalues": 9,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 8,
+      "non_partants_exclus": [
+        1
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,
@@ -2135,6 +2025,10 @@
     }
   ],
   "courses_ecartees": [
+    {
+      "course_id": "2026-12-30-R3-C1",
+      "raison": "Départ passé ou trop proche"
+    },
     {
       "course_id": "2026-12-30-R1-C1",
       "raison": "Moins de cinq chevaux avec historique exploitable"
@@ -2184,7 +2078,7 @@
       "raison": "Moins de cinq chevaux avec historique exploitable"
     }
   ],
-  "nombre_propositions": 18,
+  "nombre_propositions": 17,
   "aucune_modification_figes": true,
   "validation_sportive_humaine": false,
   "avertissement": "Scores heuristiques non validés ; aucun FIGÉ, pari ou pronostic officiel publié."
