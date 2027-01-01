@@ -1,88 +1,149 @@
 {
   "version": "M1-AUTONOMIE-1.7",
   "moteur": "M1",
-  "date": "2026-12-31",
-  "genere_a": "2026-12-31T20:00:24.651295+01:00",
-  "statut": "AUCUNE_NOUVELLE_DECISION",
+  "date": "2027-01-01",
+  "genere_a": "2027-01-01T01:14:08.947025+01:00",
+  "statut": "DECISIONS_PROVISOIRES_PUBLIEES",
   "source": "PMU",
-  "collecte_a": "2026-12-31T20:00:18.527842+01:00",
-  "courses_collectees": 15,
-  "courses_importees": 15,
-  "courses_en_base": 2235,
-  "propositions_sportives": 0,
-  "decisions_nouvelles": 0,
-  "decisions_total": 1087,
+  "collecte_a": "2027-01-01T01:13:57.930086+01:00",
+  "courses_collectees": 16,
+  "courses_importees": 16,
+  "courses_en_base": 2251,
+  "propositions_sportives": 7,
+  "decisions_nouvelles": 7,
+  "decisions_total": 1094,
   "figes_total": 0,
   "audits_total": 0,
-  "decisions_publiees": [],
+  "decisions_publiees": [
+    {
+      "course_id": "2027-01-01-R1-C2",
+      "selection_id": "aeff53bf113045eea253eb872eb7fac9",
+      "classement": [
+        1,
+        2,
+        10,
+        6,
+        14
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2027-01-01-R2-C4",
+      "selection_id": "2075682fded34f4799dd2d6997a4c410",
+      "classement": [
+        7,
+        2,
+        10,
+        1,
+        5
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2027-01-01-R1-C4",
+      "selection_id": "916e430bd6cb4f43aae230151170bdc8",
+      "classement": [
+        6,
+        14,
+        13,
+        4,
+        12
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2027-01-01-R1-C5",
+      "selection_id": "eaa92f0415534623a9903eeb3552fed0",
+      "classement": [
+        8,
+        10,
+        14,
+        5,
+        9
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2027-01-01-R1-C6",
+      "selection_id": "a491d603a9684d699717ba2bd9a1f5cc",
+      "classement": [
+        12,
+        16,
+        6,
+        4,
+        11
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2027-01-01-R1-C7",
+      "selection_id": "04fc98b28255437abb17fd80d4b9f0ce",
+      "classement": [
+        10,
+        3,
+        8,
+        7,
+        1
+      ],
+      "statut": "PROVISOIRE"
+    },
+    {
+      "course_id": "2027-01-01-R1-C8",
+      "selection_id": "d97ffee23400431097c87357e550bb3c",
+      "classement": [
+        14,
+        10,
+        8,
+        2,
+        7
+      ],
+      "statut": "PROVISOIRE"
+    }
+  ],
   "courses_ecartees": [
     {
-      "course_id": "2026-12-31-R1-C1",
-      "raison": "Départ passé ou trop proche"
+      "course_id": "2027-01-01-R2-C1",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-31-R1-C2",
-      "raison": "Départ passé ou trop proche"
+      "course_id": "2027-01-01-R1-C1",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-31-R2-C1",
-      "raison": "Départ passé ou trop proche"
+      "course_id": "2027-01-01-R2-C2",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-31-R1-C3",
-      "raison": "Départ passé ou trop proche"
+      "course_id": "2027-01-01-R2-C3",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-31-R2-C2",
-      "raison": "Départ passé ou trop proche"
+      "course_id": "2027-01-01-R1-C3",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-31-R1-C4",
-      "raison": "Départ passé ou trop proche"
+      "course_id": "2027-01-01-R2-C5",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-31-R2-C3",
-      "raison": "Départ passé ou trop proche"
+      "course_id": "2027-01-01-R2-C6",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-31-R1-C5",
-      "raison": "Départ passé ou trop proche"
+      "course_id": "2027-01-01-R2-C7",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
     },
     {
-      "course_id": "2026-12-31-R2-C4",
-      "raison": "Départ passé ou trop proche"
-    },
-    {
-      "course_id": "2026-12-31-R1-C6",
-      "raison": "Départ passé ou trop proche"
-    },
-    {
-      "course_id": "2026-12-31-R2-C5",
-      "raison": "Départ passé ou trop proche"
-    },
-    {
-      "course_id": "2026-12-31-R1-C7",
-      "raison": "Départ passé ou trop proche"
-    },
-    {
-      "course_id": "2026-12-31-R2-C6",
-      "raison": "Départ passé ou trop proche"
-    },
-    {
-      "course_id": "2026-12-31-R1-C8",
-      "raison": "Départ passé ou trop proche"
-    },
-    {
-      "course_id": "2026-12-31-R1-C9",
-      "raison": "Départ passé ou trop proche"
+      "course_id": "2027-01-01-R2-C8",
+      "raison": "Moins de cinq chevaux avec historique exploitable"
     }
   ],
   "import_diagnostic": {
-    "date": "2026-12-31T20:00:24.505316+01:00",
+    "date": "2027-01-01T01:14:07.821220+01:00",
     "version": "M1-6.0",
-    "importees": 15,
+    "importees": 16,
     "rejetees": [],
-    "total_courses": 2235
+    "total_courses": 2251
   },
   "note": "Decisions provisoires heuristiques non validees. Aucun FIGE ni audit automatique."
 }
