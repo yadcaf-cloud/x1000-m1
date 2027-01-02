@@ -1,7 +1,7 @@
 {
   "version": "M1-PMU-COLLECTE-2.0",
   "date": "2027-01-02",
-  "collecte_a": "2027-01-02T10:21:47.091957+01:00",
+  "collecte_a": "2027-01-02T16:43:54.260738+01:00",
   "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027",
   "statut": "OK",
   "courses": [
@@ -15,8 +15,8 @@
       "depart": "2027-01-02T10:55:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C1/participants",
-      "source_verifiee_a": "2027-01-02T10:21:52.198996+01:00",
-      "collecte_a": "2027-01-02T10:21:52.198996+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:59.339051+01:00",
+      "collecte_a": "2027-01-02T16:43:59.339051+01:00",
       "partants": [
         {
           "numero": 1,
@@ -204,8 +204,8 @@
       "depart": "2027-01-02T11:27:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C2/participants",
-      "source_verifiee_a": "2027-01-02T10:21:52.522927+01:00",
-      "collecte_a": "2027-01-02T10:21:52.522927+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:59.811728+01:00",
+      "collecte_a": "2027-01-02T16:43:59.811728+01:00",
       "partants": [
         {
           "numero": 1,
@@ -400,11 +400,11 @@
       "course": 3,
       "hippodrome": "HIPPODROME DE CORDEMAIS",
       "nom": "PRIX OURASI",
-      "depart": "2027-01-02T11:59:00+01:00",
+      "depart": "2027-01-02T12:01:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C3/participants",
-      "source_verifiee_a": "2027-01-02T10:21:52.865555+01:00",
-      "collecte_a": "2027-01-02T10:21:52.865555+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:00.201001+01:00",
+      "collecte_a": "2027-01-02T16:44:00.201001+01:00",
       "partants": [
         {
           "numero": 1,
@@ -578,8 +578,8 @@
       "depart": "2027-01-02T12:31:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C4/participants",
-      "source_verifiee_a": "2027-01-02T10:21:53.191457+01:00",
-      "collecte_a": "2027-01-02T10:21:53.191457+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:00.585179+01:00",
+      "collecte_a": "2027-01-02T16:44:00.585179+01:00",
       "partants": [
         {
           "numero": 1,
@@ -632,8 +632,8 @@
         {
           "numero": 5,
           "nom": "OMAHA ANGOT",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": null,
           "jockey": null,
           "driver": "C. MEGISSIER",
@@ -751,8 +751,10 @@
         }
       ],
       "nombre_participants": 14,
-      "nombre_partants": 14,
-      "non_partants": [],
+      "nombre_partants": 13,
+      "non_partants": [
+        5
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -765,8 +767,8 @@
       "depart": "2027-01-02T13:03:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C5/participants",
-      "source_verifiee_a": "2027-01-02T10:21:53.653242+01:00",
-      "collecte_a": "2027-01-02T10:21:53.653242+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:00.939305+01:00",
+      "collecte_a": "2027-01-02T16:44:00.939305+01:00",
       "partants": [
         {
           "numero": 1,
@@ -952,8 +954,8 @@
       "depart": "2027-01-02T13:23:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C1/participants",
-      "source_verifiee_a": "2027-01-02T10:21:48.390293+01:00",
-      "collecte_a": "2027-01-02T10:21:48.390293+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:55.362919+01:00",
+      "collecte_a": "2027-01-02T16:43:55.362919+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1103,8 +1105,8 @@
       "depart": "2027-01-02T13:30:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C1/participants",
-      "source_verifiee_a": "2027-01-02T10:21:58.101618+01:00",
-      "collecte_a": "2027-01-02T10:21:58.101618+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:05.978205+01:00",
+      "collecte_a": "2027-01-02T16:44:05.978205+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1266,8 +1268,8 @@
       "depart": "2027-01-02T13:40:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C6/participants",
-      "source_verifiee_a": "2027-01-02T10:21:53.979100+01:00",
-      "collecte_a": "2027-01-02T10:21:53.979100+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:01.281867+01:00",
+      "collecte_a": "2027-01-02T16:44:01.281867+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1444,181 +1446,6 @@
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
-      "id": "2027-01-02-R1-C2",
-      "course_id": "2027-01-02-R1-C2",
-      "reunion": 1,
-      "course": 2,
-      "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
-      "nom": "PRIX DE FOUGERES",
-      "depart": "2027-01-02T13:58:00+01:00",
-      "localisation_france_verifiee": true,
-      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C2/participants",
-      "source_verifiee_a": "2027-01-02T10:21:48.851723+01:00",
-      "collecte_a": "2027-01-02T10:21:48.851723+01:00",
-      "partants": [
-        {
-          "numero": 1,
-          "nom": "NOCE ROYALE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "2a5a5a3a5aDa(25)5a4a2a",
-          "jockey": null,
-          "driver": "A. COLLETTE",
-          "entraineur": "B. MICHARDIERE",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 2,
-          "nom": "NEPTUNE D'AVE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "3a2aDaDaDa1a7a3aDa1a",
-          "jockey": null,
-          "driver": "E. RAFFIN",
-          "entraineur": "J. DUBOIS",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 3,
-          "nom": "NUIT MYSTIC",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "7a7aDa4a6aDa6a3a6a2a",
-          "jockey": null,
-          "driver": "D. THOMAIN",
-          "entraineur": "L. BAUDRON",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 4,
-          "nom": "NASHVILLE BLUE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "5a4a5a3a0a5aDa1a4a7a",
-          "jockey": null,
-          "driver": "L. BAUDRON",
-          "entraineur": "L. BAUDRON",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 5,
-          "nom": "NATHALINA D'ARGENT",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "1a3a3a2a2a3a",
-          "jockey": null,
-          "driver": "M. ABRIVARD",
-          "entraineur": "M. ABRIVARD",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 6,
-          "nom": "NUANCE CASTELETS",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "4a0a4a7aDa4a3a0a2a5a",
-          "jockey": null,
-          "driver": "G. GELORMINI",
-          "entraineur": "Mlle C. CHASSAGNE",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 7,
-          "nom": "NEW YORK CITY",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "9a6aDa7aDa0a0a7a1a6a",
-          "jockey": null,
-          "driver": "J. MAILLARD",
-          "entraineur": "Sté. Ent. Grégory THOREL",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 8,
-          "nom": "NAHIA DIBAH",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "2aDa3a1a1mDaDa(25)Da",
-          "jockey": null,
-          "driver": "Y. LEBOURGEOIS",
-          "entraineur": "G. SALLES",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 9,
-          "nom": "NALA FAB",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "1a1a2a0a7a3a6a0a7a6a",
-          "jockey": null,
-          "driver": "F. LAGADEUC",
-          "entraineur": "A.G. MAILLARD",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 10,
-          "nom": "NEW FAIRY",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "0a1a3aDaDa1a",
-          "jockey": null,
-          "driver": "A. ABRIVARD",
-          "entraineur": "L.CL. ABRIVARD",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 11,
-          "nom": "NEUILLY",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "7a4aDa0a6a9a9a3a6a3a",
-          "jockey": null,
-          "driver": "A. ANDRE",
-          "entraineur": "E. VARIN",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 12,
-          "nom": "NACHYMA BERRY",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "4aDa9aDaDa0aDm2a3a(25)",
-          "jockey": null,
-          "driver": "R. CONGARD",
-          "entraineur": "N. BAZIRE",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 13,
-          "nom": "NELLY DE CLARAFLOR",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "2a7a8a8a7a3a3a3a3aDa",
-          "jockey": null,
-          "driver": "E. DE JESUS",
-          "entraineur": "R. SEVESTRE",
-          "age": 4,
-          "sexe": "FEMELLES"
-        }
-      ],
-      "nombre_participants": 13,
-      "nombre_partants": 13,
-      "non_partants": [],
-      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
-    },
-    {
       "id": "2027-01-02-R6-C2",
       "course_id": "2027-01-02-R6-C2",
       "reunion": 6,
@@ -1628,8 +1455,8 @@
       "depart": "2027-01-02T14:00:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C2/participants",
-      "source_verifiee_a": "2027-01-02T10:21:58.438978+01:00",
-      "collecte_a": "2027-01-02T10:21:58.438978+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:06.370145+01:00",
+      "collecte_a": "2027-01-02T16:44:06.370145+01:00",
       "partants": [
         {
           "numero": 1,
@@ -1814,8 +1641,8 @@
         {
           "numero": 16,
           "nom": "KAZAR",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "8a5a4a7a6a6a9a6a4a5a",
           "jockey": null,
           "driver": "J.J. BELLEVEAUX",
@@ -1825,10 +1652,186 @@
         }
       ],
       "nombre_participants": 16,
-      "nombre_partants": 15,
+      "nombre_partants": 14,
       "non_partants": [
-        15
+        15,
+        16
       ],
+      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
+    },
+    {
+      "id": "2027-01-02-R1-C2",
+      "course_id": "2027-01-02-R1-C2",
+      "reunion": 1,
+      "course": 2,
+      "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
+      "nom": "PRIX DE FOUGERES",
+      "depart": "2027-01-02T14:01:00+01:00",
+      "localisation_france_verifiee": true,
+      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C2/participants",
+      "source_verifiee_a": "2027-01-02T16:43:55.706218+01:00",
+      "collecte_a": "2027-01-02T16:43:55.706218+01:00",
+      "partants": [
+        {
+          "numero": 1,
+          "nom": "NOCE ROYALE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "2a5a5a3a5aDa(25)5a4a2a",
+          "jockey": null,
+          "driver": "A. COLLETTE",
+          "entraineur": "B. MICHARDIERE",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 2,
+          "nom": "NEPTUNE D'AVE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "3a2aDaDaDa1a7a3aDa1a",
+          "jockey": null,
+          "driver": "E. RAFFIN",
+          "entraineur": "J. DUBOIS",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 3,
+          "nom": "NUIT MYSTIC",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "7a7aDa4a6aDa6a3a6a2a",
+          "jockey": null,
+          "driver": "D. THOMAIN",
+          "entraineur": "L. BAUDRON",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 4,
+          "nom": "NASHVILLE BLUE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "5a4a5a3a0a5aDa1a4a7a",
+          "jockey": null,
+          "driver": "L. BAUDRON",
+          "entraineur": "L. BAUDRON",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 5,
+          "nom": "NATHALINA D'ARGENT",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "1a3a3a2a2a3a",
+          "jockey": null,
+          "driver": "M. ABRIVARD",
+          "entraineur": "M. ABRIVARD",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 6,
+          "nom": "NUANCE CASTELETS",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "4a0a4a7aDa4a3a0a2a5a",
+          "jockey": null,
+          "driver": "G. GELORMINI",
+          "entraineur": "Mlle C. CHASSAGNE",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 7,
+          "nom": "NEW YORK CITY",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "9a6aDa7aDa0a0a7a1a6a",
+          "jockey": null,
+          "driver": "J. MAILLARD",
+          "entraineur": "Sté. Ent. Grégory THOREL",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 8,
+          "nom": "NAHIA DIBAH",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "2aDa3a1a1mDaDa(25)Da",
+          "jockey": null,
+          "driver": "Y. LEBOURGEOIS",
+          "entraineur": "G. SALLES",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 9,
+          "nom": "NALA FAB",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "1a1a2a0a7a3a6a0a7a6a",
+          "jockey": null,
+          "driver": "F. LAGADEUC",
+          "entraineur": "A.G. MAILLARD",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 10,
+          "nom": "NEW FAIRY",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "0a1a3aDaDa1a",
+          "jockey": null,
+          "driver": "A. ABRIVARD",
+          "entraineur": "L.CL. ABRIVARD",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 11,
+          "nom": "NEUILLY",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "7a4aDa0a6a9a9a3a6a3a",
+          "jockey": null,
+          "driver": "A. ANDRE",
+          "entraineur": "E. VARIN",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 12,
+          "nom": "NACHYMA BERRY",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "4aDa9aDaDa0aDm2a3a(25)",
+          "jockey": null,
+          "driver": "R. CONGARD",
+          "entraineur": "N. BAZIRE",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 13,
+          "nom": "NELLY DE CLARAFLOR",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "2a7a8a8a7a3a3a3a3aDa",
+          "jockey": null,
+          "driver": "E. DE JESUS",
+          "entraineur": "R. SEVESTRE",
+          "age": 4,
+          "sexe": "FEMELLES"
+        }
+      ],
+      "nombre_participants": 13,
+      "nombre_partants": 13,
+      "non_partants": [],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -1838,11 +1841,11 @@
       "course": 7,
       "hippodrome": "HIPPODROME DE CORDEMAIS",
       "nom": "PRIX DU PICOTIN",
-      "depart": "2027-01-02T14:15:00+01:00",
+      "depart": "2027-01-02T14:16:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C7/participants",
-      "source_verifiee_a": "2027-01-02T10:21:54.303457+01:00",
-      "collecte_a": "2027-01-02T10:21:54.303457+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:01.662418+01:00",
+      "collecte_a": "2027-01-02T16:44:01.662418+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2028,8 +2031,8 @@
       "depart": "2027-01-02T14:30:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C3/participants",
-      "source_verifiee_a": "2027-01-02T10:21:58.762310+01:00",
-      "collecte_a": "2027-01-02T10:21:58.762310+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:06.744958+01:00",
+      "collecte_a": "2027-01-02T16:44:06.744958+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2200,11 +2203,11 @@
       "course": 3,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE LIMERMONT",
-      "depart": "2027-01-02T14:33:00+01:00",
+      "depart": "2027-01-02T14:36:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C3/participants",
-      "source_verifiee_a": "2027-01-02T10:21:49.206660+01:00",
-      "collecte_a": "2027-01-02T10:21:49.206660+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:56.232341+01:00",
+      "collecte_a": "2027-01-02T16:43:56.232341+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2327,11 +2330,11 @@
       "course": 8,
       "hippodrome": "HIPPODROME DE CORDEMAIS",
       "nom": "PRIX DES TURFISTES",
-      "depart": "2027-01-02T14:50:00+01:00",
+      "depart": "2027-01-02T14:51:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C8/participants",
-      "source_verifiee_a": "2027-01-02T10:21:54.762869+01:00",
-      "collecte_a": "2027-01-02T10:21:54.762869+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:02.042409+01:00",
+      "collecte_a": "2027-01-02T16:44:02.042409+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2517,8 +2520,8 @@
       "depart": "2027-01-02T15:00:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C4/participants",
-      "source_verifiee_a": "2027-01-02T10:21:59.087042+01:00",
-      "collecte_a": "2027-01-02T10:21:59.087042+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:07.530168+01:00",
+      "collecte_a": "2027-01-02T16:44:07.530168+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2667,8 +2670,8 @@
         {
           "numero": 13,
           "nom": "KEEP TIME",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "Da5a1a5a0aDa9a8a6aDa",
           "jockey": null,
           "driver": "J.CH. FERON",
@@ -2678,8 +2681,10 @@
         }
       ],
       "nombre_participants": 13,
-      "nombre_partants": 13,
-      "non_partants": [],
+      "nombre_partants": 12,
+      "non_partants": [
+        13
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -2692,8 +2697,8 @@
       "depart": "2027-01-02T15:15:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C4/participants",
-      "source_verifiee_a": "2027-01-02T10:21:49.680988+01:00",
-      "collecte_a": "2027-01-02T10:21:49.680988+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:56.737748+01:00",
+      "collecte_a": "2027-01-02T16:43:56.737748+01:00",
       "partants": [
         {
           "numero": 1,
@@ -2714,7 +2719,7 @@
           "statut": "PARTANT",
           "musique": "2a1aDa0a0a3a9a7a6a6a",
           "jockey": null,
-          "driver": "M.T. GUNDERSEN",
+          "driver": "B. GOOP",
           "entraineur": "G.V. GUNDERSEN",
           "age": 9,
           "sexe": "HONGRES"
@@ -2924,11 +2929,11 @@
       "course": 5,
       "hippodrome": "HIPPODROME DE CAGNES/MER",
       "nom": "PRIX DE ROUBION",
-      "depart": "2027-01-02T15:30:00+01:00",
+      "depart": "2027-01-02T15:34:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C5/participants",
-      "source_verifiee_a": "2027-01-02T10:21:59.414845+01:00",
-      "collecte_a": "2027-01-02T10:21:59.414845+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:07.903472+01:00",
+      "collecte_a": "2027-01-02T16:44:07.903472+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3087,11 +3092,11 @@
       "course": 1,
       "hippodrome": "HIPPODROME DE DEAUVILLE",
       "nom": "PRIX DES CRESSONNIERES",
-      "depart": "2027-01-02T15:33:00+01:00",
+      "depart": "2027-01-02T15:35:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C1/participants",
-      "source_verifiee_a": "2027-01-02T10:21:55.089687+01:00",
-      "collecte_a": "2027-01-02T10:21:55.089687+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:02.544806+01:00",
+      "collecte_a": "2027-01-02T16:44:02.544806+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3136,7 +3141,7 @@
           "statut": "PARTANT",
           "musique": "(26)5p7p7p9p5p5p3p5p",
           "jockey": null,
-          "driver": "M.JUSTUM",
+          "driver": "A. BARON",
           "entraineur": "GER .LECOMTE",
           "age": 10,
           "sexe": "HONGRES"
@@ -3286,11 +3291,11 @@
       "course": 5,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE TENCE",
-      "depart": "2027-01-02T15:51:00+01:00",
+      "depart": "2027-01-02T15:54:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C5/participants",
-      "source_verifiee_a": "2027-01-02T10:21:50.143716+01:00",
-      "collecte_a": "2027-01-02T10:21:50.143716+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:57.256303+01:00",
+      "collecte_a": "2027-01-02T16:43:57.256303+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3485,11 +3490,11 @@
       "course": 6,
       "hippodrome": "HIPPODROME DE CAGNES/MER",
       "nom": "PRIX DE ILONSE",
-      "depart": "2027-01-02T16:00:00+01:00",
+      "depart": "2027-01-02T16:02:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C6/participants",
-      "source_verifiee_a": "2027-01-02T10:21:59.748886+01:00",
-      "collecte_a": "2027-01-02T10:21:59.748886+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:08.389205+01:00",
+      "collecte_a": "2027-01-02T16:44:08.389205+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3614,8 +3619,8 @@
         {
           "numero": 11,
           "nom": "MYSTESS DE CANI",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "Da0aDa7a8a1a5aDa(25)5a",
           "jockey": null,
           "driver": "J.CH. SOREL",
@@ -3661,8 +3666,10 @@
         }
       ],
       "nombre_participants": 14,
-      "nombre_partants": 14,
-      "non_partants": [],
+      "nombre_partants": 13,
+      "non_partants": [
+        11
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
@@ -3672,11 +3679,11 @@
       "course": 2,
       "hippodrome": "HIPPODROME DE DEAUVILLE",
       "nom": "PRIX DE LA VEULES",
-      "depart": "2027-01-02T16:09:00+01:00",
+      "depart": "2027-01-02T16:12:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C2/participants",
-      "source_verifiee_a": "2027-01-02T10:21:55.564974+01:00",
-      "collecte_a": "2027-01-02T10:21:55.564974+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:02.923995+01:00",
+      "collecte_a": "2027-01-02T16:44:02.923995+01:00",
       "partants": [
         {
           "numero": 1,
@@ -3705,8 +3712,8 @@
         {
           "numero": 3,
           "nom": "KARAKOY",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "(26)0p(25)3p(24)1p5p0p1p5p",
           "jockey": null,
           "driver": "A.BARON",
@@ -3872,9 +3879,151 @@
         }
       ],
       "nombre_participants": 16,
-      "nombre_partants": 15,
+      "nombre_partants": 14,
       "non_partants": [
+        3,
         14
+      ],
+      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
+    },
+    {
+      "id": "2027-01-02-R6-C7",
+      "course_id": "2027-01-02-R6-C7",
+      "reunion": 6,
+      "course": 7,
+      "hippodrome": "HIPPODROME DE CAGNES/MER",
+      "nom": "PRIX DES ALBIZIAS",
+      "depart": "2027-01-02T16:30:00+01:00",
+      "localisation_france_verifiee": true,
+      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C7/participants",
+      "source_verifiee_a": "2027-01-02T16:44:08.884531+01:00",
+      "collecte_a": "2027-01-02T16:44:08.884531+01:00",
+      "partants": [
+        {
+          "numero": 1,
+          "nom": "NAGELE DE L'ETOILE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "DaDaDa",
+          "jockey": null,
+          "driver": "TH. GOUT",
+          "entraineur": "CHARLES BOUVIER",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 2,
+          "nom": "NAHINA DE LA COUR",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": null,
+          "jockey": null,
+          "driver": "R. BOUVIER",
+          "entraineur": "CHARLES BOUVIER",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 3,
+          "nom": "NAYA D'HAVAROCHE",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
+          "musique": "DaDa",
+          "jockey": null,
+          "driver": "PIERRICK LE MOEL",
+          "entraineur": "Pierrick LE MOEL",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 4,
+          "nom": "NIKITA CAP'S",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "Da",
+          "jockey": null,
+          "driver": "N. PACHA",
+          "entraineur": "Nils PACHA",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 5,
+          "nom": "NEED TO ENJOY",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "7a3aDaDa5a",
+          "jockey": null,
+          "driver": "J. GUELPA",
+          "entraineur": "J. GUELPA",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 6,
+          "nom": "NAYA LORRAINE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "2aDa",
+          "jockey": null,
+          "driver": "J.CH. SOREL",
+          "entraineur": "M. BONNEFOY",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 7,
+          "nom": "NOUMEA DE NIMES",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "4a6a2a6a7a7aDa6a5a",
+          "jockey": null,
+          "driver": "N. JULIEN",
+          "entraineur": "N. JULIEN",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 8,
+          "nom": "NEW ACE GIRL",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "Dm5aDaDaDa6aDa1aDa",
+          "jockey": null,
+          "driver": "D. BEKAERT",
+          "entraineur": "Mlle F. MOULIN",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 9,
+          "nom": "NOBLESSE PERRIERE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "Da2a2a(25)DaDa",
+          "jockey": null,
+          "driver": "P. BUHIGNE",
+          "entraineur": "C. BUHIGNE",
+          "age": 4,
+          "sexe": "FEMELLES"
+        },
+        {
+          "numero": 10,
+          "nom": "NOTRE DAME D'ELCE",
+          "non_partant": false,
+          "statut": "PARTANT",
+          "musique": "0a3a6a1a9a0aDa",
+          "jockey": null,
+          "driver": "LEO ABRIVARD",
+          "entraineur": "LEO ABRIVARD",
+          "age": 4,
+          "sexe": "FEMELLES"
+        }
+      ],
+      "nombre_participants": 10,
+      "nombre_partants": 9,
+      "non_partants": [
+        3
       ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
@@ -3885,11 +4034,11 @@
       "course": 6,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX YVONNICK BODIN",
-      "depart": "2027-01-02T16:27:00+01:00",
+      "depart": "2027-01-02T16:31:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C6/participants",
-      "source_verifiee_a": "2027-01-02T10:21:50.889661+01:00",
-      "collecte_a": "2027-01-02T10:21:50.889661+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:57.600873+01:00",
+      "collecte_a": "2027-01-02T16:43:57.600873+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4066,156 +4215,17 @@
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     },
     {
-      "id": "2027-01-02-R6-C7",
-      "course_id": "2027-01-02-R6-C7",
-      "reunion": 6,
-      "course": 7,
-      "hippodrome": "HIPPODROME DE CAGNES/MER",
-      "nom": "PRIX DES ALBIZIAS",
-      "depart": "2027-01-02T16:30:00+01:00",
-      "localisation_france_verifiee": true,
-      "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C7/participants",
-      "source_verifiee_a": "2027-01-02T10:22:00.210740+01:00",
-      "collecte_a": "2027-01-02T10:22:00.210740+01:00",
-      "partants": [
-        {
-          "numero": 1,
-          "nom": "NAGELE DE L'ETOILE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "DaDaDa",
-          "jockey": null,
-          "driver": "TH. GOUT",
-          "entraineur": "CHARLES BOUVIER",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 2,
-          "nom": "NAHINA DE LA COUR",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": null,
-          "jockey": null,
-          "driver": "R. BOUVIER",
-          "entraineur": "CHARLES BOUVIER",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 3,
-          "nom": "NAYA D'HAVAROCHE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "DaDa",
-          "jockey": null,
-          "driver": "PIERRICK LE MOEL",
-          "entraineur": "Pierrick LE MOEL",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 4,
-          "nom": "NIKITA CAP'S",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "Da",
-          "jockey": null,
-          "driver": "N. PACHA",
-          "entraineur": "Nils PACHA",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 5,
-          "nom": "NEED TO ENJOY",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "7a3aDaDa5a",
-          "jockey": null,
-          "driver": "J. GUELPA",
-          "entraineur": "J. GUELPA",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 6,
-          "nom": "NAYA LORRAINE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "2aDa",
-          "jockey": null,
-          "driver": "J.CH. SOREL",
-          "entraineur": "M. BONNEFOY",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 7,
-          "nom": "NOUMEA DE NIMES",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "4a6a2a6a7a7aDa6a5a",
-          "jockey": null,
-          "driver": "N. JULIEN",
-          "entraineur": "N. JULIEN",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 8,
-          "nom": "NEW ACE GIRL",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "Dm5aDaDaDa6aDa1aDa",
-          "jockey": null,
-          "driver": "D. BEKAERT",
-          "entraineur": "Mlle F. MOULIN",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 9,
-          "nom": "NOBLESSE PERRIERE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "Da2a2a(25)DaDa",
-          "jockey": null,
-          "driver": "P. BUHIGNE",
-          "entraineur": "C. BUHIGNE",
-          "age": 4,
-          "sexe": "FEMELLES"
-        },
-        {
-          "numero": 10,
-          "nom": "NOTRE DAME D'ELCE",
-          "non_partant": false,
-          "statut": "PARTANT",
-          "musique": "0a3a6a1a9a0aDa",
-          "jockey": null,
-          "driver": "LEO ABRIVARD",
-          "entraineur": "LEO ABRIVARD",
-          "age": 4,
-          "sexe": "FEMELLES"
-        }
-      ],
-      "nombre_participants": 10,
-      "nombre_partants": 10,
-      "non_partants": [],
-      "statut": "COLLECTE_REELLE_NON_IMPORTEE"
-    },
-    {
       "id": "2027-01-02-R4-C3",
       "course_id": "2027-01-02-R4-C3",
       "reunion": 4,
       "course": 3,
       "hippodrome": "HIPPODROME DE DEAUVILLE",
       "nom": "PRIX DES AIGUILLES",
-      "depart": "2027-01-02T16:45:00+01:00",
+      "depart": "2027-01-02T16:51:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C3/participants",
-      "source_verifiee_a": "2027-01-02T10:21:55.890706+01:00",
-      "collecte_a": "2027-01-02T10:21:55.890706+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:03.270254+01:00",
+      "collecte_a": "2027-01-02T16:44:03.270254+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4398,11 +4408,11 @@
       "course": 7,
       "hippodrome": "HIPPODROME DE PARIS-VINCENNES",
       "nom": "PRIX DE CHATEAUPONSAC",
-      "depart": "2027-01-02T17:03:00+01:00",
+      "depart": "2027-01-02T17:08:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C7/participants",
-      "source_verifiee_a": "2027-01-02T10:21:51.213059+01:00",
-      "collecte_a": "2027-01-02T10:21:51.213059+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:57.937733+01:00",
+      "collecte_a": "2027-01-02T16:43:57.937733+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4588,8 +4598,8 @@
       "depart": "2027-01-02T17:21:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C4/participants",
-      "source_verifiee_a": "2027-01-02T10:21:56.360706+01:00",
-      "collecte_a": "2027-01-02T10:21:56.360706+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:03.772751+01:00",
+      "collecte_a": "2027-01-02T16:44:03.772751+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4802,8 +4812,8 @@
       "depart": "2027-01-02T17:39:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C8/participants",
-      "source_verifiee_a": "2027-01-02T10:21:51.540292+01:00",
-      "collecte_a": "2027-01-02T10:21:51.540292+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:58.437319+01:00",
+      "collecte_a": "2027-01-02T16:43:58.437319+01:00",
       "partants": [
         {
           "numero": 1,
@@ -4941,8 +4951,8 @@
       "depart": "2027-01-02T17:57:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C5/participants",
-      "source_verifiee_a": "2027-01-02T10:21:56.720545+01:00",
-      "collecte_a": "2027-01-02T10:21:56.720545+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:04.259456+01:00",
+      "collecte_a": "2027-01-02T16:44:04.259456+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5128,8 +5138,8 @@
       "depart": "2027-01-02T18:15:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C9/participants",
-      "source_verifiee_a": "2027-01-02T10:21:51.870404+01:00",
-      "collecte_a": "2027-01-02T10:21:51.870404+01:00",
+      "source_verifiee_a": "2027-01-02T16:43:58.832824+01:00",
+      "collecte_a": "2027-01-02T16:43:58.832824+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5365,8 +5375,8 @@
       "depart": "2027-01-02T18:33:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C6/participants",
-      "source_verifiee_a": "2027-01-02T10:21:57.047710+01:00",
-      "collecte_a": "2027-01-02T10:21:57.047710+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:04.604532+01:00",
+      "collecte_a": "2027-01-02T16:44:04.604532+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5555,8 +5565,8 @@
       "depart": "2027-01-02T19:05:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C7/participants",
-      "source_verifiee_a": "2027-01-02T10:21:57.409870+01:00",
-      "collecte_a": "2027-01-02T10:21:57.409870+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:05.122981+01:00",
+      "collecte_a": "2027-01-02T16:44:05.122981+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5706,8 +5716,8 @@
       "depart": "2027-01-02T19:37:00+01:00",
       "localisation_france_verifiee": true,
       "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C8/participants",
-      "source_verifiee_a": "2027-01-02T10:21:57.738861+01:00",
-      "collecte_a": "2027-01-02T10:21:57.738861+01:00",
+      "source_verifiee_a": "2027-01-02T16:44:05.470739+01:00",
+      "collecte_a": "2027-01-02T16:44:05.470739+01:00",
       "partants": [
         {
           "numero": 1,
@@ -5748,8 +5758,8 @@
         {
           "numero": 4,
           "nom": "OLLA",
-          "non_partant": false,
-          "statut": "PARTANT",
+          "non_partant": true,
+          "statut": "NON_PARTANT",
           "musique": "(26)0p8p5p0p7p",
           "jockey": null,
           "driver": "J.CLAUDIC",
@@ -5867,8 +5877,10 @@
         }
       ],
       "nombre_participants": 13,
-      "nombre_partants": 13,
-      "non_partants": [],
+      "nombre_partants": 12,
+      "non_partants": [
+        4
+      ],
       "statut": "COLLECTE_REELLE_NON_IMPORTEE"
     }
   ],
@@ -5884,8 +5896,8 @@
     "courses_prevues": 32,
     "courses": 32,
     "chevaux": 437,
-    "partants": 429,
-    "non_partants": 8,
+    "partants": 422,
+    "non_partants": 15,
     "erreurs": 0
   }
 }
