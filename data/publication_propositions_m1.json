@@ -1,7 +1,7 @@
 {
   "version": "M1-ANALYSE-1.1",
   "moteur": "M1",
-  "genere_a": "2027-01-02T03:17:11.134851+01:00",
+  "genere_a": "2027-01-02T10:22:00.548525+01:00",
   "source_collecte": "data/collecte_m1_pmu.json",
   "statut": "PREPUBLICATION",
   "propositions": [
@@ -116,8 +116,10 @@
           ]
         }
       ],
-      "chevaux_evalues": 9,
-      "non_partants_exclus": [],
+      "chevaux_evalues": 8,
+      "non_partants_exclus": [
+        5
+      ],
       "analyse": "Préclassement heuristique sur musique lisible et régularité ; les facteurs de distance, terrain, opposition et entourage ne sont pas évalués. Ce score n'est pas une probabilité de victoire.",
       "pari_envisage": null,
       "fige": false,

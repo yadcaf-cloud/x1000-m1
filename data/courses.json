@@ -460718,8 +460718,8 @@
     "discipline": null,
     "depart": "2027-01-02T10:55:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C1/participants",
-    "source_verifiee_a": "2027-01-02T03:17:02.994060+01:00",
-    "collecte_a": "2027-01-02T03:17:02.994060+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:52.198996+01:00",
+    "collecte_a": "2027-01-02T10:21:52.198996+01:00",
     "formules": [],
     "partants": [
       {
@@ -460785,8 +460785,8 @@
       {
         "numero": 5,
         "nom": "JUMP WITH ME",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": "DaAa5a0a7aDa2a3a2a2a",
         "jockey": null,
         "driver": "A. CLEMENT",
@@ -460943,8 +460943,8 @@
     "discipline": null,
     "depart": "2027-01-02T11:27:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C2/participants",
-    "source_verifiee_a": "2027-01-02T03:17:03.377973+01:00",
-    "collecte_a": "2027-01-02T03:17:03.377973+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:52.522927+01:00",
+    "collecte_a": "2027-01-02T10:21:52.522927+01:00",
     "formules": [],
     "partants": [
       {
@@ -461183,8 +461183,8 @@
     "discipline": null,
     "depart": "2027-01-02T11:59:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C3/participants",
-    "source_verifiee_a": "2027-01-02T03:17:03.700873+01:00",
-    "collecte_a": "2027-01-02T03:17:03.700873+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:52.865555+01:00",
+    "collecte_a": "2027-01-02T10:21:52.865555+01:00",
     "formules": [],
     "partants": [
       {
@@ -461393,8 +461393,8 @@
     "discipline": null,
     "depart": "2027-01-02T12:31:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C4/participants",
-    "source_verifiee_a": "2027-01-02T03:17:04.114350+01:00",
-    "collecte_a": "2027-01-02T03:17:04.114350+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:53.191457+01:00",
+    "collecte_a": "2027-01-02T10:21:53.191457+01:00",
     "formules": [],
     "partants": [
       {
@@ -461618,8 +461618,8 @@
     "discipline": null,
     "depart": "2027-01-02T13:03:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C5/participants",
-    "source_verifiee_a": "2027-01-02T03:17:04.425117+01:00",
-    "collecte_a": "2027-01-02T03:17:04.425117+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:53.653242+01:00",
+    "collecte_a": "2027-01-02T10:21:53.653242+01:00",
     "formules": [],
     "partants": [
       {
@@ -461843,8 +461843,8 @@
     "discipline": null,
     "depart": "2027-01-02T13:23:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C1/participants",
-    "source_verifiee_a": "2027-01-02T03:16:59.378639+01:00",
-    "collecte_a": "2027-01-02T03:16:59.378639+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:48.390293+01:00",
+    "collecte_a": "2027-01-02T10:21:48.390293+01:00",
     "formules": [],
     "partants": [
       {
@@ -462023,8 +462023,8 @@
     "discipline": null,
     "depart": "2027-01-02T13:30:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C1/participants",
-    "source_verifiee_a": "2027-01-02T03:17:08.760735+01:00",
-    "collecte_a": "2027-01-02T03:17:08.760735+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:58.101618+01:00",
+    "collecte_a": "2027-01-02T10:21:58.101618+01:00",
     "formules": [],
     "partants": [
       {
@@ -462218,8 +462218,8 @@
     "discipline": null,
     "depart": "2027-01-02T13:40:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C6/participants",
-    "source_verifiee_a": "2027-01-02T03:17:04.737420+01:00",
-    "collecte_a": "2027-01-02T03:17:04.737420+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:53.979100+01:00",
+    "collecte_a": "2027-01-02T10:21:53.979100+01:00",
     "formules": [],
     "partants": [
       {
@@ -462443,8 +462443,8 @@
     "discipline": null,
     "depart": "2027-01-02T13:58:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C2/participants",
-    "source_verifiee_a": "2027-01-02T03:16:59.690039+01:00",
-    "collecte_a": "2027-01-02T03:16:59.690039+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:48.851723+01:00",
+    "collecte_a": "2027-01-02T10:21:48.851723+01:00",
     "formules": [],
     "partants": [
       {
@@ -462653,8 +462653,8 @@
     "discipline": null,
     "depart": "2027-01-02T14:00:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C2/participants",
-    "source_verifiee_a": "2027-01-02T03:17:09.137967+01:00",
-    "collecte_a": "2027-01-02T03:17:09.137967+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:58.438978+01:00",
+    "collecte_a": "2027-01-02T10:21:58.438978+01:00",
     "formules": [],
     "partants": [
       {
@@ -462908,8 +462908,8 @@
     "discipline": null,
     "depart": "2027-01-02T14:15:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C7/participants",
-    "source_verifiee_a": "2027-01-02T03:17:05.053110+01:00",
-    "collecte_a": "2027-01-02T03:17:05.053110+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:54.303457+01:00",
+    "collecte_a": "2027-01-02T10:21:54.303457+01:00",
     "formules": [],
     "partants": [
       {
@@ -463133,8 +463133,8 @@
     "discipline": null,
     "depart": "2027-01-02T14:30:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C3/participants",
-    "source_verifiee_a": "2027-01-02T03:17:09.447669+01:00",
-    "collecte_a": "2027-01-02T03:17:09.447669+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:58.762310+01:00",
+    "collecte_a": "2027-01-02T10:21:58.762310+01:00",
     "formules": [],
     "partants": [
       {
@@ -463343,8 +463343,8 @@
     "discipline": null,
     "depart": "2027-01-02T14:33:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C3/participants",
-    "source_verifiee_a": "2027-01-02T03:17:00.047226+01:00",
-    "collecte_a": "2027-01-02T03:17:00.047226+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:49.206660+01:00",
+    "collecte_a": "2027-01-02T10:21:49.206660+01:00",
     "formules": [],
     "partants": [
       {
@@ -463493,8 +463493,8 @@
     "discipline": null,
     "depart": "2027-01-02T14:50:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R3/C8/participants",
-    "source_verifiee_a": "2027-01-02T03:17:05.427524+01:00",
-    "collecte_a": "2027-01-02T03:17:05.427524+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:54.762869+01:00",
+    "collecte_a": "2027-01-02T10:21:54.762869+01:00",
     "formules": [],
     "partants": [
       {
@@ -463718,8 +463718,8 @@
     "discipline": null,
     "depart": "2027-01-02T15:00:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C4/participants",
-    "source_verifiee_a": "2027-01-02T03:17:09.759485+01:00",
-    "collecte_a": "2027-01-02T03:17:09.759485+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:59.087042+01:00",
+    "collecte_a": "2027-01-02T10:21:59.087042+01:00",
     "formules": [],
     "partants": [
       {
@@ -463928,8 +463928,8 @@
     "discipline": null,
     "depart": "2027-01-02T15:15:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C4/participants",
-    "source_verifiee_a": "2027-01-02T03:17:00.370722+01:00",
-    "collecte_a": "2027-01-02T03:17:00.370722+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:49.680988+01:00",
+    "collecte_a": "2027-01-02T10:21:49.680988+01:00",
     "formules": [],
     "partants": [
       {
@@ -464213,8 +464213,8 @@
     "discipline": null,
     "depart": "2027-01-02T15:30:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C5/participants",
-    "source_verifiee_a": "2027-01-02T03:17:10.072852+01:00",
-    "collecte_a": "2027-01-02T03:17:10.072852+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:59.414845+01:00",
+    "collecte_a": "2027-01-02T10:21:59.414845+01:00",
     "formules": [],
     "partants": [
       {
@@ -464408,8 +464408,8 @@
     "discipline": null,
     "depart": "2027-01-02T15:33:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C1/participants",
-    "source_verifiee_a": "2027-01-02T03:17:05.845683+01:00",
-    "collecte_a": "2027-01-02T03:17:05.845683+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:55.089687+01:00",
+    "collecte_a": "2027-01-02T10:21:55.089687+01:00",
     "formules": [],
     "partants": [
       {
@@ -464648,8 +464648,8 @@
     "discipline": null,
     "depart": "2027-01-02T15:51:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C5/participants",
-    "source_verifiee_a": "2027-01-02T03:17:00.780388+01:00",
-    "collecte_a": "2027-01-02T03:17:00.780388+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:50.143716+01:00",
+    "collecte_a": "2027-01-02T10:21:50.143716+01:00",
     "formules": [],
     "partants": [
       {
@@ -464888,8 +464888,8 @@
     "discipline": null,
     "depart": "2027-01-02T16:00:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C6/participants",
-    "source_verifiee_a": "2027-01-02T03:17:10.386251+01:00",
-    "collecte_a": "2027-01-02T03:17:10.386251+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:59.748886+01:00",
+    "collecte_a": "2027-01-02T10:21:59.748886+01:00",
     "formules": [],
     "partants": [
       {
@@ -465113,8 +465113,8 @@
     "discipline": null,
     "depart": "2027-01-02T16:09:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C2/participants",
-    "source_verifiee_a": "2027-01-02T03:17:06.196201+01:00",
-    "collecte_a": "2027-01-02T03:17:06.196201+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:55.564974+01:00",
+    "collecte_a": "2027-01-02T10:21:55.564974+01:00",
     "formules": [],
     "partants": [
       {
@@ -465315,8 +465315,8 @@
       {
         "numero": 14,
         "nom": "ARGYRON",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": "(26)0p6p6p2p4p3p5p5p7p",
         "jockey": null,
         "driver": "A.MENARD-LEDAUPHIN",
@@ -465368,8 +465368,8 @@
     "discipline": null,
     "depart": "2027-01-02T16:27:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C6/participants",
-    "source_verifiee_a": "2027-01-02T03:17:01.097616+01:00",
-    "collecte_a": "2027-01-02T03:17:01.097616+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:50.889661+01:00",
+    "collecte_a": "2027-01-02T10:21:50.889661+01:00",
     "formules": [],
     "partants": [
       {
@@ -465593,8 +465593,8 @@
     "discipline": null,
     "depart": "2027-01-02T16:30:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R6/C7/participants",
-    "source_verifiee_a": "2027-01-02T03:17:10.701772+01:00",
-    "collecte_a": "2027-01-02T03:17:10.701772+01:00",
+    "source_verifiee_a": "2027-01-02T10:22:00.210740+01:00",
+    "collecte_a": "2027-01-02T10:22:00.210740+01:00",
     "formules": [],
     "partants": [
       {
@@ -465758,8 +465758,8 @@
     "discipline": null,
     "depart": "2027-01-02T16:45:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C3/participants",
-    "source_verifiee_a": "2027-01-02T03:17:06.548115+01:00",
-    "collecte_a": "2027-01-02T03:17:06.548115+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:55.890706+01:00",
+    "collecte_a": "2027-01-02T10:21:55.890706+01:00",
     "formules": [],
     "partants": [
       {
@@ -465983,8 +465983,8 @@
     "discipline": null,
     "depart": "2027-01-02T17:03:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C7/participants",
-    "source_verifiee_a": "2027-01-02T03:17:01.848071+01:00",
-    "collecte_a": "2027-01-02T03:17:01.848071+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:51.213059+01:00",
+    "collecte_a": "2027-01-02T10:21:51.213059+01:00",
     "formules": [],
     "partants": [
       {
@@ -466208,15 +466208,15 @@
     "discipline": null,
     "depart": "2027-01-02T17:21:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C4/participants",
-    "source_verifiee_a": "2027-01-02T03:17:06.877225+01:00",
-    "collecte_a": "2027-01-02T03:17:06.877225+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:56.360706+01:00",
+    "collecte_a": "2027-01-02T10:21:56.360706+01:00",
     "formules": [],
     "partants": [
       {
         "numero": 1,
         "nom": "SOGYNT",
-        "non_partant": false,
-        "statut": "PARTANT",
+        "non_partant": true,
+        "statut": "NON_PARTANT",
         "musique": "(26)7p8p9p3p0p0p3p0p9p",
         "jockey": null,
         "driver": "T.BACHELOT",
@@ -466463,8 +466463,8 @@
     "discipline": null,
     "depart": "2027-01-02T17:39:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C8/participants",
-    "source_verifiee_a": "2027-01-02T03:17:02.162518+01:00",
-    "collecte_a": "2027-01-02T03:17:02.162518+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:51.540292+01:00",
+    "collecte_a": "2027-01-02T10:21:51.540292+01:00",
     "formules": [],
     "partants": [
       {
@@ -466628,8 +466628,8 @@
     "discipline": null,
     "depart": "2027-01-02T17:57:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C5/participants",
-    "source_verifiee_a": "2027-01-02T03:17:07.221517+01:00",
-    "collecte_a": "2027-01-02T03:17:07.221517+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:56.720545+01:00",
+    "collecte_a": "2027-01-02T10:21:56.720545+01:00",
     "formules": [],
     "partants": [
       {
@@ -466853,8 +466853,8 @@
     "discipline": null,
     "depart": "2027-01-02T18:15:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R1/C9/participants",
-    "source_verifiee_a": "2027-01-02T03:17:02.529806+01:00",
-    "collecte_a": "2027-01-02T03:17:02.529806+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:51.870404+01:00",
+    "collecte_a": "2027-01-02T10:21:51.870404+01:00",
     "formules": [],
     "partants": [
       {
@@ -467138,8 +467138,8 @@
     "discipline": null,
     "depart": "2027-01-02T18:33:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C6/participants",
-    "source_verifiee_a": "2027-01-02T03:17:07.537387+01:00",
-    "collecte_a": "2027-01-02T03:17:07.537387+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:57.047710+01:00",
+    "collecte_a": "2027-01-02T10:21:57.047710+01:00",
     "formules": [],
     "partants": [
       {
@@ -467363,8 +467363,8 @@
     "discipline": null,
     "depart": "2027-01-02T19:05:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C7/participants",
-    "source_verifiee_a": "2027-01-02T03:17:07.851601+01:00",
-    "collecte_a": "2027-01-02T03:17:07.851601+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:57.409870+01:00",
+    "collecte_a": "2027-01-02T10:21:57.409870+01:00",
     "formules": [],
     "partants": [
       {
@@ -467543,8 +467543,8 @@
     "discipline": null,
     "depart": "2027-01-02T19:37:00+01:00",
     "source": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027/R4/C8/participants",
-    "source_verifiee_a": "2027-01-02T03:17:08.163325+01:00",
-    "collecte_a": "2027-01-02T03:17:08.163325+01:00",
+    "source_verifiee_a": "2027-01-02T10:21:57.738861+01:00",
+    "collecte_a": "2027-01-02T10:21:57.738861+01:00",
     "formules": [],
     "partants": [
       {
